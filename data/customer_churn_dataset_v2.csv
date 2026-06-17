@@ -1,0 +1,3001 @@
+CustomerID,Age,Gender,SubscriptionType,MonthlyCharges,TenureMonths,SupportTickets,PaymentMethod,SatisfactionScore,UsageHoursPerWeek,RiskScore,Churn
+C0001,31,Male,Basic,497,24,1,UPI,7,16,10,No
+C0002,35,Female,Basic,481,6,2,UPI,8,19,20,No
+C0003,56,Female,Basic,475,6,3,Net Banking,5,11,50,No
+C0004,24,Female,Basic,472,18,4,Debit Card,5,11,30,No
+C0005,40,Male,Enterprise,1839,18,0,Credit Card,10,30,5,No
+C0006,25,Male,Basic,408,24,0,Debit Card,10,26,5,No
+C0007,47,Female,Basic,420,12,0,Credit Card,10,26,10,No
+C0008,46,Male,Basic,393,12,7,Debit Card,2,4,85,Yes
+C0009,36,Female,Enterprise,1764,12,4,Debit Card,5,18,30,Yes
+C0010,47,Male,Enterprise,1881,24,3,UPI,5,15,20,No
+C0011,37,Female,Premium,917,36,0,Credit Card,10,27,5,No
+C0012,37,Male,Premium,910,3,0,UPI,9,30,15,No
+C0013,25,Male,Basic,456,12,4,Credit Card,7,21,25,No
+C0014,22,Female,Basic,472,48,1,Debit Card,9,30,5,No
+C0015,48,Male,Basic,448,18,0,UPI,9,24,5,No
+C0016,33,Male,Basic,475,36,2,UPI,7,21,10,No
+C0017,37,Male,Basic,500,3,0,Debit Card,9,25,20,No
+C0018,36,Female,Premium,988,24,0,UPI,10,30,5,No
+C0019,32,Female,Premium,870,24,2,Credit Card,7,18,5,No
+C0020,58,Male,Basic,487,36,1,Credit Card,8,20,5,No
+C0021,32,Male,Enterprise,1727,36,2,Credit Card,8,26,5,No
+C0022,24,Female,Basic,404,6,6,Credit Card,4,9,70,Yes
+C0023,46,Female,Basic,453,24,0,UPI,9,23,5,No
+C0024,29,Female,Basic,487,6,0,UPI,10,25,20,No
+C0025,35,Female,Basic,454,36,1,UPI,8,19,5,No
+C0026,20,Male,Premium,1020,24,2,Credit Card,9,31,5,No
+C0027,33,Male,Premium,1090,3,0,UPI,9,24,15,No
+C0028,32,Female,Premium,943,36,1,Credit Card,8,24,5,No
+C0029,20,Female,Basic,473,12,0,UPI,10,29,10,No
+C0030,52,Female,Basic,432,36,1,Credit Card,9,30,5,No
+C0031,28,Female,Basic,500,6,1,Credit Card,7,22,30,No
+C0032,59,Male,Basic,383,6,0,Debit Card,9,29,20,No
+C0033,30,Female,Basic,505,18,0,UPI,10,22,5,No
+C0034,36,Female,Basic,439,24,2,UPI,9,27,5,No
+C0035,41,Male,Premium,938,12,0,Net Banking,9,29,5,No
+C0036,23,Male,Basic,473,18,1,UPI,9,24,5,No
+C0037,34,Female,Enterprise,1589,6,1,UPI,9,33,10,No
+C0038,31,Female,Premium,1055,3,0,UPI,9,28,15,No
+C0039,18,Male,Basic,521,24,3,Debit Card,6,10,25,No
+C0040,31,Female,Premium,996,48,0,Credit Card,10,26,5,No
+C0041,18,Female,Basic,462,3,3,UPI,6,15,35,Yes
+C0042,34,Male,Premium,932,12,2,UPI,9,27,5,No
+C0043,47,Female,Enterprise,1726,6,6,UPI,4,10,60,No
+C0044,35,Female,Basic,413,12,1,Debit Card,7,20,20,No
+C0045,38,Male,Premium,1052,3,2,Credit Card,7,18,25,No
+C0046,32,Male,Basic,475,6,0,Credit Card,9,26,20,No
+C0047,52,Male,Basic,366,24,3,Net Banking,5,11,30,No
+C0048,28,Female,Basic,407,12,0,Net Banking,9,22,10,No
+C0049,27,Female,Basic,451,12,1,Credit Card,9,23,10,No
+C0050,27,Male,Premium,886,12,0,Debit Card,10,30,5,No
+C0051,37,Female,Basic,392,48,2,UPI,8,17,5,No
+C0052,38,Female,Premium,1039,24,8,Credit Card,2,6,70,Yes
+C0053,51,Male,Basic,489,12,1,UPI,8,18,10,No
+C0054,32,Male,Basic,386,24,1,UPI,7,19,10,No
+C0055,42,Male,Basic,553,18,2,Credit Card,8,20,5,No
+C0056,22,Female,Enterprise,1671,24,1,Credit Card,9,31,5,No
+C0057,18,Female,Premium,1015,24,4,UPI,7,20,10,No
+C0058,37,Female,Basic,461,3,3,UPI,5,12,50,No
+C0059,43,Female,Basic,505,12,4,Debit Card,5,13,40,Yes
+C0060,18,Male,Basic,457,60,2,Debit Card,8,16,5,No
+C0061,47,Male,Basic,469,18,1,Credit Card,7,19,10,No
+C0062,43,Female,Premium,824,3,3,UPI,5,13,45,Yes
+C0063,37,Male,Basic,424,12,2,Debit Card,9,28,10,No
+C0064,61,Male,Premium,958,12,2,Credit Card,7,18,15,No
+C0065,18,Male,Premium,972,48,2,Credit Card,9,31,5,No
+C0066,18,Female,Basic,510,24,0,UPI,10,28,5,No
+C0067,37,Male,Basic,394,6,0,Net Banking,9,24,20,No
+C0068,32,Female,Basic,380,3,0,UPI,9,30,20,No
+C0069,22,Male,Basic,468,18,4,UPI,6,15,15,No
+C0070,24,Female,Premium,1070,24,1,Credit Card,9,27,5,No
+C0071,38,Female,Basic,394,18,3,UPI,7,20,15,No
+C0072,37,Female,Premium,1001,36,3,Debit Card,5,14,25,No
+C0073,32,Female,Premium,987,24,0,Debit Card,9,31,5,No
+C0074,23,Male,Enterprise,1869,24,1,Debit Card,9,33,5,No
+C0075,31,Male,Basic,423,18,3,UPI,7,22,15,No
+C0076,27,Female,Basic,446,3,2,Debit Card,7,17,30,No
+C0077,33,Female,Basic,458,18,1,UPI,7,17,10,No
+C0078,62,Male,Basic,424,48,0,Credit Card,9,23,5,No
+C0079,35,Female,Premium,935,36,1,UPI,9,24,5,No
+C0080,40,Female,Basic,394,3,0,UPI,9,23,20,No
+C0081,28,Male,Basic,388,3,3,UPI,6,14,35,No
+C0082,18,Female,Basic,477,3,6,Credit Card,5,10,70,Yes
+C0083,39,Female,Basic,411,6,1,UPI,9,25,20,No
+C0084,21,Female,Premium,971,48,0,Credit Card,10,30,5,No
+C0085,22,Male,Basic,483,12,0,UPI,9,24,10,No
+C0086,45,Female,Basic,486,24,0,Credit Card,10,27,5,No
+C0087,43,Male,Basic,430,12,3,Net Banking,7,18,25,Yes
+C0088,28,Female,Basic,363,18,5,Credit Card,4,9,50,Yes
+C0089,35,Male,Basic,534,24,0,Net Banking,10,29,5,No
+C0090,29,Female,Basic,386,3,2,Credit Card,8,18,20,No
+C0091,18,Male,Premium,968,6,0,UPI,10,30,15,No
+C0092,38,Female,Basic,483,6,0,Credit Card,9,29,20,No
+C0093,31,Male,Basic,423,12,5,Credit Card,4,10,60,Yes
+C0094,50,Male,Enterprise,1764,18,0,UPI,10,29,5,No
+C0095,19,Male,Basic,518,24,2,Net Banking,7,20,10,No
+C0096,29,Female,Premium,861,48,0,Net Banking,9,26,5,No
+C0097,35,Male,Basic,450,12,2,Credit Card,7,20,20,No
+C0098,48,Female,Basic,461,12,1,UPI,7,18,20,No
+C0099,40,Male,Enterprise,1673,12,0,Credit Card,9,27,5,No
+C0100,28,Female,Basic,452,3,0,Debit Card,10,30,20,No
+C0101,26,Male,Basic,443,24,3,UPI,7,20,15,No
+C0102,34,Male,Basic,504,24,3,Credit Card,5,12,30,No
+C0103,51,Male,Premium,1001,24,2,Credit Card,7,24,5,No
+C0104,30,Male,Basic,463,18,1,UPI,7,20,10,No
+C0105,40,Female,Basic,496,3,1,UPI,7,16,30,No
+C0106,42,Male,Premium,849,12,2,UPI,8,19,5,No
+C0107,40,Female,Basic,519,36,8,Credit Card,1,4,85,Yes
+C0108,35,Female,Basic,457,18,3,Credit Card,5,11,30,No
+C0109,32,Female,Basic,506,12,0,Net Banking,10,29,10,No
+C0110,44,Female,Basic,438,24,0,UPI,10,24,5,No
+C0111,54,Male,Basic,461,36,3,UPI,5,13,30,No
+C0112,38,Female,Basic,439,18,5,UPI,4,8,50,No
+C0113,34,Male,Basic,476,3,7,Credit Card,2,2,95,Yes
+C0114,43,Male,Premium,954,3,3,UPI,5,14,45,No
+C0115,44,Male,Premium,872,36,0,Debit Card,9,32,5,No
+C0116,37,Male,Basic,401,3,0,Net Banking,9,24,20,No
+C0117,28,Female,Basic,514,6,2,Net Banking,7,20,30,Yes
+C0118,37,Female,Basic,334,18,2,Credit Card,7,19,10,No
+C0119,36,Female,Basic,454,12,3,UPI,7,22,25,No
+C0120,29,Female,Enterprise,1796,12,0,Debit Card,10,29,5,No
+C0121,39,Female,Basic,466,6,3,Credit Card,6,15,35,No
+C0122,61,Female,Basic,496,6,0,Credit Card,9,23,20,No
+C0123,27,Male,Premium,856,3,0,Credit Card,10,32,15,No
+C0124,32,Male,Premium,958,36,0,UPI,9,24,5,No
+C0125,48,Male,Basic,463,12,0,Debit Card,9,22,10,No
+C0126,27,Male,Basic,448,36,0,Credit Card,10,23,5,No
+C0127,28,Female,Premium,990,3,0,Debit Card,9,28,15,No
+C0128,39,Male,Basic,445,24,1,UPI,9,23,5,No
+C0129,28,Male,Enterprise,1694,6,1,Credit Card,9,29,10,No
+C0130,29,Male,Basic,475,18,0,Debit Card,10,29,5,No
+C0131,38,Female,Premium,793,24,2,UPI,8,22,5,No
+C0132,43,Female,Basic,404,18,1,UPI,9,25,5,No
+C0133,32,Female,Premium,971,36,7,UPI,3,11,50,Yes
+C0134,40,Female,Basic,437,3,4,UPI,5,14,50,No
+C0135,39,Male,Premium,944,6,2,UPI,9,32,15,No
+C0136,39,Female,Basic,441,24,0,UPI,9,24,5,No
+C0137,44,Female,Premium,982,24,2,Credit Card,7,21,5,No
+C0138,46,Male,Basic,411,36,0,Credit Card,9,23,5,No
+C0139,47,Female,Basic,398,36,0,Net Banking,9,25,5,No
+C0140,23,Female,Enterprise,1667,3,0,Credit Card,9,31,10,No
+C0141,31,Male,Basic,527,12,1,Credit Card,9,22,10,No
+C0142,23,Male,Premium,954,3,0,Credit Card,10,26,15,No
+C0143,31,Male,Enterprise,1647,6,1,Debit Card,8,26,10,No
+C0144,43,Male,Premium,969,6,1,Credit Card,7,18,25,No
+C0145,35,Female,Basic,475,3,5,UPI,4,8,70,No
+C0146,29,Female,Premium,993,18,0,Debit Card,9,28,5,No
+C0147,52,Female,Basic,402,18,0,Debit Card,10,30,5,No
+C0148,33,Female,Basic,537,24,1,UPI,8,22,5,No
+C0149,42,Female,Basic,414,3,1,Net Banking,9,22,20,No
+C0150,46,Male,Premium,972,24,1,UPI,7,24,5,No
+C0151,21,Female,Premium,753,3,2,Credit Card,9,25,15,No
+C0152,25,Male,Basic,492,18,4,UPI,5,12,30,No
+C0153,37,Male,Enterprise,1773,3,1,Credit Card,7,24,20,No
+C0154,43,Female,Basic,449,48,4,Debit Card,6,10,15,No
+C0155,30,Female,Premium,995,60,3,Credit Card,6,15,5,No
+C0156,33,Female,Premium,950,18,0,UPI,10,31,5,No
+C0157,30,Male,Premium,918,24,0,UPI,9,31,5,No
+C0158,42,Male,Enterprise,1807,12,3,Credit Card,6,19,15,No
+C0159,27,Female,Basic,390,18,0,UPI,10,22,5,No
+C0160,29,Female,Enterprise,1940,18,5,Net Banking,3,13,45,Yes
+C0161,45,Male,Basic,447,3,0,Credit Card,10,27,20,No
+C0162,34,Male,Basic,404,18,6,Credit Card,4,9,50,Yes
+C0163,22,Female,Premium,777,6,0,Net Banking,9,26,15,No
+C0164,52,Female,Basic,454,24,7,Net Banking,2,3,75,Yes
+C0165,37,Female,Premium,1002,6,2,UPI,8,24,15,No
+C0166,31,Female,Basic,437,48,1,UPI,8,18,5,No
+C0167,26,Female,Premium,954,3,4,Debit Card,5,13,45,Yes
+C0168,48,Male,Basic,539,12,1,UPI,9,25,10,No
+C0169,55,Male,Premium,1038,36,8,Credit Card,1,5,80,Yes
+C0170,31,Female,Premium,1005,24,3,Net Banking,5,16,25,No
+C0171,45,Male,Basic,366,36,0,Credit Card,9,22,5,No
+C0172,34,Male,Basic,502,18,0,UPI,9,24,5,No
+C0173,32,Female,Enterprise,1841,3,4,Credit Card,5,15,40,Yes
+C0174,32,Male,Basic,455,12,5,UPI,4,8,60,Yes
+C0175,41,Male,Basic,382,48,0,UPI,9,26,5,No
+C0176,58,Male,Premium,960,18,1,Credit Card,9,27,5,No
+C0177,33,Male,Premium,887,24,4,UPI,6,15,10,No
+C0178,22,Female,Enterprise,1787,36,2,UPI,9,32,5,No
+C0179,30,Male,Premium,970,48,2,UPI,9,30,5,No
+C0180,42,Female,Enterprise,1756,18,5,Credit Card,3,13,45,No
+C0181,45,Male,Basic,408,36,3,UPI,6,16,15,Yes
+C0182,37,Female,Basic,490,36,0,UPI,10,24,5,No
+C0183,21,Male,Basic,480,18,1,UPI,9,27,5,No
+C0184,30,Female,Basic,535,3,8,UPI,3,5,100,Yes
+C0185,31,Female,Basic,434,36,0,Credit Card,9,26,5,No
+C0186,37,Female,Premium,974,48,3,Credit Card,7,23,5,No
+C0187,42,Male,Basic,439,3,3,Debit Card,6,14,35,No
+C0188,42,Female,Premium,974,18,0,UPI,10,31,5,No
+C0189,41,Female,Basic,426,36,3,Credit Card,7,22,15,No
+C0190,45,Female,Basic,520,12,4,Debit Card,6,15,25,No
+C0191,34,Female,Premium,963,3,0,Credit Card,9,26,15,No
+C0192,36,Female,Basic,443,60,6,UPI,4,9,40,No
+C0193,35,Female,Premium,925,36,0,Credit Card,10,25,5,No
+C0194,33,Male,Basic,464,24,1,UPI,7,17,10,No
+C0195,39,Female,Basic,419,18,5,Credit Card,3,7,65,Yes
+C0196,43,Female,Enterprise,1790,18,0,UPI,9,31,5,No
+C0197,35,Female,Basic,457,6,1,UPI,9,28,20,No
+C0198,35,Male,Basic,430,12,4,Net Banking,7,20,25,No
+C0199,25,Female,Premium,931,6,4,UPI,6,12,30,No
+C0200,26,Male,Premium,896,18,0,Credit Card,10,31,5,No
+C0201,32,Male,Basic,456,18,1,UPI,8,22,5,No
+C0202,41,Female,Basic,507,12,7,Net Banking,1,5,85,Yes
+C0203,39,Male,Basic,391,3,3,Debit Card,6,13,35,No
+C0204,44,Female,Basic,424,18,5,UPI,4,5,60,No
+C0205,45,Female,Basic,451,12,1,Net Banking,7,18,20,No
+C0206,19,Male,Basic,414,3,0,UPI,10,28,20,No
+C0207,38,Female,Enterprise,1507,3,2,UPI,7,21,20,No
+C0208,53,Female,Basic,434,24,1,UPI,7,21,10,No
+C0209,46,Female,Enterprise,1802,12,0,Net Banking,10,34,5,No
+C0210,32,Male,Basic,445,6,5,Credit Card,3,7,85,No
+C0211,41,Female,Basic,480,60,2,UPI,8,20,5,No
+C0212,45,Female,Premium,927,18,0,UPI,10,28,5,No
+C0213,33,Female,Basic,470,6,0,UPI,9,29,20,No
+C0214,28,Female,Basic,446,6,2,Credit Card,8,22,20,No
+C0215,47,Female,Basic,481,6,3,Debit Card,5,10,60,No
+C0216,28,Male,Premium,967,12,8,Credit Card,3,10,80,Yes
+C0217,51,Female,Enterprise,1855,24,1,Debit Card,7,25,5,No
+C0218,22,Female,Basic,463,6,0,Credit Card,9,22,20,No
+C0219,40,Male,Enterprise,1787,12,0,Debit Card,9,28,5,Yes
+C0220,38,Male,Basic,458,18,0,UPI,9,27,5,No
+C0221,34,Female,Enterprise,1678,24,1,Net Banking,7,24,5,No
+C0222,28,Male,Basic,449,12,6,Credit Card,4,6,60,Yes
+C0223,32,Male,Basic,506,36,0,Credit Card,10,30,5,No
+C0224,41,Male,Premium,1026,12,0,Credit Card,9,25,5,No
+C0225,36,Male,Enterprise,1615,3,0,UPI,9,27,10,No
+C0226,32,Female,Premium,919,24,2,Credit Card,9,31,5,No
+C0227,44,Male,Basic,458,36,1,Debit Card,7,21,10,No
+C0228,40,Female,Basic,386,6,0,Debit Card,10,25,20,No
+C0229,41,Female,Basic,444,18,5,Credit Card,3,5,75,No
+C0230,35,Male,Basic,513,6,5,Credit Card,4,7,70,Yes
+C0231,31,Female,Basic,407,18,0,UPI,9,22,5,No
+C0232,32,Female,Premium,938,6,5,Credit Card,5,12,55,Yes
+C0233,40,Male,Basic,442,24,1,Net Banking,7,16,10,No
+C0234,36,Female,Basic,445,3,1,Debit Card,7,22,30,No
+C0235,36,Male,Basic,400,24,0,Debit Card,10,28,5,No
+C0236,28,Male,Basic,437,6,1,Net Banking,9,30,20,No
+C0237,45,Female,Premium,990,6,2,Credit Card,7,23,25,No
+C0238,31,Female,Basic,469,3,0,UPI,10,28,20,No
+C0239,18,Male,Premium,851,6,1,UPI,7,21,25,No
+C0240,30,Female,Premium,936,3,7,Debit Card,1,5,90,Yes
+C0241,34,Female,Basic,390,3,2,Debit Card,9,29,20,No
+C0242,47,Female,Premium,952,36,1,UPI,8,21,5,No
+C0243,37,Male,Basic,550,24,1,UPI,7,16,10,No
+C0244,36,Male,Basic,461,48,0,Credit Card,9,30,5,No
+C0245,40,Female,Enterprise,1596,6,0,UPI,10,35,10,No
+C0246,37,Female,Basic,474,18,0,UPI,10,25,5,No
+C0247,64,Female,Basic,410,18,1,Debit Card,7,17,10,No
+C0248,31,Male,Premium,805,3,1,Debit Card,7,23,25,No
+C0249,42,Male,Premium,947,3,0,UPI,9,32,15,No
+C0250,44,Female,Basic,476,48,0,Net Banking,9,28,5,Yes
+C0251,44,Male,Premium,984,6,5,UPI,3,11,70,Yes
+C0252,32,Male,Basic,438,3,2,UPI,8,21,20,No
+C0253,55,Female,Basic,413,48,2,Net Banking,7,20,5,No
+C0254,28,Male,Basic,459,6,0,UPI,9,24,20,No
+C0255,30,Male,Premium,971,36,3,Credit Card,5,13,25,No
+C0256,39,Female,Basic,479,12,1,UPI,9,26,10,No
+C0257,34,Male,Basic,449,6,0,UPI,9,24,20,No
+C0258,30,Female,Premium,946,12,0,Net Banking,10,29,5,No
+C0259,31,Male,Basic,387,48,1,UPI,8,21,5,No
+C0260,40,Male,Premium,987,3,1,Credit Card,9,27,15,No
+C0261,27,Male,Basic,479,6,3,UPI,6,13,35,No
+C0262,40,Male,Basic,388,3,0,Credit Card,9,26,20,No
+C0263,46,Female,Enterprise,1728,3,0,Debit Card,10,34,10,No
+C0264,33,Female,Basic,462,12,0,Net Banking,9,25,10,Yes
+C0265,27,Female,Premium,968,3,1,Debit Card,8,20,15,No
+C0266,19,Male,Basic,415,24,2,Credit Card,9,27,5,No
+C0267,18,Female,Basic,483,18,1,UPI,9,24,5,No
+C0268,53,Male,Basic,452,12,7,UPI,3,10,75,Yes
+C0269,46,Male,Basic,471,3,0,Credit Card,9,28,20,No
+C0270,32,Male,Basic,408,3,0,UPI,9,29,20,No
+C0271,47,Female,Enterprise,1648,48,1,Credit Card,8,22,5,No
+C0272,33,Male,Enterprise,1769,60,0,UPI,9,32,5,No
+C0273,47,Female,Basic,511,6,4,Credit Card,7,19,35,Yes
+C0274,50,Male,Basic,468,6,0,Debit Card,10,26,20,No
+C0275,49,Male,Basic,445,36,2,Credit Card,8,19,5,No
+C0276,39,Female,Basic,360,12,1,Net Banking,9,24,10,No
+C0277,39,Female,Premium,984,6,1,UPI,9,28,15,No
+C0278,40,Male,Basic,437,6,0,Debit Card,10,24,20,No
+C0279,31,Male,Basic,466,6,1,Credit Card,7,16,30,No
+C0280,30,Male,Basic,415,3,1,Debit Card,8,17,20,No
+C0281,46,Female,Premium,1042,6,0,Net Banking,9,28,15,No
+C0282,34,Female,Basic,518,3,2,Debit Card,7,17,30,No
+C0283,32,Female,Premium,993,18,0,UPI,10,32,5,No
+C0284,37,Male,Basic,456,6,0,Net Banking,9,25,20,No
+C0285,42,Male,Premium,888,6,5,Credit Card,4,11,55,No
+C0286,36,Male,Basic,468,3,0,Credit Card,9,27,20,No
+C0287,37,Female,Basic,447,6,0,Debit Card,10,22,20,No
+C0288,40,Male,Basic,458,6,0,UPI,9,25,20,No
+C0289,35,Male,Premium,1008,36,4,UPI,6,17,10,No
+C0290,24,Male,Basic,499,3,4,Credit Card,6,15,35,Yes
+C0291,40,Male,Premium,1073,6,2,UPI,8,19,15,No
+C0292,21,Female,Basic,456,12,1,UPI,9,28,10,No
+C0293,51,Male,Premium,929,6,4,UPI,6,12,30,Yes
+C0294,26,Female,Enterprise,1828,3,0,Net Banking,9,33,10,No
+C0295,29,Female,Basic,427,3,2,Debit Card,8,20,20,No
+C0296,52,Female,Basic,476,36,0,Debit Card,10,30,5,No
+C0297,52,Male,Basic,518,12,10,Debit Card,1,5,95,Yes
+C0298,26,Female,Premium,878,3,1,UPI,8,18,15,No
+C0299,38,Male,Basic,412,3,0,UPI,9,25,20,Yes
+C0300,28,Female,Basic,429,18,7,Net Banking,1,2,75,Yes
+C0301,44,Male,Basic,428,60,7,Debit Card,3,10,55,No
+C0302,26,Male,Basic,471,6,0,Debit Card,10,22,20,No
+C0303,27,Female,Premium,1052,6,2,UPI,8,21,15,No
+C0304,29,Female,Premium,888,3,5,Net Banking,5,18,55,Yes
+C0305,35,Male,Basic,472,18,0,Net Banking,9,25,5,No
+C0306,29,Female,Premium,946,36,1,Debit Card,7,22,5,No
+C0307,32,Male,Enterprise,1666,36,2,Credit Card,8,26,5,No
+C0308,40,Female,Basic,478,3,5,UPI,5,16,60,Yes
+C0309,54,Female,Basic,432,6,0,Credit Card,10,25,20,No
+C0310,45,Male,Basic,449,24,2,UPI,8,19,5,No
+C0311,35,Male,Basic,579,12,2,Debit Card,9,23,10,No
+C0312,49,Male,Basic,398,6,0,UPI,10,24,20,No
+C0313,50,Male,Basic,455,3,10,Debit Card,1,2,100,Yes
+C0314,18,Female,Basic,442,24,4,Credit Card,6,16,15,No
+C0315,26,Male,Basic,423,18,8,Debit Card,3,5,85,Yes
+C0316,52,Male,Premium,932,48,0,UPI,9,26,5,No
+C0317,45,Male,Enterprise,1832,24,2,UPI,9,28,5,No
+C0318,43,Male,Basic,399,24,3,UPI,6,10,25,No
+C0319,44,Female,Basic,431,12,0,UPI,9,26,10,No
+C0320,28,Male,Basic,492,3,2,Credit Card,7,20,30,No
+C0321,27,Female,Premium,876,3,1,Debit Card,9,30,15,No
+C0322,35,Male,Basic,462,6,2,Credit Card,7,20,30,Yes
+C0323,18,Male,Premium,1066,36,0,Credit Card,9,31,5,Yes
+C0324,34,Female,Basic,450,24,5,Net Banking,4,8,50,No
+C0325,37,Female,Basic,434,48,0,UPI,10,30,5,No
+C0326,35,Female,Basic,474,12,1,UPI,8,17,10,No
+C0327,28,Female,Premium,930,36,2,Credit Card,8,18,5,No
+C0328,30,Male,Premium,997,6,1,Debit Card,7,21,25,No
+C0329,29,Female,Premium,1022,12,0,UPI,10,27,5,No
+C0330,34,Male,Basic,516,24,0,UPI,10,27,5,No
+C0331,37,Male,Basic,466,12,0,Credit Card,10,23,10,No
+C0332,46,Male,Basic,458,12,5,UPI,4,5,70,No
+C0333,38,Female,Basic,383,12,1,UPI,9,27,10,No
+C0334,37,Female,Basic,479,12,5,Credit Card,4,6,60,No
+C0335,18,Female,Premium,973,3,2,UPI,9,28,15,No
+C0336,43,Female,Basic,418,36,1,Debit Card,9,24,5,No
+C0337,51,Male,Basic,485,24,0,Debit Card,9,22,5,No
+C0338,34,Female,Basic,479,3,2,Debit Card,7,22,30,No
+C0339,33,Female,Premium,837,3,0,UPI,10,26,15,No
+C0340,37,Female,Basic,391,3,3,Debit Card,6,16,35,No
+C0341,29,Female,Basic,394,48,0,Net Banking,10,25,5,No
+C0342,24,Female,Premium,807,12,6,UPI,5,16,45,Yes
+C0343,33,Female,Premium,1008,3,0,UPI,10,31,15,No
+C0344,38,Female,Basic,449,36,0,Credit Card,10,25,5,No
+C0345,47,Male,Basic,403,24,1,Credit Card,8,21,5,No
+C0346,54,Female,Basic,483,3,0,Credit Card,9,28,20,No
+C0347,34,Female,Basic,412,3,6,UPI,4,10,70,No
+C0348,31,Male,Basic,404,6,2,Net Banking,9,23,20,No
+C0349,43,Female,Premium,1005,12,1,UPI,7,21,15,No
+C0350,43,Female,Premium,987,18,2,Debit Card,7,20,5,No
+C0351,29,Female,Basic,458,6,9,Net Banking,1,2,100,Yes
+C0352,50,Male,Premium,1007,18,0,Credit Card,10,25,5,No
+C0353,42,Female,Enterprise,1630,18,0,Credit Card,9,30,5,No
+C0354,18,Male,Premium,992,24,0,UPI,9,31,5,No
+C0355,38,Female,Premium,938,6,0,Net Banking,9,30,15,No
+C0356,35,Female,Premium,1042,12,1,Credit Card,8,22,5,No
+C0357,32,Female,Basic,455,3,3,UPI,7,18,35,Yes
+C0358,39,Male,Basic,431,36,0,Credit Card,9,24,5,No
+C0359,38,Male,Basic,460,12,0,UPI,10,30,10,No
+C0360,18,Male,Premium,954,12,2,Debit Card,9,24,5,No
+C0361,45,Male,Basic,447,3,0,Debit Card,10,22,20,No
+C0362,32,Female,Basic,456,3,1,Credit Card,8,16,20,No
+C0363,26,Male,Basic,470,18,2,Debit Card,8,19,5,No
+C0364,38,Female,Basic,361,48,4,UPI,7,19,5,No
+C0365,32,Female,Premium,1063,48,2,Debit Card,8,24,5,No
+C0366,18,Female,Basic,439,36,2,UPI,8,21,5,No
+C0367,57,Male,Premium,986,6,0,Credit Card,10,26,15,No
+C0368,54,Male,Basic,486,18,0,UPI,9,22,5,No
+C0369,34,Female,Basic,481,36,4,UPI,7,21,15,No
+C0370,37,Female,Basic,438,3,1,UPI,9,26,20,No
+C0371,42,Female,Basic,473,36,0,Credit Card,10,27,5,No
+C0372,32,Female,Basic,416,36,7,Net Banking,3,10,65,No
+C0373,34,Male,Premium,1004,3,3,UPI,5,14,45,Yes
+C0374,43,Female,Premium,1002,48,4,Credit Card,5,13,15,No
+C0375,33,Female,Basic,396,60,4,Credit Card,6,16,5,No
+C0376,20,Male,Basic,441,12,1,Debit Card,7,18,20,No
+C0377,31,Male,Premium,943,18,2,UPI,9,30,5,No
+C0378,29,Male,Premium,942,12,0,Credit Card,9,29,5,No
+C0379,39,Male,Basic,462,12,0,UPI,9,26,10,No
+C0380,40,Female,Premium,1076,36,1,Credit Card,7,18,5,No
+C0381,30,Male,Basic,473,3,0,Debit Card,9,29,20,No
+C0382,44,Female,Enterprise,1903,12,1,Credit Card,8,26,5,No
+C0383,36,Male,Premium,904,36,5,UPI,4,10,45,Yes
+C0384,18,Female,Basic,461,6,4,UPI,7,20,35,No
+C0385,24,Female,Premium,973,48,1,UPI,8,23,5,No
+C0386,40,Female,Basic,411,18,0,Credit Card,9,24,5,No
+C0387,33,Male,Basic,459,3,4,UPI,6,10,45,No
+C0388,47,Female,Basic,410,12,1,Credit Card,8,16,10,No
+C0389,39,Male,Basic,437,3,0,UPI,10,28,20,No
+C0390,34,Male,Basic,445,36,0,Credit Card,9,28,5,No
+C0391,35,Female,Basic,476,24,2,Credit Card,8,22,5,No
+C0392,37,Female,Basic,454,12,0,UPI,9,24,10,No
+C0393,29,Female,Premium,872,48,0,UPI,9,26,5,No
+C0394,24,Female,Premium,942,6,0,Credit Card,9,30,15,No
+C0395,18,Male,Basic,440,12,4,UPI,5,11,40,No
+C0396,37,Female,Basic,538,48,1,UPI,8,16,5,No
+C0397,63,Male,Basic,457,24,2,Net Banking,9,22,5,No
+C0398,49,Male,Basic,409,18,0,UPI,10,28,5,No
+C0399,20,Female,Basic,478,36,0,Credit Card,10,23,5,Yes
+C0400,33,Female,Basic,438,24,0,Credit Card,9,26,5,No
+C0401,29,Male,Basic,408,18,0,Credit Card,9,24,5,No
+C0402,46,Male,Premium,925,24,7,UPI,3,8,60,No
+C0403,39,Male,Basic,441,12,0,UPI,10,30,10,No
+C0404,40,Male,Premium,854,6,1,Credit Card,9,26,15,No
+C0405,33,Female,Enterprise,1834,48,2,Debit Card,8,25,5,No
+C0406,18,Female,Basic,482,3,0,Debit Card,10,29,20,No
+C0407,30,Female,Basic,447,12,0,Credit Card,9,25,10,No
+C0408,21,Female,Basic,457,3,7,UPI,1,4,95,Yes
+C0409,60,Male,Basic,559,60,0,UPI,10,30,5,No
+C0410,25,Female,Basic,461,18,0,UPI,10,28,5,No
+C0411,43,Female,Basic,461,48,0,Net Banking,10,26,5,No
+C0412,45,Male,Premium,843,6,0,UPI,9,26,15,No
+C0413,30,Female,Basic,518,24,0,Credit Card,10,26,5,No
+C0414,40,Male,Enterprise,1724,12,1,UPI,9,29,5,No
+C0415,38,Female,Basic,454,3,0,UPI,9,23,20,No
+C0416,27,Female,Basic,402,60,4,Debit Card,7,16,5,No
+C0417,22,Male,Premium,1007,12,3,UPI,6,16,20,No
+C0418,38,Male,Premium,991,3,1,Net Banking,8,22,15,No
+C0419,41,Female,Basic,442,6,1,UPI,9,23,20,No
+C0420,37,Male,Premium,972,3,5,Net Banking,3,11,70,Yes
+C0421,18,Female,Basic,461,12,0,Debit Card,9,24,10,No
+C0422,29,Male,Basic,397,3,0,UPI,10,26,20,No
+C0423,46,Male,Premium,956,3,0,UPI,10,31,15,No
+C0424,22,Male,Premium,1050,3,1,Debit Card,9,30,15,No
+C0425,34,Female,Basic,430,3,0,Debit Card,10,22,20,No
+C0426,36,Male,Premium,1002,18,3,UPI,7,18,10,No
+C0427,25,Female,Premium,910,3,1,Credit Card,9,29,15,No
+C0428,42,Female,Basic,366,12,6,Credit Card,3,8,75,Yes
+C0429,39,Female,Basic,428,12,1,Debit Card,8,20,10,No
+C0430,38,Female,Basic,419,12,0,UPI,9,23,10,No
+C0431,36,Female,Basic,505,12,3,UPI,5,11,40,No
+C0432,43,Female,Basic,383,12,2,UPI,8,18,10,No
+C0433,36,Male,Basic,416,24,1,Credit Card,9,26,5,No
+C0434,39,Male,Premium,1017,6,1,Credit Card,7,22,25,No
+C0435,25,Female,Basic,555,6,1,UPI,7,22,30,No
+C0436,27,Male,Premium,950,12,1,UPI,8,18,5,No
+C0437,31,Female,Basic,373,24,3,Credit Card,7,19,15,No
+C0438,24,Female,Enterprise,1668,6,4,UPI,5,15,40,No
+C0439,26,Male,Basic,433,6,3,Debit Card,6,16,35,No
+C0440,31,Male,Basic,420,24,0,Debit Card,10,23,5,No
+C0441,46,Female,Basic,456,6,1,UPI,7,20,30,No
+C0442,47,Male,Premium,900,12,0,Credit Card,10,25,5,No
+C0443,21,Male,Premium,1049,24,1,UPI,8,18,5,No
+C0444,37,Female,Basic,486,36,0,UPI,9,30,5,No
+C0445,24,Male,Basic,481,24,1,Credit Card,8,22,5,No
+C0446,37,Female,Premium,882,3,2,Debit Card,9,32,15,No
+C0447,35,Female,Basic,472,24,1,Net Banking,9,25,5,No
+C0448,36,Male,Basic,511,18,0,UPI,9,26,5,No
+C0449,29,Male,Premium,924,6,4,UPI,7,19,30,No
+C0450,34,Female,Premium,1025,36,0,Credit Card,9,24,5,No
+C0451,28,Male,Premium,881,3,5,Net Banking,4,8,65,Yes
+C0452,29,Female,Basic,420,6,3,Debit Card,7,20,35,Yes
+C0453,27,Male,Premium,951,18,0,Credit Card,9,26,5,No
+C0454,28,Male,Premium,984,24,2,Net Banking,7,24,5,No
+C0455,33,Female,Basic,471,3,2,UPI,7,19,30,No
+C0456,36,Female,Basic,500,36,9,Net Banking,2,1,85,Yes
+C0457,30,Female,Basic,405,60,4,Net Banking,7,22,5,No
+C0458,36,Female,Enterprise,1581,3,4,Net Banking,5,21,40,No
+C0459,41,Female,Basic,436,24,0,Debit Card,10,26,5,No
+C0460,28,Male,Basic,505,48,1,Credit Card,9,25,5,No
+C0461,22,Male,Basic,390,48,0,UPI,10,24,5,No
+C0462,41,Male,Basic,392,6,0,UPI,9,25,20,No
+C0463,28,Male,Enterprise,1878,18,1,Debit Card,8,27,5,No
+C0464,35,Male,Basic,424,12,0,Debit Card,10,30,10,No
+C0465,24,Female,Enterprise,1721,18,1,UPI,7,24,5,No
+C0466,26,Female,Premium,892,12,2,UPI,9,32,5,No
+C0467,30,Male,Premium,856,24,5,Debit Card,4,10,45,Yes
+C0468,41,Female,Enterprise,1828,36,0,Net Banking,9,30,5,No
+C0469,43,Female,Basic,441,6,0,Debit Card,10,27,20,No
+C0470,41,Female,Basic,459,6,2,Credit Card,9,22,20,No
+C0471,36,Female,Basic,440,6,3,Net Banking,5,11,50,No
+C0472,47,Female,Basic,453,48,1,UPI,9,22,5,No
+C0473,25,Male,Basic,381,3,9,UPI,1,1,100,Yes
+C0474,25,Female,Basic,424,24,6,Debit Card,3,6,65,No
+C0475,45,Male,Premium,912,36,1,Debit Card,9,26,5,No
+C0476,47,Female,Basic,485,3,0,Debit Card,9,22,20,No
+C0477,30,Female,Basic,552,3,3,Credit Card,6,14,35,No
+C0478,26,Male,Basic,462,18,0,Net Banking,10,24,5,No
+C0479,26,Male,Basic,502,3,6,UPI,5,14,60,Yes
+C0480,25,Male,Basic,477,3,7,Debit Card,2,4,95,Yes
+C0481,33,Male,Enterprise,1705,12,2,UPI,7,21,10,No
+C0482,27,Female,Basic,417,18,3,Credit Card,5,16,30,Yes
+C0483,39,Female,Basic,398,3,1,Credit Card,7,19,30,No
+C0484,29,Male,Premium,960,36,0,Credit Card,10,30,5,No
+C0485,27,Female,Premium,1046,3,3,UPI,6,17,30,No
+C0486,25,Male,Basic,429,36,2,UPI,9,23,5,No
+C0487,59,Female,Basic,428,18,0,Credit Card,9,26,5,No
+C0488,44,Male,Enterprise,1784,12,0,Debit Card,10,31,5,No
+C0489,31,Female,Basic,549,48,1,Credit Card,8,19,5,No
+C0490,27,Male,Basic,422,6,2,UPI,9,27,20,No
+C0491,32,Male,Basic,392,36,3,Credit Card,6,11,15,No
+C0492,27,Female,Basic,487,24,1,Credit Card,9,22,5,No
+C0493,28,Male,Basic,421,36,1,Net Banking,7,19,10,No
+C0494,35,Male,Basic,447,36,1,Net Banking,9,22,5,No
+C0495,51,Male,Enterprise,1682,36,0,UPI,9,27,5,No
+C0496,27,Male,Enterprise,1510,18,2,UPI,9,33,5,No
+C0497,42,Male,Basic,456,3,0,Credit Card,9,30,20,No
+C0498,30,Male,Premium,952,24,7,UPI,2,6,60,Yes
+C0499,27,Male,Premium,935,24,0,Credit Card,10,30,5,No
+C0500,29,Male,Premium,957,6,0,UPI,9,26,15,No
+C0501,31,Female,Premium,1051,12,5,Debit Card,4,10,55,No
+C0502,30,Female,Enterprise,1779,12,0,Credit Card,10,35,5,No
+C0503,34,Female,Premium,938,3,4,UPI,6,15,30,No
+C0504,34,Female,Premium,812,48,2,Debit Card,9,26,5,No
+C0505,36,Female,Basic,431,18,5,UPI,4,9,50,No
+C0506,32,Female,Premium,976,36,1,UPI,9,29,5,No
+C0507,25,Female,Basic,534,18,2,Debit Card,7,22,10,No
+C0508,29,Female,Basic,379,12,1,UPI,9,27,10,No
+C0509,28,Female,Basic,501,12,2,UPI,9,29,10,No
+C0510,26,Female,Basic,483,18,0,Credit Card,10,22,5,No
+C0511,27,Female,Basic,443,3,0,Debit Card,10,24,20,No
+C0512,41,Female,Basic,424,3,2,UPI,9,23,20,No
+C0513,33,Male,Enterprise,1794,36,3,Credit Card,7,24,5,No
+C0514,25,Female,Premium,979,24,3,Credit Card,5,14,25,Yes
+C0515,29,Female,Basic,477,12,0,UPI,10,22,10,No
+C0516,28,Female,Basic,471,12,0,Credit Card,10,23,10,No
+C0517,27,Female,Basic,418,3,0,UPI,9,27,20,No
+C0518,49,Male,Basic,486,18,2,Credit Card,7,20,10,No
+C0519,24,Male,Premium,953,36,1,Credit Card,9,32,5,No
+C0520,24,Male,Premium,931,18,1,UPI,9,26,5,No
+C0521,21,Female,Basic,395,6,6,Credit Card,3,9,85,Yes
+C0522,44,Male,Basic,376,18,2,Net Banking,9,22,5,No
+C0523,49,Male,Premium,857,48,7,Debit Card,2,6,50,Yes
+C0524,39,Male,Basic,378,3,3,Credit Card,6,10,45,Yes
+C0525,46,Female,Premium,1014,6,0,Credit Card,10,27,15,No
+C0526,39,Female,Premium,999,18,4,Credit Card,6,14,10,No
+C0527,34,Male,Basic,424,18,4,Debit Card,5,12,30,No
+C0528,44,Male,Basic,484,12,0,Net Banking,9,27,10,No
+C0529,29,Male,Premium,995,3,9,Credit Card,3,12,80,Yes
+C0530,18,Male,Basic,487,12,2,Credit Card,7,22,20,No
+C0531,43,Male,Premium,936,24,3,UPI,6,12,10,No
+C0532,38,Male,Basic,465,12,1,UPI,7,20,20,No
+C0533,37,Male,Premium,993,18,2,Credit Card,7,21,5,No
+C0534,37,Female,Premium,939,3,6,Net Banking,5,18,55,Yes
+C0535,50,Female,Basic,522,60,3,UPI,6,14,5,No
+C0536,39,Female,Premium,962,18,3,UPI,5,13,25,No
+C0537,26,Male,Basic,433,3,2,UPI,8,20,20,No
+C0538,46,Male,Premium,945,3,9,Debit Card,2,4,100,Yes
+C0539,35,Male,Basic,457,18,0,Credit Card,10,26,5,No
+C0540,25,Female,Basic,466,18,2,Credit Card,8,22,5,No
+C0541,19,Male,Basic,475,36,1,UPI,8,22,5,No
+C0542,49,Female,Basic,412,3,1,UPI,7,17,30,No
+C0543,33,Male,Basic,466,36,0,Credit Card,10,23,5,No
+C0544,18,Male,Basic,487,48,0,UPI,9,24,5,No
+C0545,26,Male,Premium,959,6,0,UPI,10,32,15,No
+C0546,48,Male,Basic,438,12,2,UPI,8,21,10,No
+C0547,39,Female,Premium,934,6,0,Debit Card,10,32,15,No
+C0548,24,Male,Enterprise,1746,18,3,Net Banking,6,20,5,No
+C0549,24,Female,Basic,479,60,3,Credit Card,5,13,20,No
+C0550,32,Female,Premium,1015,18,2,UPI,7,24,5,No
+C0551,42,Male,Enterprise,1593,6,0,UPI,9,33,10,No
+C0552,28,Female,Premium,906,12,1,Credit Card,9,24,5,No
+C0553,22,Male,Premium,922,18,1,UPI,8,18,5,No
+C0554,22,Female,Basic,421,24,4,UPI,6,13,15,No
+C0555,20,Female,Basic,440,12,10,Credit Card,2,3,95,Yes
+C0556,47,Male,Basic,439,24,0,Credit Card,9,30,5,No
+C0557,27,Male,Premium,851,3,3,Net Banking,5,17,45,Yes
+C0558,42,Male,Basic,404,48,2,UPI,9,24,5,No
+C0559,38,Female,Basic,474,12,4,Credit Card,5,16,40,No
+C0560,32,Male,Basic,483,6,2,Credit Card,9,24,20,No
+C0561,18,Female,Premium,870,3,0,Credit Card,10,31,15,No
+C0562,37,Female,Basic,505,6,1,UPI,7,22,30,No
+C0563,18,Male,Premium,910,60,2,Credit Card,9,28,5,No
+C0564,46,Female,Basic,448,36,0,Credit Card,9,29,5,No
+C0565,18,Female,Premium,837,24,0,Credit Card,10,28,5,No
+C0566,33,Male,Basic,496,36,10,UPI,1,1,85,Yes
+C0567,46,Female,Basic,457,3,0,Debit Card,10,29,20,No
+C0568,39,Male,Basic,452,3,4,UPI,6,15,35,No
+C0569,20,Female,Basic,402,18,2,UPI,8,22,5,No
+C0570,18,Female,Premium,856,3,1,Credit Card,7,21,25,No
+C0571,36,Male,Premium,992,48,1,Debit Card,9,25,5,No
+C0572,31,Female,Basic,433,3,0,Credit Card,9,24,20,No
+C0573,55,Male,Premium,930,18,1,Credit Card,7,19,5,No
+C0574,48,Female,Basic,394,12,1,Debit Card,8,18,10,No
+C0575,18,Male,Premium,1002,3,5,Credit Card,5,16,55,No
+C0576,34,Female,Premium,966,12,4,Net Banking,6,17,20,No
+C0577,44,Male,Premium,864,3,6,UPI,3,11,70,No
+C0578,20,Male,Premium,983,18,0,UPI,9,26,5,No
+C0579,41,Male,Basic,494,24,1,Credit Card,7,19,10,No
+C0580,36,Male,Basic,407,48,1,UPI,7,22,5,No
+C0581,27,Male,Basic,517,36,0,Credit Card,9,28,5,No
+C0582,30,Male,Enterprise,1661,3,0,UPI,10,33,10,No
+C0583,50,Male,Basic,479,6,0,Credit Card,10,23,20,No
+C0584,33,Male,Premium,1134,18,5,Net Banking,3,7,60,Yes
+C0585,34,Female,Enterprise,1718,24,4,Debit Card,6,18,5,No
+C0586,24,Female,Premium,1011,24,2,Credit Card,7,21,5,No
+C0587,29,Female,Basic,395,6,0,Credit Card,9,26,20,Yes
+C0588,34,Male,Basic,511,18,3,Net Banking,6,11,15,No
+C0589,46,Male,Basic,379,3,2,Credit Card,7,22,30,No
+C0590,49,Female,Basic,422,36,2,UPI,7,21,10,No
+C0591,33,Male,Basic,481,60,4,UPI,6,11,5,No
+C0592,46,Male,Premium,951,3,1,UPI,9,29,15,No
+C0593,37,Male,Basic,428,3,10,Net Banking,1,2,100,Yes
+C0594,45,Male,Basic,522,48,1,UPI,8,20,5,No
+C0595,31,Male,Basic,455,24,0,Credit Card,10,27,5,No
+C0596,29,Male,Basic,405,18,0,Credit Card,9,27,5,No
+C0597,21,Male,Enterprise,1718,18,2,Credit Card,8,21,5,No
+C0598,47,Male,Basic,508,18,1,UPI,9,29,5,No
+C0599,43,Male,Basic,430,3,1,Debit Card,9,25,20,No
+C0600,39,Male,Basic,470,36,2,Credit Card,7,20,10,No
+C0601,27,Female,Basic,424,3,0,UPI,10,23,20,No
+C0602,25,Female,Premium,947,36,0,UPI,10,25,5,No
+C0603,42,Female,Enterprise,1710,6,0,UPI,10,29,10,No
+C0604,18,Female,Basic,447,6,1,Credit Card,8,19,20,No
+C0605,26,Female,Enterprise,1813,60,3,Credit Card,7,21,5,No
+C0606,30,Male,Premium,936,36,1,Credit Card,9,30,5,No
+C0607,20,Male,Premium,1094,48,4,Credit Card,5,14,15,No
+C0608,18,Male,Basic,357,6,4,Credit Card,5,16,50,No
+C0609,48,Female,Basic,428,12,0,Debit Card,9,26,10,No
+C0610,22,Female,Premium,1029,3,4,Credit Card,7,21,30,No
+C0611,39,Male,Basic,390,3,0,UPI,10,24,20,No
+C0612,45,Male,Basic,396,18,3,Debit Card,7,17,15,No
+C0613,38,Male,Basic,433,36,4,Credit Card,6,14,15,No
+C0614,48,Male,Premium,943,3,2,UPI,7,18,25,Yes
+C0615,27,Male,Premium,905,24,5,Net Banking,5,16,35,No
+C0616,41,Male,Basic,477,6,1,Credit Card,9,23,20,No
+C0617,24,Female,Basic,457,3,1,UPI,8,21,20,No
+C0618,38,Male,Basic,441,6,0,UPI,9,28,20,No
+C0619,27,Male,Premium,1020,3,4,Net Banking,5,13,45,Yes
+C0620,36,Male,Basic,433,12,0,UPI,10,27,10,No
+C0621,31,Female,Basic,508,12,0,Debit Card,9,27,10,No
+C0622,19,Female,Basic,416,24,1,UPI,9,26,5,No
+C0623,40,Male,Basic,420,18,3,Credit Card,6,14,15,No
+C0624,27,Female,Basic,455,6,0,Net Banking,9,28,20,No
+C0625,28,Female,Basic,437,48,1,UPI,9,28,5,No
+C0626,31,Male,Enterprise,1849,24,2,Credit Card,7,25,5,No
+C0627,24,Male,Basic,484,36,0,UPI,9,23,5,No
+C0628,34,Female,Basic,472,3,2,Credit Card,9,23,20,No
+C0629,59,Female,Basic,443,6,1,UPI,7,22,30,No
+C0630,34,Male,Basic,423,12,5,Credit Card,4,9,60,Yes
+C0631,41,Male,Basic,472,36,0,Debit Card,10,27,5,No
+C0632,24,Female,Basic,494,36,0,UPI,10,22,5,No
+C0633,32,Male,Premium,1024,6,2,Debit Card,9,27,15,No
+C0634,34,Female,Enterprise,1804,36,1,UPI,8,22,5,No
+C0635,22,Male,Premium,985,36,1,Debit Card,9,26,5,No
+C0636,33,Female,Basic,402,36,1,Debit Card,8,22,5,No
+C0637,38,Male,Basic,458,36,5,UPI,5,11,40,No
+C0638,36,Male,Premium,1034,12,6,Debit Card,3,10,70,Yes
+C0639,22,Male,Premium,947,6,2,UPI,9,25,15,No
+C0640,31,Female,Enterprise,1891,36,0,Debit Card,10,32,5,No
+C0641,49,Male,Premium,944,18,4,UPI,7,24,10,No
+C0642,34,Female,Enterprise,1598,6,1,Debit Card,8,23,10,No
+C0643,43,Male,Premium,853,36,2,UPI,9,31,5,No
+C0644,38,Female,Basic,440,36,0,UPI,9,24,5,No
+C0645,38,Female,Basic,506,18,6,Debit Card,5,11,40,No
+C0646,26,Female,Basic,492,36,0,Debit Card,9,26,5,No
+C0647,31,Male,Basic,405,6,0,Debit Card,10,22,20,No
+C0648,29,Female,Basic,395,18,2,UPI,8,16,5,No
+C0649,34,Male,Basic,446,12,0,UPI,10,28,10,No
+C0650,28,Female,Premium,962,18,0,UPI,10,28,5,No
+C0651,43,Female,Basic,400,3,1,Credit Card,8,17,20,No
+C0652,38,Male,Enterprise,1690,48,2,UPI,8,26,5,No
+C0653,41,Female,Basic,445,18,0,UPI,10,28,5,No
+C0654,31,Female,Enterprise,1399,36,6,UPI,4,12,30,No
+C0655,18,Male,Basic,427,24,3,UPI,7,17,15,No
+C0656,30,Male,Basic,508,3,3,UPI,7,16,35,No
+C0657,39,Female,Basic,417,36,2,Credit Card,8,18,5,No
+C0658,52,Male,Basic,456,12,3,UPI,6,11,25,No
+C0659,48,Male,Premium,992,3,0,UPI,10,30,15,No
+C0660,37,Male,Enterprise,1812,24,1,Credit Card,7,23,5,No
+C0661,36,Male,Basic,526,18,0,Credit Card,9,23,5,No
+C0662,48,Female,Premium,975,6,2,UPI,9,32,15,No
+C0663,33,Female,Basic,479,6,0,Debit Card,9,25,20,No
+C0664,41,Female,Basic,426,6,2,Debit Card,9,30,20,No
+C0665,43,Female,Premium,1024,3,4,Debit Card,6,13,30,No
+C0666,33,Male,Basic,549,3,0,UPI,10,24,20,No
+C0667,36,Male,Basic,423,6,1,Credit Card,9,24,20,No
+C0668,19,Female,Enterprise,1658,24,1,Credit Card,9,28,5,No
+C0669,36,Male,Premium,992,48,1,Credit Card,9,24,5,No
+C0670,44,Female,Basic,504,6,1,Credit Card,8,22,20,No
+C0671,23,Female,Enterprise,1688,3,0,Debit Card,10,31,10,No
+C0672,50,Female,Premium,953,12,0,Debit Card,9,31,5,No
+C0673,37,Male,Premium,925,12,2,Net Banking,8,18,5,No
+C0674,20,Female,Basic,416,12,2,Net Banking,7,21,20,No
+C0675,40,Female,Basic,469,18,1,UPI,8,17,5,No
+C0676,20,Male,Basic,492,24,0,Credit Card,9,29,5,No
+C0677,23,Male,Basic,440,24,3,UPI,6,16,15,No
+C0678,45,Female,Basic,416,3,3,Credit Card,5,15,50,Yes
+C0679,33,Female,Basic,410,18,0,UPI,10,28,5,No
+C0680,33,Female,Basic,436,18,1,UPI,9,23,5,No
+C0681,23,Female,Basic,379,24,1,UPI,8,22,5,No
+C0682,39,Male,Basic,508,18,7,Debit Card,3,6,65,Yes
+C0683,31,Male,Premium,1010,18,1,UPI,7,21,5,No
+C0684,40,Male,Premium,981,18,0,Credit Card,10,29,5,No
+C0685,25,Male,Basic,513,36,2,UPI,7,19,10,No
+C0686,40,Female,Premium,828,6,2,Debit Card,7,20,25,No
+C0687,50,Male,Premium,955,18,4,UPI,6,12,10,No
+C0688,40,Female,Basic,448,36,0,Credit Card,10,29,5,No
+C0689,21,Male,Basic,504,36,4,UPI,6,13,15,No
+C0690,27,Male,Basic,464,6,2,UPI,8,18,20,No
+C0691,40,Female,Premium,980,24,0,UPI,9,30,5,No
+C0692,18,Female,Basic,468,3,1,UPI,9,25,20,No
+C0693,45,Female,Premium,1007,6,0,Net Banking,10,31,15,No
+C0694,33,Female,Basic,508,36,0,Debit Card,10,22,5,No
+C0695,18,Male,Premium,968,6,8,UPI,1,3,100,No
+C0696,28,Male,Enterprise,1649,24,6,Credit Card,3,13,45,Yes
+C0697,43,Male,Basic,472,12,0,UPI,10,27,10,No
+C0698,23,Female,Basic,426,3,1,Debit Card,7,19,30,No
+C0699,47,Female,Basic,400,6,2,Net Banking,9,22,20,No
+C0700,37,Female,Premium,1036,24,1,Debit Card,8,21,5,No
+C0701,44,Female,Basic,469,48,3,Net Banking,6,13,5,No
+C0702,24,Female,Premium,966,6,1,UPI,8,24,15,No
+C0703,27,Male,Basic,465,60,1,Debit Card,8,18,5,Yes
+C0704,45,Male,Basic,424,36,2,Credit Card,9,28,5,No
+C0705,35,Male,Premium,941,6,0,UPI,9,31,15,No
+C0706,33,Female,Enterprise,1778,48,1,Credit Card,8,23,5,No
+C0707,26,Male,Basic,399,24,0,Net Banking,9,28,5,No
+C0708,23,Female,Basic,450,6,0,Credit Card,10,25,20,No
+C0709,37,Female,Premium,1018,6,10,Credit Card,3,10,90,Yes
+C0710,41,Female,Basic,430,60,3,UPI,5,14,20,No
+C0711,41,Male,Premium,917,6,2,Credit Card,7,19,25,Yes
+C0712,18,Male,Basic,492,12,4,Debit Card,6,16,25,No
+C0713,42,Male,Basic,444,12,0,UPI,10,25,10,No
+C0714,30,Female,Basic,413,60,0,Debit Card,9,29,5,No
+C0715,34,Female,Basic,482,3,1,UPI,8,21,20,No
+C0716,18,Male,Basic,497,36,2,Credit Card,7,19,10,No
+C0717,28,Female,Premium,883,24,5,Credit Card,5,18,35,Yes
+C0718,41,Male,Basic,416,12,1,UPI,8,22,10,No
+C0719,43,Male,Basic,486,6,2,Credit Card,7,17,30,Yes
+C0720,27,Male,Basic,444,3,0,Credit Card,10,25,20,No
+C0721,35,Male,Basic,475,6,5,UPI,4,8,70,Yes
+C0722,27,Male,Premium,943,12,0,Credit Card,10,31,5,No
+C0723,39,Male,Basic,502,3,1,UPI,8,17,20,Yes
+C0724,26,Female,Basic,473,3,0,UPI,9,30,20,No
+C0725,37,Female,Premium,981,18,3,UPI,6,12,10,No
+C0726,39,Male,Basic,414,24,4,Credit Card,6,16,15,No
+C0727,47,Female,Basic,439,36,0,Debit Card,9,25,5,No
+C0728,41,Male,Premium,1032,18,0,Credit Card,10,31,5,No
+C0729,34,Female,Premium,976,36,2,Credit Card,7,23,5,No
+C0730,25,Male,Enterprise,1663,24,0,Debit Card,10,31,5,No
+C0731,44,Female,Basic,389,18,0,UPI,10,28,5,No
+C0732,31,Male,Basic,441,3,3,Debit Card,6,10,45,No
+C0733,43,Male,Enterprise,1385,36,0,UPI,9,32,5,No
+C0734,30,Male,Basic,467,36,5,Debit Card,3,8,65,Yes
+C0735,25,Female,Basic,425,6,2,UPI,8,18,20,No
+C0736,36,Female,Basic,451,18,1,UPI,8,19,5,No
+C0737,38,Female,Premium,907,3,1,Debit Card,7,24,25,No
+C0738,39,Female,Basic,388,3,5,Credit Card,5,12,60,Yes
+C0739,31,Male,Basic,459,18,1,Credit Card,8,18,5,No
+C0740,53,Male,Premium,896,24,4,Net Banking,5,14,25,No
+C0741,30,Female,Basic,428,12,0,Debit Card,10,22,10,No
+C0742,28,Male,Basic,525,6,0,Credit Card,10,29,20,No
+C0743,38,Male,Basic,445,48,2,Debit Card,9,27,5,No
+C0744,36,Female,Basic,433,6,0,Debit Card,10,25,20,No
+C0745,39,Male,Basic,400,18,1,Debit Card,8,21,5,No
+C0746,41,Male,Premium,937,12,0,Debit Card,9,25,5,No
+C0747,30,Male,Basic,477,6,3,Net Banking,5,15,50,No
+C0748,21,Female,Basic,506,12,0,UPI,10,29,10,No
+C0749,49,Male,Premium,912,3,6,Credit Card,5,14,55,Yes
+C0750,27,Female,Basic,432,6,0,UPI,9,22,20,No
+C0751,18,Male,Premium,889,12,5,UPI,4,8,55,Yes
+C0752,32,Female,Enterprise,1857,3,0,UPI,10,30,10,No
+C0753,42,Female,Basic,467,24,2,UPI,9,26,5,No
+C0754,25,Female,Basic,437,3,0,Debit Card,10,30,20,No
+C0755,21,Male,Premium,997,12,1,UPI,8,18,5,No
+C0756,42,Female,Basic,457,48,7,UPI,3,7,55,Yes
+C0757,35,Female,Enterprise,1575,12,0,Credit Card,10,34,5,No
+C0758,43,Male,Basic,405,24,4,Credit Card,5,15,30,No
+C0759,39,Female,Basic,440,36,0,UPI,10,29,5,No
+C0760,49,Female,Premium,1028,18,2,UPI,9,28,5,No
+C0761,30,Male,Basic,468,6,3,Credit Card,7,22,35,No
+C0762,35,Male,Basic,359,12,0,Credit Card,9,30,10,No
+C0763,44,Male,Basic,472,18,1,UPI,8,18,5,No
+C0764,28,Male,Enterprise,1793,12,0,UPI,10,35,5,No
+C0765,47,Female,Enterprise,1590,24,2,Debit Card,7,24,5,No
+C0766,33,Female,Premium,913,18,0,Credit Card,9,30,5,No
+C0767,18,Male,Enterprise,1641,18,1,Debit Card,8,24,5,No
+C0768,44,Male,Basic,414,6,0,Credit Card,9,24,20,No
+C0769,46,Male,Premium,855,36,4,Credit Card,6,17,10,No
+C0770,48,Female,Premium,1023,18,2,Net Banking,7,24,5,No
+C0771,31,Female,Basic,457,24,9,Debit Card,3,5,85,Yes
+C0772,41,Female,Premium,896,36,3,UPI,6,16,10,No
+C0773,30,Female,Premium,935,24,9,UPI,2,7,70,Yes
+C0774,37,Female,Premium,1017,24,0,UPI,10,31,5,No
+C0775,33,Female,Enterprise,1609,6,2,Debit Card,8,26,10,No
+C0776,43,Female,Basic,451,36,2,UPI,9,30,5,No
+C0777,29,Male,Basic,433,3,0,Credit Card,10,22,20,No
+C0778,70,Female,Basic,447,6,1,Debit Card,9,26,20,No
+C0779,33,Male,Enterprise,1557,48,3,UPI,6,19,5,No
+C0780,41,Male,Premium,1013,6,0,Credit Card,10,28,15,No
+C0781,37,Male,Basic,425,6,1,Credit Card,9,28,20,No
+C0782,48,Male,Basic,394,24,0,UPI,9,27,5,No
+C0783,34,Male,Premium,859,6,2,UPI,8,24,15,No
+C0784,30,Male,Premium,1022,12,0,Credit Card,9,31,5,No
+C0785,36,Female,Basic,490,3,1,Credit Card,9,24,20,No
+C0786,33,Male,Basic,477,3,1,Credit Card,9,24,20,No
+C0787,48,Female,Basic,465,36,1,UPI,8,18,5,No
+C0788,40,Male,Premium,829,48,2,UPI,7,21,5,No
+C0789,39,Female,Premium,925,18,0,Credit Card,9,29,5,No
+C0790,34,Female,Basic,418,36,2,Debit Card,9,25,5,No
+C0791,38,Female,Premium,993,3,1,UPI,8,18,15,No
+C0792,26,Male,Basic,422,3,0,UPI,10,22,20,No
+C0793,54,Female,Basic,428,12,1,Debit Card,9,23,10,No
+C0794,35,Male,Basic,461,6,0,UPI,10,23,20,No
+C0795,39,Male,Premium,898,36,0,UPI,9,25,5,No
+C0796,28,Male,Basic,435,3,6,Credit Card,4,5,80,Yes
+C0797,33,Male,Basic,521,18,1,Credit Card,8,21,5,No
+C0798,35,Female,Premium,864,36,0,Debit Card,9,27,5,No
+C0799,45,Male,Premium,904,48,5,Credit Card,5,14,25,No
+C0800,42,Female,Basic,401,6,0,Credit Card,9,27,20,No
+C0801,46,Female,Premium,917,36,3,UPI,6,18,10,No
+C0802,31,Male,Enterprise,1573,6,0,Debit Card,10,30,10,No
+C0803,21,Male,Premium,1039,36,1,Credit Card,9,26,5,No
+C0804,56,Male,Premium,865,24,1,Debit Card,8,19,5,No
+C0805,40,Female,Premium,958,6,2,Credit Card,9,27,15,No
+C0806,18,Female,Basic,430,3,0,Credit Card,10,27,20,No
+C0807,48,Female,Premium,1088,36,1,Credit Card,7,22,5,No
+C0808,41,Female,Basic,483,12,0,UPI,10,24,10,No
+C0809,42,Female,Basic,461,48,0,Debit Card,10,30,5,No
+C0810,32,Female,Premium,958,18,2,Credit Card,9,25,5,No
+C0811,25,Female,Enterprise,1893,3,6,Debit Card,3,13,65,Yes
+C0812,42,Female,Premium,1017,3,1,Debit Card,8,21,15,No
+C0813,47,Male,Basic,485,24,2,UPI,7,16,10,No
+C0814,20,Female,Basic,420,3,0,Debit Card,9,28,20,No
+C0815,28,Male,Basic,458,12,0,UPI,9,23,10,No
+C0816,59,Male,Premium,984,6,1,Credit Card,9,26,15,No
+C0817,40,Female,Enterprise,1729,12,2,UPI,9,32,5,No
+C0818,29,Male,Enterprise,1727,24,0,UPI,10,29,5,No
+C0819,37,Female,Premium,1070,18,2,Credit Card,9,27,5,No
+C0820,36,Male,Basic,475,18,0,Debit Card,9,29,5,No
+C0821,52,Female,Basic,438,18,0,Credit Card,9,25,5,No
+C0822,50,Female,Basic,487,36,0,Debit Card,10,30,5,Yes
+C0823,31,Male,Basic,448,3,0,Net Banking,10,25,20,No
+C0824,41,Female,Premium,948,3,5,Debit Card,5,17,55,No
+C0825,38,Male,Basic,430,48,1,Credit Card,7,22,5,No
+C0826,51,Male,Basic,437,48,9,Debit Card,1,2,75,Yes
+C0827,40,Male,Basic,484,6,1,Net Banking,8,18,20,No
+C0828,22,Female,Basic,382,18,2,UPI,8,18,5,No
+C0829,35,Male,Premium,956,6,4,Debit Card,6,17,30,No
+C0830,39,Male,Premium,906,12,0,Credit Card,10,27,5,Yes
+C0831,31,Male,Premium,880,48,1,UPI,8,23,5,No
+C0832,42,Female,Basic,412,48,2,Credit Card,7,22,5,No
+C0833,35,Female,Enterprise,1723,24,0,UPI,9,28,5,No
+C0834,50,Male,Enterprise,1733,3,0,Net Banking,10,28,10,No
+C0835,35,Female,Premium,951,3,2,Debit Card,7,23,25,No
+C0836,39,Female,Premium,831,3,2,Debit Card,8,19,15,No
+C0837,53,Female,Basic,485,6,0,UPI,9,22,20,Yes
+C0838,38,Male,Basic,510,3,0,UPI,10,24,20,No
+C0839,36,Male,Enterprise,1775,24,2,UPI,7,23,5,No
+C0840,49,Male,Premium,917,3,1,Credit Card,9,30,15,No
+C0841,34,Male,Basic,402,36,1,UPI,9,25,5,No
+C0842,39,Male,Premium,941,3,2,UPI,7,20,25,Yes
+C0843,36,Male,Basic,497,12,4,UPI,5,11,40,Yes
+C0844,44,Male,Basic,457,6,0,UPI,10,30,20,Yes
+C0845,48,Male,Basic,490,12,2,UPI,9,24,10,No
+C0846,33,Male,Basic,463,36,0,UPI,10,27,5,No
+C0847,34,Female,Basic,487,24,2,Credit Card,7,22,10,Yes
+C0848,50,Female,Basic,459,24,2,Debit Card,7,19,10,No
+C0849,48,Male,Basic,481,24,1,Credit Card,8,19,5,Yes
+C0850,39,Male,Basic,476,12,1,UPI,8,22,10,No
+C0851,57,Female,Basic,447,18,2,Net Banking,7,17,10,No
+C0852,39,Female,Basic,468,6,2,Credit Card,7,20,30,Yes
+C0853,34,Male,Premium,938,6,0,Credit Card,10,31,15,No
+C0854,26,Female,Basic,436,24,0,Debit Card,9,29,5,No
+C0855,43,Male,Premium,930,12,3,Debit Card,5,16,35,No
+C0856,45,Male,Basic,423,36,1,Net Banking,8,19,5,No
+C0857,27,Female,Basic,415,12,1,Credit Card,8,17,10,No
+C0858,25,Female,Enterprise,1908,24,0,Net Banking,9,30,5,No
+C0859,40,Male,Basic,462,12,0,Debit Card,10,23,10,Yes
+C0860,51,Male,Basic,527,3,0,UPI,10,29,20,No
+C0861,32,Male,Premium,871,36,1,Net Banking,8,24,5,No
+C0862,27,Female,Basic,449,18,3,Debit Card,5,11,30,No
+C0863,34,Male,Premium,1012,24,6,Credit Card,5,15,35,No
+C0864,40,Male,Premium,876,3,0,Credit Card,10,27,15,Yes
+C0865,35,Female,Basic,433,24,4,UPI,5,12,30,No
+C0866,29,Male,Premium,962,18,1,UPI,9,25,5,No
+C0867,25,Male,Basic,432,24,0,UPI,10,25,5,No
+C0868,37,Male,Basic,389,48,1,UPI,9,28,5,No
+C0869,34,Female,Premium,1103,6,2,UPI,9,31,15,No
+C0870,34,Male,Basic,477,24,2,UPI,7,20,10,No
+C0871,35,Male,Basic,405,18,0,Debit Card,9,22,5,No
+C0872,40,Male,Basic,429,24,0,Debit Card,10,23,5,No
+C0873,18,Male,Basic,474,18,0,Debit Card,10,23,5,No
+C0874,34,Male,Basic,470,12,2,UPI,9,27,10,No
+C0875,25,Female,Premium,1072,6,0,UPI,10,28,15,No
+C0876,40,Female,Basic,453,12,1,Debit Card,7,20,20,Yes
+C0877,47,Female,Premium,977,18,7,Debit Card,2,5,70,Yes
+C0878,39,Male,Premium,870,60,0,Debit Card,10,25,5,No
+C0879,33,Female,Basic,415,12,1,Credit Card,8,18,10,No
+C0880,50,Male,Premium,1100,12,0,Credit Card,9,32,5,No
+C0881,34,Female,Basic,403,6,2,UPI,7,18,30,Yes
+C0882,39,Female,Premium,925,3,3,UPI,6,12,30,Yes
+C0883,27,Female,Basic,409,12,3,Credit Card,6,10,35,No
+C0884,18,Female,Basic,333,18,0,Credit Card,9,29,5,No
+C0885,18,Female,Enterprise,1574,18,0,Credit Card,9,35,5,No
+C0886,56,Female,Basic,449,12,2,UPI,7,22,20,No
+C0887,36,Male,Basic,484,18,0,Credit Card,10,26,5,No
+C0888,35,Male,Premium,1099,6,5,Credit Card,5,17,55,No
+C0889,24,Male,Premium,1129,60,1,Debit Card,8,24,5,No
+C0890,22,Female,Basic,473,24,1,UPI,8,20,5,No
+C0891,35,Male,Basic,459,6,2,Credit Card,7,17,30,No
+C0892,28,Female,Basic,496,18,3,Credit Card,5,16,30,Yes
+C0893,38,Male,Basic,410,3,3,UPI,7,20,35,Yes
+C0894,52,Male,Premium,992,36,0,Credit Card,10,29,5,Yes
+C0895,32,Male,Premium,1000,18,3,Debit Card,7,23,10,No
+C0896,28,Male,Premium,976,3,0,UPI,10,24,15,No
+C0897,20,Female,Premium,986,12,0,UPI,9,25,5,No
+C0898,23,Female,Basic,485,6,0,Debit Card,9,25,20,No
+C0899,33,Female,Premium,837,36,1,UPI,9,32,5,No
+C0900,35,Male,Premium,908,12,3,Credit Card,6,14,20,No
+C0901,41,Male,Basic,465,18,0,UPI,10,26,5,No
+C0902,27,Female,Premium,876,18,1,UPI,9,32,5,No
+C0903,21,Female,Premium,829,6,7,UPI,3,10,80,Yes
+C0904,51,Female,Premium,888,48,10,Debit Card,2,6,60,Yes
+C0905,30,Male,Basic,479,24,1,Credit Card,8,16,5,No
+C0906,37,Male,Premium,880,24,0,UPI,10,32,5,No
+C0907,18,Female,Basic,437,6,4,Credit Card,5,12,50,Yes
+C0908,21,Female,Enterprise,1594,18,9,Credit Card,3,13,55,No
+C0909,56,Female,Premium,987,48,2,UPI,9,27,5,No
+C0910,27,Male,Premium,903,24,0,UPI,10,27,5,No
+C0911,35,Female,Enterprise,1722,24,0,UPI,10,27,5,No
+C0912,47,Male,Basic,446,24,2,Debit Card,9,22,5,No
+C0913,35,Female,Basic,435,3,1,Credit Card,9,30,20,No
+C0914,39,Male,Basic,419,3,0,UPI,9,26,20,No
+C0915,32,Male,Basic,501,12,2,Debit Card,7,16,20,No
+C0916,28,Male,Basic,413,12,2,Net Banking,9,28,10,No
+C0917,39,Female,Basic,448,36,3,UPI,7,21,15,No
+C0918,32,Female,Basic,478,48,4,Debit Card,7,22,5,No
+C0919,33,Male,Premium,993,36,4,Credit Card,5,13,25,No
+C0920,38,Male,Premium,973,6,4,Debit Card,7,24,30,No
+C0921,40,Male,Premium,948,24,1,UPI,9,29,5,No
+C0922,30,Female,Basic,428,48,2,Debit Card,8,16,5,No
+C0923,60,Male,Basic,487,24,1,UPI,7,20,10,No
+C0924,20,Female,Basic,498,3,0,Net Banking,10,23,20,No
+C0925,34,Female,Premium,919,48,6,Net Banking,3,11,40,No
+C0926,45,Female,Premium,920,12,3,Credit Card,5,15,35,No
+C0927,18,Female,Basic,481,24,0,Credit Card,9,23,5,No
+C0928,27,Female,Premium,882,12,5,Credit Card,4,12,45,Yes
+C0929,32,Female,Basic,498,3,1,Net Banking,9,30,20,No
+C0930,40,Male,Basic,441,3,2,Debit Card,9,24,20,No
+C0931,36,Female,Premium,904,12,3,UPI,6,16,20,No
+C0932,42,Female,Enterprise,1646,6,3,UPI,7,22,25,No
+C0933,39,Male,Premium,897,36,1,Debit Card,7,23,5,No
+C0934,24,Male,Enterprise,1706,6,3,Credit Card,5,19,40,No
+C0935,32,Male,Basic,516,6,5,Debit Card,3,7,85,Yes
+C0936,34,Male,Premium,953,12,2,Credit Card,9,27,5,No
+C0937,19,Male,Basic,515,48,1,Credit Card,7,21,5,No
+C0938,34,Male,Basic,432,36,4,Credit Card,6,11,15,No
+C0939,50,Male,Premium,873,3,4,Debit Card,5,14,45,No
+C0940,37,Male,Basic,492,36,3,Debit Card,7,18,15,No
+C0941,29,Female,Premium,843,60,2,Debit Card,7,22,5,No
+C0942,35,Male,Premium,956,6,1,Credit Card,8,23,15,No
+C0943,32,Male,Basic,393,3,1,UPI,8,19,20,No
+C0944,56,Male,Premium,1013,3,0,Credit Card,10,24,15,No
+C0945,26,Female,Premium,1046,3,9,Debit Card,3,11,80,Yes
+C0946,30,Male,Basic,451,48,0,Credit Card,10,30,5,No
+C0947,35,Male,Premium,912,18,0,Credit Card,10,27,5,No
+C0948,27,Male,Basic,450,12,2,Net Banking,9,23,10,No
+C0949,48,Male,Basic,447,6,2,UPI,7,20,30,No
+C0950,39,Female,Enterprise,1694,12,0,Debit Card,10,27,5,No
+C0951,44,Male,Basic,427,36,0,Debit Card,10,29,5,No
+C0952,31,Female,Basic,396,3,2,UPI,9,28,20,No
+C0953,46,Male,Basic,464,3,1,Debit Card,7,19,30,No
+C0954,18,Male,Basic,420,6,0,Debit Card,9,29,20,No
+C0955,56,Male,Basic,454,36,3,Debit Card,6,10,25,No
+C0956,34,Female,Basic,483,6,3,Debit Card,7,22,35,No
+C0957,49,Female,Basic,434,48,2,Credit Card,9,23,5,No
+C0958,45,Female,Enterprise,1596,3,4,Credit Card,5,16,40,No
+C0959,27,Male,Premium,1005,12,0,Net Banking,10,30,5,No
+C0960,39,Male,Premium,873,12,0,UPI,9,30,5,No
+C0961,27,Male,Basic,443,18,3,Debit Card,6,16,15,No
+C0962,37,Male,Basic,434,24,3,Credit Card,7,21,15,No
+C0963,53,Male,Basic,443,24,3,UPI,5,12,30,No
+C0964,18,Female,Enterprise,1670,6,1,Credit Card,8,27,10,No
+C0965,47,Female,Basic,418,3,1,UPI,9,28,20,No
+C0966,18,Female,Basic,457,18,4,Debit Card,5,14,30,No
+C0967,43,Male,Premium,899,18,3,Credit Card,6,18,10,No
+C0968,31,Male,Basic,451,18,0,Credit Card,9,29,5,No
+C0969,33,Female,Basic,450,12,0,UPI,10,26,10,No
+C0970,42,Male,Basic,448,60,1,Net Banking,7,19,5,No
+C0971,39,Female,Premium,1040,12,0,Net Banking,10,28,5,No
+C0972,39,Female,Basic,476,18,2,Debit Card,8,17,5,No
+C0973,48,Male,Basic,493,60,0,UPI,9,24,5,No
+C0974,53,Male,Premium,1064,6,9,UPI,1,6,90,Yes
+C0975,32,Female,Basic,483,18,0,Net Banking,9,24,5,No
+C0976,24,Female,Basic,486,6,4,UPI,7,17,35,No
+C0977,37,Male,Basic,478,48,3,Net Banking,6,14,5,No
+C0978,50,Male,Basic,498,12,0,Debit Card,10,30,10,No
+C0979,53,Male,Premium,963,18,0,Debit Card,10,25,5,No
+C0980,34,Male,Enterprise,1787,6,0,Debit Card,9,27,10,No
+C0981,39,Male,Basic,392,12,1,UPI,7,16,20,No
+C0982,26,Female,Basic,373,48,0,Debit Card,10,24,5,No
+C0983,53,Male,Enterprise,1784,36,5,Credit Card,5,15,30,No
+C0984,41,Male,Basic,417,6,6,UPI,3,9,85,Yes
+C0985,29,Male,Premium,934,3,1,Debit Card,9,25,15,No
+C0986,39,Male,Premium,992,48,0,Debit Card,10,31,5,No
+C0987,35,Female,Basic,432,12,2,Debit Card,9,22,10,No
+C0988,27,Male,Premium,982,48,0,UPI,10,26,5,No
+C0989,21,Female,Premium,921,6,0,Credit Card,9,26,15,No
+C0990,34,Male,Basic,471,6,5,Credit Card,5,13,60,No
+C0991,28,Male,Premium,979,48,3,UPI,5,14,15,No
+C0992,34,Male,Premium,872,36,0,UPI,9,25,5,No
+C0993,29,Female,Basic,494,18,4,Net Banking,6,15,15,No
+C0994,47,Female,Premium,1014,36,1,Debit Card,7,20,5,No
+C0995,35,Female,Basic,478,60,1,Credit Card,7,21,5,No
+C0996,41,Male,Basic,491,48,3,UPI,7,19,5,Yes
+C0997,20,Male,Premium,973,18,0,UPI,9,29,5,No
+C0998,28,Female,Premium,972,18,3,Credit Card,7,24,10,No
+C0999,36,Male,Basic,501,48,2,Credit Card,7,20,5,No
+C1000,44,Female,Basic,520,6,1,Debit Card,7,22,30,No
+C1001,23,Female,Basic,444,3,3,Debit Card,7,19,35,No
+C1002,36,Female,Premium,942,24,0,Debit Card,10,24,5,No
+C1003,29,Female,Premium,1182,3,0,Debit Card,9,31,15,No
+C1004,41,Male,Basic,484,18,2,UPI,9,22,5,No
+C1005,47,Female,Basic,445,6,1,UPI,8,19,20,No
+C1006,48,Male,Premium,918,18,0,UPI,9,29,5,No
+C1007,42,Male,Enterprise,1686,36,2,UPI,7,23,5,No
+C1008,18,Female,Basic,406,3,0,Debit Card,10,23,20,No
+C1009,35,Male,Basic,472,3,3,UPI,7,17,35,No
+C1010,32,Male,Premium,1044,24,4,Credit Card,7,22,10,No
+C1011,31,Male,Basic,448,6,1,UPI,7,18,30,No
+C1012,22,Female,Basic,413,3,0,UPI,9,26,20,No
+C1013,44,Male,Basic,496,12,3,Debit Card,5,12,40,No
+C1014,30,Female,Premium,1009,12,3,Debit Card,6,12,20,Yes
+C1015,25,Female,Basic,448,3,3,Net Banking,7,21,35,No
+C1016,47,Female,Basic,448,3,2,UPI,7,21,30,No
+C1017,40,Male,Enterprise,1773,18,3,Debit Card,7,24,5,Yes
+C1018,32,Male,Basic,511,6,0,Debit Card,9,23,20,No
+C1019,21,Female,Basic,434,24,0,Debit Card,9,22,5,No
+C1020,61,Male,Basic,410,24,1,UPI,7,20,10,No
+C1021,37,Male,Basic,415,6,3,UPI,6,11,35,No
+C1022,39,Male,Premium,1032,6,2,Net Banking,7,20,25,No
+C1023,48,Female,Basic,462,48,9,UPI,1,3,75,No
+C1024,27,Female,Premium,877,3,1,Credit Card,9,27,15,No
+C1025,49,Male,Basic,407,18,0,Credit Card,10,22,5,No
+C1026,45,Male,Premium,868,6,3,Debit Card,6,15,30,No
+C1027,45,Male,Enterprise,1641,6,0,UPI,9,35,10,No
+C1028,38,Male,Basic,414,24,0,UPI,9,26,5,No
+C1029,48,Female,Basic,407,12,2,Net Banking,8,18,10,No
+C1030,33,Female,Basic,407,3,0,Credit Card,9,26,20,No
+C1031,44,Male,Basic,385,12,1,Net Banking,9,30,10,No
+C1032,31,Female,Enterprise,1727,18,1,Credit Card,8,24,5,No
+C1033,35,Female,Basic,400,12,5,UPI,5,14,50,Yes
+C1034,38,Male,Premium,973,18,2,Debit Card,9,28,5,No
+C1035,29,Male,Basic,447,3,0,Credit Card,10,29,20,No
+C1036,40,Male,Premium,887,6,0,UPI,10,27,15,No
+C1037,33,Male,Basic,459,24,0,Debit Card,9,28,5,No
+C1038,34,Male,Enterprise,1726,18,4,Credit Card,5,16,20,No
+C1039,36,Male,Premium,962,18,1,Debit Card,9,27,5,No
+C1040,39,Female,Enterprise,1606,24,0,UPI,10,34,5,No
+C1041,40,Male,Basic,475,12,6,UPI,4,5,70,Yes
+C1042,40,Male,Premium,957,3,0,Net Banking,9,30,15,No
+C1043,34,Male,Basic,527,12,2,UPI,8,18,10,No
+C1044,20,Female,Basic,420,6,0,UPI,9,28,20,No
+C1045,38,Female,Basic,416,3,2,Debit Card,9,26,20,No
+C1046,30,Male,Basic,467,48,4,Debit Card,6,15,5,Yes
+C1047,29,Male,Basic,500,24,7,UPI,3,7,65,Yes
+C1048,46,Male,Premium,1029,6,0,Credit Card,10,25,15,No
+C1049,30,Male,Basic,453,3,1,UPI,8,18,20,No
+C1050,18,Male,Premium,1030,6,0,Debit Card,10,32,15,No
+C1051,26,Female,Premium,1026,12,6,UPI,4,8,55,No
+C1052,24,Male,Basic,532,6,0,UPI,10,28,20,No
+C1053,33,Female,Basic,482,12,2,UPI,9,24,10,No
+C1054,33,Male,Basic,463,6,1,UPI,7,22,30,Yes
+C1055,27,Male,Premium,859,3,5,Debit Card,4,12,55,Yes
+C1056,25,Male,Basic,420,18,5,Credit Card,4,8,50,Yes
+C1057,31,Male,Enterprise,1733,12,2,Credit Card,9,31,5,No
+C1058,24,Female,Basic,397,24,6,UPI,4,8,50,No
+C1059,27,Female,Basic,463,36,0,Debit Card,9,28,5,No
+C1060,30,Female,Enterprise,1655,18,0,Debit Card,9,29,5,No
+C1061,43,Male,Basic,510,12,7,Credit Card,3,6,75,Yes
+C1062,44,Female,Basic,417,18,0,UPI,9,30,5,No
+C1063,33,Male,Basic,411,6,1,Debit Card,9,26,20,No
+C1064,40,Male,Basic,411,3,2,Debit Card,8,16,20,No
+C1065,32,Male,Premium,961,18,2,Credit Card,7,20,5,No
+C1066,37,Male,Basic,413,6,4,UPI,7,16,35,No
+C1067,31,Male,Basic,496,12,5,UPI,5,10,60,No
+C1068,33,Male,Enterprise,1743,12,2,UPI,8,25,5,No
+C1069,30,Female,Enterprise,1526,6,1,Debit Card,7,25,20,No
+C1070,35,Male,Basic,436,24,10,Debit Card,3,5,85,Yes
+C1071,40,Female,Basic,474,3,1,UPI,9,28,20,Yes
+C1072,18,Female,Premium,967,6,0,UPI,10,30,15,No
+C1073,38,Male,Basic,420,12,3,Credit Card,6,11,25,No
+C1074,39,Male,Basic,454,36,0,UPI,10,29,5,No
+C1075,43,Female,Basic,411,3,4,UPI,7,22,35,No
+C1076,26,Male,Basic,415,24,6,Credit Card,4,5,60,Yes
+C1077,26,Female,Basic,466,6,1,Credit Card,8,20,20,No
+C1078,37,Female,Premium,965,6,0,UPI,9,27,15,No
+C1079,28,Male,Enterprise,1900,18,0,Credit Card,9,31,5,No
+C1080,28,Female,Basic,394,18,1,UPI,8,21,5,No
+C1081,27,Female,Basic,439,12,5,Debit Card,5,11,50,Yes
+C1082,37,Female,Basic,441,18,1,Net Banking,8,18,5,No
+C1083,32,Female,Basic,429,12,0,UPI,10,30,10,No
+C1084,23,Male,Premium,905,60,5,UPI,5,16,25,No
+C1085,41,Male,Basic,501,36,0,Debit Card,9,23,5,No
+C1086,21,Male,Basic,410,12,0,Credit Card,10,23,10,No
+C1087,43,Female,Basic,475,3,3,UPI,7,18,35,No
+C1088,36,Female,Basic,471,24,0,Credit Card,9,28,5,No
+C1089,33,Male,Basic,454,24,0,Net Banking,10,22,5,No
+C1090,47,Female,Basic,504,6,1,UPI,9,29,20,No
+C1091,36,Male,Premium,972,36,1,Credit Card,9,24,5,No
+C1092,48,Female,Premium,875,3,1,Credit Card,9,32,15,No
+C1093,25,Male,Basic,464,6,0,UPI,9,30,20,No
+C1094,42,Male,Premium,991,3,4,UPI,7,21,30,No
+C1095,25,Female,Basic,437,18,0,Debit Card,9,26,5,No
+C1096,29,Male,Basic,474,24,6,Credit Card,5,12,40,No
+C1097,22,Male,Basic,425,60,1,Credit Card,9,24,5,No
+C1098,18,Female,Premium,994,3,3,UPI,5,18,45,Yes
+C1099,19,Male,Basic,430,36,0,UPI,9,26,5,No
+C1100,18,Male,Premium,1019,12,0,Debit Card,10,26,5,No
+C1101,23,Female,Basic,425,24,0,Debit Card,10,27,5,No
+C1102,46,Female,Premium,918,18,0,UPI,9,27,5,No
+C1103,35,Female,Enterprise,1879,3,4,Credit Card,5,16,40,No
+C1104,39,Female,Basic,381,36,0,Credit Card,10,27,5,No
+C1105,36,Female,Premium,1073,60,2,UPI,9,28,5,No
+C1106,47,Male,Premium,953,6,1,Debit Card,7,18,25,Yes
+C1107,42,Female,Basic,435,6,1,UPI,9,27,20,No
+C1108,23,Male,Premium,944,6,3,Credit Card,7,21,30,No
+C1109,34,Male,Premium,1025,12,0,UPI,10,26,5,No
+C1110,31,Female,Premium,996,6,0,Debit Card,9,26,15,No
+C1111,38,Male,Premium,903,3,4,Net Banking,6,13,30,No
+C1112,34,Male,Premium,1016,3,0,Credit Card,9,28,15,No
+C1113,48,Female,Basic,438,6,0,UPI,9,28,20,No
+C1114,39,Male,Basic,448,48,0,UPI,10,22,5,No
+C1115,26,Male,Basic,449,3,1,UPI,9,22,20,Yes
+C1116,35,Female,Basic,471,3,4,Credit Card,5,11,50,No
+C1117,32,Male,Basic,554,24,3,UPI,7,20,15,No
+C1118,46,Female,Basic,407,6,0,Net Banking,9,30,20,No
+C1119,45,Female,Premium,905,3,6,Net Banking,4,9,65,Yes
+C1120,40,Female,Basic,363,3,1,UPI,8,20,20,No
+C1121,43,Female,Basic,501,48,0,UPI,9,22,5,No
+C1122,40,Male,Basic,485,3,5,UPI,3,6,85,Yes
+C1123,23,Male,Premium,841,24,1,Credit Card,8,18,5,No
+C1124,43,Male,Basic,417,12,0,Credit Card,9,26,10,No
+C1125,27,Female,Premium,1079,18,4,Credit Card,5,15,25,No
+C1126,34,Female,Basic,452,18,1,Credit Card,9,22,5,No
+C1127,18,Female,Basic,446,12,0,UPI,10,25,10,No
+C1128,37,Female,Basic,382,6,1,Credit Card,9,23,20,No
+C1129,33,Male,Premium,908,18,3,UPI,5,12,25,No
+C1130,39,Male,Basic,423,24,0,UPI,9,28,5,No
+C1131,38,Male,Premium,1006,36,3,UPI,7,20,10,No
+C1132,31,Male,Enterprise,1780,6,0,Net Banking,9,29,10,No
+C1133,45,Female,Premium,982,6,8,Net Banking,1,3,100,Yes
+C1134,50,Male,Enterprise,1549,12,5,Credit Card,3,13,55,Yes
+C1135,29,Female,Basic,480,18,0,Credit Card,10,26,5,No
+C1136,36,Male,Enterprise,1615,24,0,UPI,10,27,5,No
+C1137,47,Female,Premium,968,12,1,Debit Card,7,23,15,No
+C1138,47,Female,Basic,473,36,4,UPI,6,11,15,No
+C1139,23,Female,Basic,401,6,4,Credit Card,5,13,50,Yes
+C1140,47,Female,Basic,475,24,1,Debit Card,8,21,5,No
+C1141,46,Male,Basic,445,18,0,Net Banking,10,28,5,No
+C1142,58,Female,Basic,409,6,0,UPI,10,26,20,No
+C1143,46,Male,Premium,974,6,1,UPI,8,24,15,No
+C1144,32,Male,Basic,413,12,5,UPI,4,10,60,Yes
+C1145,43,Male,Premium,925,6,0,Credit Card,10,27,15,No
+C1146,36,Female,Basic,487,3,0,Debit Card,9,25,20,No
+C1147,42,Male,Premium,888,18,5,Debit Card,5,12,35,Yes
+C1148,30,Male,Basic,498,48,7,Credit Card,3,5,65,Yes
+C1149,32,Female,Premium,889,12,0,UPI,9,31,5,No
+C1150,44,Male,Enterprise,1955,48,3,Net Banking,6,15,5,No
+C1151,47,Male,Basic,542,18,3,UPI,5,11,30,No
+C1152,33,Male,Basic,488,18,4,UPI,6,13,15,No
+C1153,19,Female,Basic,487,3,3,Debit Card,5,15,50,No
+C1154,27,Female,Premium,896,12,3,Credit Card,5,13,35,No
+C1155,27,Female,Enterprise,1639,3,0,UPI,10,34,10,No
+C1156,30,Male,Basic,427,18,1,Credit Card,8,18,5,No
+C1157,43,Male,Basic,414,36,1,Credit Card,7,17,10,No
+C1158,18,Male,Premium,916,12,0,UPI,10,31,5,No
+C1159,27,Female,Premium,984,18,0,Debit Card,10,28,5,No
+C1160,35,Male,Basic,462,36,2,UPI,8,20,5,No
+C1161,41,Female,Enterprise,1536,24,2,UPI,9,30,5,No
+C1162,41,Female,Basic,480,18,3,Credit Card,5,13,30,No
+C1163,32,Male,Premium,895,18,0,UPI,9,27,5,No
+C1164,41,Female,Basic,479,12,6,UPI,3,6,75,Yes
+C1165,18,Male,Basic,515,24,4,UPI,6,15,15,No
+C1166,30,Male,Premium,943,24,3,Credit Card,6,13,10,No
+C1167,18,Male,Premium,988,18,0,Credit Card,10,32,5,No
+C1168,28,Female,Basic,450,3,2,UPI,8,19,20,No
+C1169,45,Male,Enterprise,1650,12,0,Credit Card,10,27,5,No
+C1170,53,Female,Premium,896,6,0,Credit Card,9,27,15,No
+C1171,34,Male,Basic,491,6,2,Credit Card,8,19,20,Yes
+C1172,19,Female,Basic,484,3,0,UPI,9,25,20,No
+C1173,42,Female,Premium,821,3,2,UPI,7,22,25,No
+C1174,46,Female,Basic,454,12,2,Net Banking,7,20,20,No
+C1175,31,Female,Premium,861,6,10,Credit Card,2,5,100,Yes
+C1176,44,Male,Premium,938,24,0,UPI,10,25,5,No
+C1177,44,Female,Enterprise,1780,6,3,Credit Card,6,15,25,No
+C1178,42,Female,Basic,410,3,5,UPI,3,10,85,Yes
+C1179,24,Female,Basic,439,18,0,Debit Card,10,28,5,No
+C1180,42,Male,Premium,934,18,2,Credit Card,9,29,5,No
+C1181,42,Male,Premium,833,24,5,UPI,5,18,35,No
+C1182,21,Male,Basic,451,3,0,UPI,9,25,20,Yes
+C1183,26,Male,Basic,485,6,0,Debit Card,10,22,20,No
+C1184,46,Male,Premium,942,3,3,Net Banking,5,16,45,No
+C1185,30,Female,Basic,418,6,3,UPI,5,11,50,No
+C1186,21,Female,Basic,489,6,4,UPI,5,16,50,No
+C1187,34,Female,Premium,1110,3,3,Credit Card,6,15,30,No
+C1188,40,Female,Premium,1156,3,3,UPI,5,16,45,No
+C1189,39,Female,Premium,1098,36,2,Credit Card,7,24,5,No
+C1190,18,Male,Basic,479,48,3,UPI,6,16,5,No
+C1191,34,Female,Enterprise,1771,3,2,Credit Card,7,25,20,No
+C1192,18,Male,Basic,480,24,4,UPI,5,15,30,No
+C1193,27,Male,Premium,912,24,2,Debit Card,9,24,5,No
+C1194,26,Female,Basic,446,3,1,Credit Card,9,22,20,No
+C1195,43,Female,Enterprise,1554,6,0,Credit Card,10,27,10,No
+C1196,21,Female,Basic,371,24,0,UPI,9,26,5,No
+C1197,40,Male,Premium,971,6,0,Debit Card,10,31,15,No
+C1198,20,Female,Basic,456,3,8,Debit Card,1,5,100,Yes
+C1199,36,Male,Premium,958,24,4,UPI,7,18,10,No
+C1200,33,Male,Basic,460,6,0,Credit Card,10,29,20,No
+C1201,45,Male,Basic,388,3,5,Net Banking,4,5,80,Yes
+C1202,52,Male,Premium,865,12,1,Debit Card,7,20,15,No
+C1203,51,Male,Enterprise,1792,6,0,Credit Card,9,35,10,No
+C1204,30,Male,Basic,459,3,0,UPI,9,30,20,No
+C1205,35,Female,Premium,959,6,0,Debit Card,9,28,15,No
+C1206,39,Male,Basic,509,3,0,UPI,10,29,20,No
+C1207,44,Female,Basic,384,60,6,Credit Card,5,16,30,No
+C1208,27,Female,Basic,489,18,3,UPI,6,13,15,No
+C1209,23,Male,Basic,410,48,0,Debit Card,10,23,5,No
+C1210,25,Male,Basic,423,18,4,Credit Card,7,18,15,No
+C1211,49,Male,Basic,426,3,0,UPI,9,27,20,No
+C1212,45,Male,Basic,423,6,0,Credit Card,10,30,20,No
+C1213,18,Female,Basic,452,60,1,UPI,7,21,5,No
+C1214,28,Female,Basic,392,48,2,Debit Card,7,20,5,No
+C1215,42,Female,Basic,517,12,1,UPI,7,22,20,No
+C1216,55,Female,Enterprise,1893,3,2,Debit Card,7,24,20,No
+C1217,33,Female,Basic,398,48,1,UPI,7,22,5,No
+C1218,21,Female,Basic,399,24,0,Credit Card,9,24,5,No
+C1219,45,Male,Basic,393,36,0,Debit Card,9,25,5,No
+C1220,25,Female,Basic,453,12,9,UPI,2,2,95,Yes
+C1221,29,Male,Premium,883,3,2,UPI,8,24,15,No
+C1222,24,Female,Basic,483,18,1,Debit Card,7,16,10,No
+C1223,18,Male,Premium,963,36,0,Debit Card,10,25,5,Yes
+C1224,35,Male,Basic,375,36,1,UPI,9,24,5,No
+C1225,40,Female,Basic,470,3,1,Credit Card,7,17,30,No
+C1226,33,Female,Basic,412,3,3,UPI,6,14,35,No
+C1227,18,Male,Premium,985,18,0,Credit Card,10,25,5,No
+C1228,22,Female,Premium,845,6,5,UPI,5,15,55,No
+C1229,35,Male,Basic,487,24,7,Credit Card,2,3,75,Yes
+C1230,25,Male,Basic,460,12,2,UPI,8,20,10,No
+C1231,45,Female,Enterprise,1580,60,0,Net Banking,10,32,5,No
+C1232,32,Female,Premium,981,24,1,UPI,9,27,5,No
+C1233,34,Male,Premium,918,3,1,Credit Card,8,22,15,No
+C1234,36,Female,Basic,391,24,2,Credit Card,9,23,5,No
+C1235,47,Male,Basic,430,48,0,Net Banking,9,30,5,No
+C1236,27,Female,Basic,418,6,0,UPI,9,25,20,No
+C1237,32,Female,Basic,423,3,3,UPI,5,16,50,Yes
+C1238,42,Female,Basic,449,6,0,Credit Card,10,24,20,No
+C1239,49,Male,Premium,992,18,4,UPI,5,17,25,No
+C1240,32,Female,Basic,426,24,1,UPI,8,20,5,No
+C1241,36,Female,Basic,470,6,0,UPI,10,28,20,No
+C1242,29,Male,Basic,448,36,0,Debit Card,9,29,5,No
+C1243,48,Male,Basic,478,24,6,Credit Card,5,11,40,No
+C1244,33,Male,Basic,436,18,1,Debit Card,7,19,10,No
+C1245,24,Male,Basic,393,6,1,Credit Card,9,23,20,No
+C1246,29,Female,Basic,414,48,0,UPI,9,24,5,No
+C1247,25,Female,Basic,341,24,4,Credit Card,5,11,30,No
+C1248,52,Male,Basic,494,3,0,Credit Card,9,30,20,No
+C1249,34,Male,Basic,409,18,0,UPI,10,22,5,No
+C1250,28,Female,Basic,508,12,3,Credit Card,7,22,25,Yes
+C1251,27,Female,Basic,431,6,0,Credit Card,10,23,20,No
+C1252,29,Male,Basic,491,6,2,Net Banking,9,24,20,No
+C1253,24,Male,Basic,385,48,0,Net Banking,10,29,5,No
+C1254,36,Male,Basic,413,6,1,Credit Card,9,26,20,No
+C1255,31,Male,Enterprise,1722,6,3,UPI,7,22,25,No
+C1256,23,Male,Basic,410,24,1,UPI,7,17,10,No
+C1257,32,Female,Basic,477,3,5,UPI,5,13,60,No
+C1258,27,Male,Premium,954,48,3,UPI,6,16,5,No
+C1259,31,Female,Basic,490,12,0,UPI,10,24,10,No
+C1260,24,Female,Enterprise,1834,24,2,UPI,7,24,5,No
+C1261,39,Female,Basic,421,6,0,Credit Card,9,26,20,No
+C1262,47,Female,Basic,392,48,0,Credit Card,10,24,5,No
+C1263,18,Male,Basic,432,18,10,Credit Card,2,1,85,No
+C1264,30,Female,Premium,831,3,0,Credit Card,9,29,15,No
+C1265,53,Male,Basic,501,3,2,UPI,8,18,20,No
+C1266,31,Male,Basic,500,12,3,UPI,6,10,35,No
+C1267,43,Male,Basic,427,6,0,Credit Card,10,23,20,No
+C1268,49,Female,Basic,442,48,10,Net Banking,1,4,75,Yes
+C1269,18,Female,Enterprise,1687,18,5,UPI,4,13,30,No
+C1270,18,Female,Basic,480,36,1,Credit Card,7,17,10,No
+C1271,35,Female,Enterprise,1746,3,0,Debit Card,10,34,10,No
+C1272,45,Female,Basic,459,3,0,Credit Card,10,27,20,No
+C1273,37,Male,Premium,849,12,3,UPI,5,17,35,No
+C1274,22,Female,Premium,958,18,0,Debit Card,9,27,5,No
+C1275,33,Female,Basic,414,12,0,Credit Card,9,30,10,No
+C1276,58,Male,Premium,908,18,1,Credit Card,8,21,5,No
+C1277,33,Female,Basic,463,3,0,UPI,10,25,20,No
+C1278,42,Female,Premium,1045,6,0,Credit Card,9,32,15,No
+C1279,52,Female,Basic,468,36,2,UPI,8,19,5,No
+C1280,29,Female,Premium,935,6,0,UPI,9,30,15,No
+C1281,41,Male,Basic,542,3,2,UPI,9,24,20,No
+C1282,26,Male,Premium,1007,12,0,Credit Card,9,29,5,No
+C1283,31,Female,Enterprise,1722,18,1,Credit Card,9,30,5,No
+C1284,32,Female,Premium,899,12,0,Debit Card,10,31,5,No
+C1285,20,Male,Basic,391,6,0,UPI,9,28,20,No
+C1286,37,Male,Premium,1026,12,10,Net Banking,1,3,90,Yes
+C1287,36,Male,Basic,511,6,0,Credit Card,10,30,20,No
+C1288,18,Female,Premium,831,6,0,Credit Card,10,25,15,No
+C1289,33,Female,Enterprise,1636,6,0,Debit Card,9,29,10,No
+C1290,29,Female,Basic,377,12,5,Net Banking,3,8,75,Yes
+C1291,24,Female,Basic,489,24,1,UPI,8,21,5,No
+C1292,48,Male,Basic,464,18,3,UPI,5,14,30,No
+C1293,18,Female,Premium,951,12,0,UPI,9,29,5,No
+C1294,25,Male,Basic,486,3,2,UPI,8,18,20,No
+C1295,26,Male,Basic,488,3,9,Credit Card,1,4,100,Yes
+C1296,31,Male,Basic,394,18,4,UPI,7,19,15,No
+C1297,33,Male,Basic,525,18,2,Debit Card,9,28,5,No
+C1298,29,Male,Basic,496,3,4,Debit Card,5,16,50,Yes
+C1299,18,Male,Basic,448,48,2,Debit Card,8,22,5,No
+C1300,24,Female,Enterprise,1808,18,0,UPI,10,30,5,No
+C1301,40,Female,Basic,496,24,5,Net Banking,5,14,40,No
+C1302,46,Male,Premium,870,12,4,UPI,7,19,20,No
+C1303,45,Female,Basic,413,6,2,UPI,7,20,30,Yes
+C1304,21,Male,Premium,969,36,2,Credit Card,8,23,5,No
+C1305,28,Female,Premium,900,3,1,UPI,8,20,15,No
+C1306,30,Female,Premium,957,48,5,UPI,3,8,50,Yes
+C1307,37,Male,Premium,845,24,4,Debit Card,5,12,25,No
+C1308,36,Male,Premium,920,3,4,UPI,7,20,30,No
+C1309,39,Female,Premium,869,12,0,Debit Card,10,29,5,No
+C1310,46,Male,Basic,490,60,0,Credit Card,9,30,5,No
+C1311,40,Female,Premium,1054,60,0,Net Banking,9,32,5,No
+C1312,39,Female,Basic,417,18,2,Credit Card,9,25,5,No
+C1313,30,Male,Basic,438,6,2,Credit Card,7,20,30,Yes
+C1314,55,Female,Premium,959,18,0,UPI,10,31,5,No
+C1315,36,Male,Premium,906,36,3,Credit Card,6,17,10,No
+C1316,18,Female,Enterprise,1634,24,0,UPI,10,31,5,No
+C1317,36,Female,Basic,447,48,0,Credit Card,9,26,5,No
+C1318,38,Male,Premium,963,24,0,UPI,10,24,5,No
+C1319,31,Male,Premium,889,36,0,Credit Card,9,31,5,No
+C1320,44,Male,Premium,920,48,1,Net Banking,8,21,5,No
+C1321,36,Female,Premium,1003,60,0,UPI,9,30,5,No
+C1322,22,Male,Enterprise,1844,12,0,UPI,9,31,5,No
+C1323,41,Female,Basic,530,18,4,UPI,6,11,15,No
+C1324,27,Male,Basic,477,6,0,Credit Card,9,25,20,No
+C1325,51,Male,Basic,428,24,4,UPI,7,21,15,No
+C1326,30,Male,Basic,463,3,4,UPI,5,10,60,No
+C1327,38,Male,Basic,391,6,0,Credit Card,9,26,20,No
+C1328,25,Female,Premium,1005,6,2,UPI,9,26,15,No
+C1329,46,Male,Basic,451,12,4,Credit Card,7,16,25,No
+C1330,19,Male,Enterprise,1736,3,3,Credit Card,6,20,25,No
+C1331,29,Male,Basic,440,24,0,Net Banking,10,28,5,No
+C1332,41,Female,Basic,435,18,1,Credit Card,8,20,5,No
+C1333,23,Male,Enterprise,1587,60,1,Debit Card,7,25,5,No
+C1334,49,Female,Premium,939,12,3,UPI,6,12,20,No
+C1335,46,Female,Premium,1047,12,0,UPI,9,32,5,No
+C1336,25,Female,Basic,494,3,6,UPI,3,6,85,Yes
+C1337,29,Female,Premium,1015,6,1,Credit Card,9,30,15,No
+C1338,18,Male,Basic,400,3,7,UPI,1,5,95,Yes
+C1339,36,Female,Basic,407,6,2,Debit Card,8,16,20,No
+C1340,25,Female,Premium,988,3,0,Debit Card,10,29,15,No
+C1341,31,Male,Basic,382,6,3,UPI,5,16,50,No
+C1342,33,Male,Premium,1109,3,1,UPI,7,20,25,No
+C1343,39,Male,Premium,1017,24,0,UPI,10,26,5,No
+C1344,33,Female,Premium,1018,12,2,Net Banking,7,23,15,No
+C1345,47,Male,Basic,430,3,2,UPI,7,22,30,No
+C1346,18,Female,Basic,476,18,1,UPI,7,16,10,No
+C1347,45,Male,Basic,435,6,3,UPI,6,11,35,Yes
+C1348,49,Female,Basic,470,36,0,UPI,10,27,5,No
+C1349,37,Female,Premium,963,12,0,UPI,9,24,5,No
+C1350,37,Female,Basic,429,12,0,UPI,9,28,10,No
+C1351,31,Female,Basic,462,3,6,UPI,4,5,80,Yes
+C1352,25,Female,Basic,432,36,4,UPI,7,18,15,No
+C1353,47,Female,Premium,883,3,2,Debit Card,8,24,15,No
+C1354,19,Male,Basic,443,36,10,Debit Card,1,4,85,Yes
+C1355,47,Female,Basic,429,24,0,UPI,10,22,5,No
+C1356,45,Male,Basic,448,6,5,UPI,5,14,60,No
+C1357,44,Male,Enterprise,1628,24,0,Credit Card,10,31,5,No
+C1358,34,Female,Basic,415,12,0,Credit Card,10,22,10,No
+C1359,30,Female,Basic,495,6,0,Credit Card,9,25,20,No
+C1360,31,Male,Enterprise,1596,12,8,UPI,2,7,75,Yes
+C1361,27,Male,Basic,522,3,2,UPI,9,25,20,No
+C1362,35,Female,Basic,393,18,0,Credit Card,9,24,5,No
+C1363,35,Female,Premium,1018,6,8,UPI,2,6,90,Yes
+C1364,25,Female,Basic,466,3,2,Credit Card,7,22,30,No
+C1365,47,Male,Premium,912,18,0,Debit Card,9,27,5,No
+C1366,25,Male,Basic,444,18,6,UPI,5,16,40,Yes
+C1367,33,Male,Basic,418,3,3,Net Banking,6,12,35,Yes
+C1368,32,Male,Enterprise,1538,18,2,UPI,7,23,5,No
+C1369,25,Male,Basic,418,18,1,UPI,7,18,10,No
+C1370,33,Female,Basic,406,3,2,UPI,8,17,20,No
+C1371,51,Female,Premium,907,24,3,UPI,7,23,10,No
+C1372,53,Male,Premium,925,60,2,Credit Card,8,18,5,No
+C1373,42,Male,Premium,957,24,0,Debit Card,10,27,5,No
+C1374,31,Male,Basic,412,6,0,UPI,10,24,20,No
+C1375,34,Male,Basic,521,60,1,Credit Card,7,19,5,No
+C1376,41,Female,Basic,476,18,4,UPI,5,11,30,No
+C1377,28,Female,Enterprise,1770,18,0,Debit Card,10,31,5,No
+C1378,43,Female,Basic,406,60,2,Credit Card,7,19,5,No
+C1379,26,Male,Basic,445,36,1,UPI,8,16,5,No
+C1380,44,Male,Enterprise,1599,18,5,Debit Card,4,10,40,Yes
+C1381,40,Male,Premium,994,24,0,Debit Card,9,30,5,No
+C1382,38,Female,Premium,907,6,7,UPI,1,4,90,Yes
+C1383,24,Female,Premium,796,18,5,Credit Card,5,16,35,Yes
+C1384,28,Female,Premium,1035,24,0,Credit Card,10,32,5,No
+C1385,46,Male,Basic,465,36,1,UPI,9,30,5,No
+C1386,23,Female,Premium,976,24,0,UPI,9,26,5,No
+C1387,39,Male,Basic,470,48,3,Credit Card,6,15,5,No
+C1388,20,Male,Premium,960,36,0,UPI,9,26,5,No
+C1389,36,Female,Basic,440,60,0,UPI,9,28,5,No
+C1390,47,Male,Basic,430,3,0,Credit Card,9,26,20,Yes
+C1391,38,Female,Enterprise,1632,18,7,Debit Card,2,8,55,No
+C1392,26,Female,Premium,957,18,0,UPI,9,32,5,No
+C1393,37,Female,Basic,456,6,5,UPI,3,9,85,Yes
+C1394,31,Male,Premium,919,60,1,UPI,8,21,5,No
+C1395,30,Male,Basic,459,3,5,Debit Card,4,9,70,Yes
+C1396,31,Female,Premium,1007,12,0,Credit Card,10,28,5,No
+C1397,48,Male,Premium,933,3,5,Credit Card,4,12,55,Yes
+C1398,18,Male,Premium,935,12,2,Debit Card,7,22,15,No
+C1399,25,Female,Basic,425,24,0,Credit Card,9,22,5,No
+C1400,32,Female,Premium,1037,36,3,UPI,5,16,25,No
+C1401,49,Male,Premium,1047,3,3,UPI,7,24,30,No
+C1402,37,Male,Premium,931,3,5,UPI,5,13,55,No
+C1403,30,Male,Basic,481,3,0,UPI,9,30,20,No
+C1404,40,Male,Basic,425,3,0,UPI,10,23,20,No
+C1405,37,Male,Basic,430,36,0,Credit Card,10,30,5,No
+C1406,34,Male,Basic,458,6,0,Credit Card,10,27,20,No
+C1407,49,Female,Enterprise,1693,24,4,Debit Card,7,26,5,No
+C1408,42,Male,Basic,492,3,0,Debit Card,9,28,20,No
+C1409,35,Female,Basic,452,12,0,Debit Card,10,23,10,No
+C1410,36,Female,Premium,941,18,0,UPI,9,24,5,No
+C1411,60,Female,Basic,413,18,8,UPI,2,5,85,Yes
+C1412,33,Female,Basic,499,18,1,UPI,7,20,10,Yes
+C1413,38,Male,Basic,470,24,5,Debit Card,3,5,75,Yes
+C1414,56,Female,Basic,443,24,1,Debit Card,7,18,10,No
+C1415,45,Female,Basic,405,3,1,Credit Card,8,18,20,No
+C1416,35,Female,Basic,465,24,7,UPI,1,5,75,Yes
+C1417,32,Female,Basic,512,6,2,Debit Card,8,21,20,No
+C1418,41,Female,Basic,428,18,1,UPI,7,19,10,No
+C1419,38,Male,Basic,503,48,1,Net Banking,7,21,5,No
+C1420,18,Female,Basic,432,36,0,Credit Card,9,28,5,No
+C1421,55,Female,Premium,846,60,5,Debit Card,4,10,35,No
+C1422,31,Male,Enterprise,1733,3,0,UPI,9,35,10,No
+C1423,31,Female,Basic,435,18,0,Debit Card,10,23,5,No
+C1424,47,Female,Premium,948,6,2,UPI,7,22,25,Yes
+C1425,50,Male,Premium,805,18,8,Credit Card,3,10,70,Yes
+C1426,25,Female,Basic,459,12,1,UPI,7,18,20,No
+C1427,37,Female,Premium,863,6,9,UPI,1,4,100,Yes
+C1428,67,Female,Enterprise,1536,18,2,UPI,8,27,5,No
+C1429,28,Female,Basic,500,18,1,Credit Card,9,24,5,No
+C1430,30,Male,Basic,440,12,0,UPI,9,28,10,No
+C1431,34,Female,Basic,388,18,0,UPI,9,28,5,No
+C1432,18,Male,Premium,976,12,0,Net Banking,10,32,5,No
+C1433,60,Male,Enterprise,1689,3,0,Debit Card,10,31,10,No
+C1434,40,Male,Premium,932,6,0,Credit Card,9,32,15,No
+C1435,18,Male,Basic,352,18,0,Debit Card,10,25,5,No
+C1436,39,Female,Premium,863,6,2,UPI,9,32,15,No
+C1437,44,Female,Basic,419,24,2,Debit Card,7,17,10,No
+C1438,34,Male,Basic,408,6,3,Credit Card,6,15,35,No
+C1439,35,Male,Basic,416,3,6,UPI,3,10,85,Yes
+C1440,22,Female,Basic,463,36,5,Debit Card,5,14,40,No
+C1441,35,Male,Premium,933,12,5,Credit Card,3,8,70,Yes
+C1442,39,Male,Premium,1026,24,5,Net Banking,4,9,45,No
+C1443,58,Female,Basic,485,48,1,UPI,7,17,5,No
+C1444,61,Female,Basic,438,48,0,Debit Card,9,22,5,No
+C1445,37,Female,Basic,443,18,7,Debit Card,3,5,75,No
+C1446,31,Male,Basic,499,6,1,UPI,9,24,20,No
+C1447,37,Male,Basic,452,48,4,Credit Card,6,12,5,No
+C1448,31,Female,Premium,1043,48,3,UPI,7,23,5,No
+C1449,29,Male,Basic,428,6,0,Debit Card,9,26,20,No
+C1450,50,Male,Basic,510,6,0,Credit Card,9,27,20,No
+C1451,28,Female,Basic,453,3,0,UPI,10,29,20,No
+C1452,49,Male,Basic,413,6,0,UPI,10,30,20,No
+C1453,55,Female,Basic,444,6,0,UPI,9,26,20,No
+C1454,34,Female,Basic,403,12,0,Debit Card,10,30,10,No
+C1455,27,Female,Premium,902,48,5,UPI,3,10,50,No
+C1456,35,Female,Basic,452,6,5,Credit Card,3,5,95,Yes
+C1457,31,Male,Basic,495,6,3,Credit Card,7,16,35,No
+C1458,24,Male,Basic,457,24,5,Debit Card,3,8,65,No
+C1459,40,Female,Basic,408,18,2,UPI,7,21,10,No
+C1460,36,Male,Premium,807,6,2,Net Banking,8,19,15,No
+C1461,38,Male,Basic,383,36,2,UPI,9,30,5,No
+C1462,37,Male,Basic,442,6,8,Credit Card,2,5,100,Yes
+C1463,41,Female,Basic,432,12,6,Credit Card,4,8,60,No
+C1464,30,Female,Basic,412,6,3,Credit Card,5,14,50,No
+C1465,33,Female,Basic,417,12,1,Credit Card,8,19,10,No
+C1466,36,Male,Premium,1006,3,1,UPI,8,23,15,No
+C1467,64,Female,Premium,909,18,2,Debit Card,9,24,5,No
+C1468,48,Female,Basic,425,18,4,Net Banking,5,11,30,No
+C1469,40,Male,Basic,445,24,1,UPI,9,25,5,No
+C1470,38,Male,Premium,895,3,4,Credit Card,6,12,30,No
+C1471,25,Male,Basic,502,3,0,UPI,10,29,20,No
+C1472,32,Female,Premium,900,12,0,Debit Card,9,25,5,No
+C1473,47,Female,Basic,364,48,1,Credit Card,9,27,5,No
+C1474,25,Male,Premium,946,60,2,Credit Card,8,20,5,No
+C1475,29,Female,Basic,377,3,8,Credit Card,1,4,100,Yes
+C1476,36,Female,Basic,424,3,1,Debit Card,7,20,30,No
+C1477,48,Female,Premium,828,12,0,Debit Card,9,31,5,No
+C1478,33,Male,Basic,384,6,0,Credit Card,10,25,20,No
+C1479,29,Male,Premium,909,3,0,Credit Card,9,25,15,No
+C1480,33,Male,Basic,424,12,0,UPI,10,25,10,No
+C1481,37,Male,Basic,420,3,4,Credit Card,5,13,50,Yes
+C1482,45,Male,Basic,478,12,2,Net Banking,7,22,20,No
+C1483,47,Male,Premium,882,3,0,Net Banking,10,28,15,No
+C1484,41,Male,Premium,883,24,3,UPI,6,13,10,No
+C1485,39,Male,Basic,496,24,0,Credit Card,10,27,5,Yes
+C1486,40,Male,Basic,447,24,10,Credit Card,2,4,85,Yes
+C1487,37,Male,Basic,481,6,0,UPI,10,29,20,No
+C1488,40,Female,Premium,915,3,4,UPI,6,12,30,No
+C1489,40,Female,Basic,403,3,0,Net Banking,10,26,20,No
+C1490,37,Male,Basic,431,3,0,Net Banking,9,29,20,No
+C1491,26,Female,Premium,1029,18,1,UPI,9,31,5,No
+C1492,22,Female,Premium,1008,18,3,Credit Card,6,15,10,No
+C1493,44,Female,Basic,429,12,3,Credit Card,6,13,25,No
+C1494,44,Female,Basic,376,24,7,Credit Card,3,9,65,No
+C1495,35,Male,Premium,1029,36,4,Credit Card,7,19,10,No
+C1496,22,Female,Basic,436,6,1,Net Banking,9,27,20,No
+C1497,41,Female,Basic,534,36,6,UPI,3,7,65,Yes
+C1498,37,Female,Basic,403,6,1,Debit Card,8,18,20,No
+C1499,34,Male,Basic,499,18,0,UPI,10,29,5,No
+C1500,28,Female,Basic,426,3,4,Credit Card,6,12,35,No
+C1501,33,Female,Premium,870,3,3,Net Banking,7,23,30,No
+C1502,42,Male,Basic,461,3,3,Debit Card,7,18,35,No
+C1503,48,Female,Basic,473,24,0,Debit Card,10,27,5,No
+C1504,24,Male,Premium,1129,24,0,Debit Card,10,32,5,No
+C1505,37,Male,Premium,967,36,0,UPI,9,30,5,No
+C1506,30,Female,Premium,999,3,2,Credit Card,8,18,15,No
+C1507,39,Female,Basic,467,3,1,Debit Card,7,16,30,No
+C1508,47,Female,Premium,934,36,0,UPI,10,25,5,Yes
+C1509,29,Male,Enterprise,1545,3,1,UPI,9,31,10,No
+C1510,32,Male,Premium,882,6,0,UPI,10,25,15,No
+C1511,51,Male,Basic,453,12,1,UPI,8,19,10,No
+C1512,45,Female,Basic,439,18,1,UPI,7,16,10,No
+C1513,35,Female,Basic,435,3,0,UPI,9,23,20,No
+C1514,34,Male,Basic,370,48,1,UPI,9,25,5,No
+C1515,34,Female,Basic,421,18,1,Credit Card,7,19,10,No
+C1516,32,Female,Basic,411,6,0,Credit Card,9,28,20,No
+C1517,29,Female,Basic,493,48,2,UPI,8,19,5,No
+C1518,22,Female,Basic,395,12,0,UPI,9,24,10,No
+C1519,30,Male,Basic,509,12,3,Debit Card,5,15,40,No
+C1520,21,Female,Premium,969,18,0,Net Banking,9,28,5,No
+C1521,18,Female,Basic,437,12,9,UPI,1,2,95,Yes
+C1522,46,Female,Basic,443,18,3,UPI,6,10,25,No
+C1523,29,Female,Basic,502,24,2,Credit Card,8,17,5,No
+C1524,24,Female,Basic,451,6,2,Credit Card,9,24,20,No
+C1525,30,Male,Basic,409,24,4,Net Banking,7,20,15,No
+C1526,36,Female,Basic,483,36,0,Debit Card,9,26,5,No
+C1527,20,Male,Basic,470,24,3,UPI,7,20,15,No
+C1528,35,Female,Basic,471,24,1,Debit Card,8,20,5,No
+C1529,44,Female,Basic,456,60,5,UPI,4,5,50,Yes
+C1530,29,Male,Premium,986,48,0,Net Banking,9,26,5,No
+C1531,21,Male,Enterprise,1728,12,0,Debit Card,10,35,5,No
+C1532,35,Male,Basic,448,6,1,Debit Card,7,22,30,No
+C1533,26,Male,Premium,952,36,5,UPI,4,10,45,Yes
+C1534,29,Male,Enterprise,1738,48,0,UPI,9,31,5,No
+C1535,42,Female,Basic,508,3,4,Credit Card,6,11,35,No
+C1536,34,Female,Basic,429,12,0,Credit Card,9,28,10,No
+C1537,37,Male,Basic,467,6,5,UPI,4,7,70,No
+C1538,40,Female,Basic,339,48,1,Debit Card,8,22,5,No
+C1539,40,Female,Premium,973,6,2,Credit Card,7,22,25,No
+C1540,38,Male,Basic,364,6,3,Net Banking,5,12,50,Yes
+C1541,28,Female,Enterprise,1642,60,0,Credit Card,10,32,5,No
+C1542,45,Female,Enterprise,1762,18,0,Credit Card,10,28,5,No
+C1543,35,Female,Basic,419,3,0,Debit Card,9,22,20,No
+C1544,22,Female,Basic,425,12,2,Debit Card,9,22,10,No
+C1545,20,Female,Basic,452,24,0,UPI,9,27,5,No
+C1546,53,Male,Basic,469,12,3,Credit Card,6,12,25,No
+C1547,47,Male,Premium,888,12,1,Debit Card,7,19,15,No
+C1548,38,Female,Basic,492,48,3,Net Banking,5,12,20,No
+C1549,37,Female,Basic,386,36,1,Credit Card,8,16,5,No
+C1550,44,Female,Basic,429,3,10,UPI,1,1,100,Yes
+C1551,23,Male,Basic,460,6,0,UPI,10,24,20,No
+C1552,33,Male,Basic,397,24,2,UPI,8,21,5,No
+C1553,43,Female,Basic,432,12,2,UPI,9,25,10,No
+C1554,52,Male,Basic,403,6,0,UPI,9,25,20,No
+C1555,31,Female,Basic,464,12,4,Credit Card,5,15,40,Yes
+C1556,27,Male,Premium,1072,18,5,Debit Card,5,17,35,No
+C1557,32,Female,Basic,492,36,2,Debit Card,8,20,5,No
+C1558,41,Female,Basic,420,36,0,UPI,10,30,5,No
+C1559,35,Female,Basic,340,6,1,Credit Card,9,25,20,No
+C1560,46,Male,Basic,505,12,2,Debit Card,9,26,10,No
+C1561,27,Female,Premium,1053,18,0,Credit Card,9,32,5,No
+C1562,21,Female,Basic,420,18,1,Credit Card,7,16,10,No
+C1563,36,Male,Basic,414,60,0,Credit Card,10,23,5,No
+C1564,50,Male,Premium,893,18,0,UPI,9,29,5,No
+C1565,23,Male,Premium,971,3,4,UPI,5,15,45,No
+C1566,21,Male,Basic,442,6,6,Debit Card,5,15,60,No
+C1567,18,Male,Basic,460,24,0,Net Banking,9,27,5,No
+C1568,54,Female,Basic,443,3,1,UPI,9,27,20,No
+C1569,50,Male,Basic,459,36,0,UPI,9,27,5,No
+C1570,43,Male,Basic,480,3,4,Credit Card,5,15,50,Yes
+C1571,40,Male,Premium,934,6,7,Debit Card,2,6,80,Yes
+C1572,36,Male,Premium,1039,24,1,Debit Card,8,20,5,No
+C1573,33,Female,Enterprise,1627,12,0,Net Banking,10,28,5,No
+C1574,43,Male,Basic,448,6,1,Credit Card,8,17,20,No
+C1575,29,Male,Basic,448,36,1,UPI,8,20,5,No
+C1576,50,Male,Premium,896,6,9,Credit Card,1,5,100,Yes
+C1577,40,Male,Premium,817,60,0,Net Banking,9,28,5,No
+C1578,32,Male,Basic,525,3,2,Credit Card,9,24,20,No
+C1579,25,Male,Basic,437,36,2,UPI,7,17,10,No
+C1580,30,Male,Enterprise,1830,24,1,UPI,7,23,5,No
+C1581,37,Male,Premium,963,36,2,UPI,8,19,5,No
+C1582,45,Female,Basic,509,12,4,UPI,6,12,25,No
+C1583,24,Female,Basic,428,36,0,Credit Card,9,23,5,No
+C1584,45,Male,Premium,1033,24,0,Debit Card,9,28,5,No
+C1585,23,Male,Basic,448,12,0,UPI,10,28,10,No
+C1586,25,Female,Premium,1094,12,3,Credit Card,7,22,20,No
+C1587,18,Male,Basic,397,60,5,Credit Card,5,14,30,No
+C1588,39,Male,Premium,989,48,6,Debit Card,3,9,50,No
+C1589,33,Male,Basic,519,24,0,Credit Card,9,24,5,No
+C1590,18,Male,Basic,455,36,2,Debit Card,9,26,5,No
+C1591,26,Male,Basic,341,6,0,UPI,10,22,20,No
+C1592,35,Female,Basic,448,60,0,Net Banking,9,27,5,No
+C1593,32,Male,Premium,978,36,1,Credit Card,8,18,5,No
+C1594,35,Female,Premium,1036,6,0,UPI,9,26,15,No
+C1595,26,Male,Premium,921,3,1,Net Banking,7,22,25,No
+C1596,36,Female,Enterprise,1715,12,2,Credit Card,9,28,5,No
+C1597,31,Female,Basic,449,24,0,Credit Card,9,30,5,No
+C1598,42,Female,Basic,473,24,10,Net Banking,1,3,85,Yes
+C1599,38,Female,Basic,406,24,8,Debit Card,1,5,85,Yes
+C1600,30,Female,Premium,844,6,1,Debit Card,9,32,15,Yes
+C1601,28,Female,Basic,446,18,0,Credit Card,9,29,5,No
+C1602,28,Male,Enterprise,1780,18,2,UPI,9,33,5,Yes
+C1603,30,Male,Basic,417,3,3,Net Banking,5,15,50,No
+C1604,48,Male,Premium,924,18,0,Credit Card,9,26,5,No
+C1605,31,Female,Basic,434,3,0,Credit Card,10,27,20,No
+C1606,33,Male,Premium,925,3,1,Net Banking,7,24,25,No
+C1607,28,Female,Basic,429,3,2,Debit Card,7,16,30,No
+C1608,18,Male,Enterprise,1804,24,1,Debit Card,8,26,5,No
+C1609,26,Female,Basic,404,36,3,UPI,5,16,30,Yes
+C1610,21,Male,Basic,478,48,5,UPI,4,7,40,No
+C1611,23,Male,Premium,992,24,2,UPI,8,19,5,No
+C1612,42,Female,Premium,921,36,1,Debit Card,8,23,5,No
+C1613,36,Male,Basic,441,6,4,UPI,5,11,50,No
+C1614,29,Female,Premium,873,48,0,UPI,10,29,5,No
+C1615,44,Female,Basic,463,3,0,UPI,10,23,20,No
+C1616,52,Male,Premium,962,3,1,UPI,7,20,25,No
+C1617,31,Female,Basic,532,6,0,Net Banking,9,28,20,No
+C1618,36,Female,Enterprise,1596,12,0,UPI,10,34,5,No
+C1619,36,Male,Premium,985,12,0,UPI,9,26,5,No
+C1620,32,Female,Enterprise,1802,36,2,UPI,8,23,5,No
+C1621,28,Male,Premium,869,24,3,UPI,5,15,25,No
+C1622,38,Female,Premium,976,12,8,Credit Card,3,10,80,Yes
+C1623,48,Male,Premium,1015,60,2,UPI,7,19,5,No
+C1624,18,Male,Premium,1143,60,0,Credit Card,9,24,5,No
+C1625,40,Female,Enterprise,1942,3,2,Debit Card,7,25,20,No
+C1626,24,Female,Basic,481,36,0,UPI,10,27,5,No
+C1627,26,Male,Basic,403,24,3,Debit Card,6,10,25,No
+C1628,18,Female,Enterprise,1665,12,1,Net Banking,9,34,5,No
+C1629,34,Male,Basic,402,24,2,Credit Card,7,21,10,No
+C1630,29,Male,Enterprise,1723,18,0,UPI,9,35,5,No
+C1631,41,Female,Basic,434,12,1,Debit Card,9,23,10,No
+C1632,19,Female,Basic,418,6,1,UPI,8,17,20,No
+C1633,29,Male,Basic,441,60,0,UPI,10,25,5,No
+C1634,38,Male,Basic,385,12,2,Net Banking,8,19,10,No
+C1635,37,Female,Enterprise,1767,12,0,Credit Card,9,28,5,No
+C1636,54,Male,Premium,939,60,0,UPI,10,32,5,No
+C1637,37,Female,Basic,425,60,7,Net Banking,2,2,65,No
+C1638,50,Male,Premium,1071,12,0,Credit Card,9,31,5,No
+C1639,25,Male,Basic,469,36,0,Debit Card,10,28,5,No
+C1640,40,Female,Premium,966,18,5,Debit Card,5,12,35,No
+C1641,25,Male,Basic,449,36,3,Credit Card,7,21,15,No
+C1642,38,Male,Premium,924,18,1,UPI,9,28,5,No
+C1643,33,Male,Premium,839,3,0,Net Banking,9,31,15,No
+C1644,46,Female,Basic,460,24,2,UPI,8,18,5,No
+C1645,36,Male,Basic,496,18,0,UPI,9,22,5,No
+C1646,18,Female,Premium,1007,12,5,UPI,3,9,70,Yes
+C1647,21,Male,Enterprise,1696,6,0,Debit Card,9,35,10,No
+C1648,43,Female,Enterprise,1856,3,0,Net Banking,10,30,10,No
+C1649,37,Female,Premium,992,18,0,UPI,9,30,5,No
+C1650,62,Male,Basic,439,36,0,UPI,10,29,5,No
+C1651,27,Male,Premium,929,12,3,UPI,7,21,20,No
+C1652,39,Female,Basic,517,6,3,Debit Card,5,12,50,Yes
+C1653,34,Female,Basic,433,18,2,Credit Card,9,24,5,No
+C1654,28,Female,Basic,471,6,10,UPI,1,4,100,Yes
+C1655,40,Female,Enterprise,1869,12,0,Credit Card,9,30,5,No
+C1656,27,Female,Basic,470,36,2,Debit Card,7,22,10,No
+C1657,30,Male,Premium,968,6,1,UPI,7,20,25,No
+C1658,43,Female,Basic,422,36,0,Debit Card,10,24,5,No
+C1659,49,Male,Premium,956,3,4,Debit Card,6,13,30,No
+C1660,25,Female,Premium,962,6,5,Debit Card,4,10,65,Yes
+C1661,30,Male,Basic,455,24,0,Credit Card,10,30,5,No
+C1662,41,Male,Premium,1016,12,5,Net Banking,5,16,45,Yes
+C1663,28,Female,Premium,893,36,9,Debit Card,2,7,70,No
+C1664,52,Male,Basic,482,3,0,UPI,10,22,20,No
+C1665,36,Male,Basic,481,36,4,UPI,7,17,15,No
+C1666,23,Male,Basic,496,36,3,UPI,7,17,15,No
+C1667,34,Female,Basic,458,6,0,Credit Card,10,26,20,No
+C1668,24,Male,Basic,466,36,3,UPI,5,15,30,No
+C1669,31,Male,Premium,941,3,0,Debit Card,9,24,15,No
+C1670,47,Female,Basic,471,3,2,UPI,9,29,20,No
+C1671,54,Female,Premium,960,60,0,UPI,10,27,5,No
+C1672,18,Male,Basic,425,12,5,UPI,5,14,50,No
+C1673,39,Female,Enterprise,1627,24,0,Credit Card,10,29,5,No
+C1674,29,Male,Premium,932,48,2,Debit Card,7,20,5,No
+C1675,19,Male,Premium,959,18,5,UPI,3,11,50,No
+C1676,27,Male,Basic,448,12,0,Credit Card,10,22,10,No
+C1677,48,Female,Premium,1007,18,2,Credit Card,9,29,5,No
+C1678,34,Female,Premium,841,24,3,UPI,7,23,10,No
+C1679,34,Male,Premium,990,36,1,Debit Card,7,21,5,No
+C1680,18,Male,Premium,863,18,7,Debit Card,1,6,60,Yes
+C1681,28,Male,Basic,459,48,1,Debit Card,8,17,5,No
+C1682,48,Male,Basic,418,6,1,Net Banking,9,29,20,No
+C1683,24,Female,Premium,880,12,5,Debit Card,5,17,45,Yes
+C1684,23,Male,Premium,1019,18,2,Debit Card,9,27,5,No
+C1685,31,Male,Basic,488,12,3,Credit Card,6,14,25,No
+C1686,35,Female,Basic,392,12,0,Debit Card,9,30,10,No
+C1687,45,Male,Basic,448,12,2,Net Banking,7,17,20,No
+C1688,24,Female,Basic,466,3,4,Credit Card,5,14,50,No
+C1689,34,Female,Basic,404,6,0,UPI,10,27,20,No
+C1690,33,Female,Premium,1027,12,1,Credit Card,8,22,5,No
+C1691,32,Male,Basic,465,3,0,UPI,10,25,20,No
+C1692,46,Female,Enterprise,1808,3,2,Net Banking,9,28,10,No
+C1693,18,Male,Basic,405,12,10,UPI,1,4,95,Yes
+C1694,23,Female,Enterprise,1785,18,5,Credit Card,4,15,30,No
+C1695,19,Male,Basic,351,24,0,UPI,9,27,5,No
+C1696,51,Male,Basic,487,24,1,UPI,9,23,5,No
+C1697,22,Male,Basic,452,12,1,Debit Card,8,21,10,No
+C1698,39,Male,Premium,900,6,2,Debit Card,8,18,15,No
+C1699,34,Male,Enterprise,1805,12,6,Net Banking,4,14,40,No
+C1700,26,Male,Basic,409,3,1,Debit Card,7,16,30,No
+C1701,35,Male,Basic,475,18,2,UPI,9,22,5,No
+C1702,47,Male,Premium,980,18,2,Debit Card,8,20,5,Yes
+C1703,50,Male,Basic,482,24,3,UPI,6,13,15,No
+C1704,25,Female,Basic,488,60,5,UPI,5,10,40,Yes
+C1705,25,Female,Basic,447,3,0,UPI,9,30,20,No
+C1706,42,Female,Basic,480,18,0,Net Banking,10,25,5,No
+C1707,21,Male,Enterprise,1832,3,2,UPI,7,24,20,No
+C1708,32,Male,Basic,427,3,3,Debit Card,7,18,35,No
+C1709,39,Male,Basic,401,18,0,UPI,10,30,5,No
+C1710,42,Male,Basic,448,18,5,UPI,5,15,40,No
+C1711,31,Male,Premium,927,12,2,Debit Card,7,22,15,No
+C1712,32,Male,Basic,529,12,0,UPI,9,30,10,No
+C1713,45,Male,Enterprise,1914,12,0,Credit Card,9,32,5,No
+C1714,27,Female,Basic,456,6,1,Credit Card,8,20,20,No
+C1715,44,Female,Premium,981,36,1,Net Banking,7,22,5,No
+C1716,28,Male,Premium,969,24,0,Net Banking,9,24,5,No
+C1717,30,Male,Basic,406,6,8,Debit Card,2,1,100,Yes
+C1718,52,Female,Premium,793,12,0,Net Banking,10,24,5,No
+C1719,30,Female,Basic,423,6,0,UPI,9,23,20,No
+C1720,26,Male,Basic,388,3,3,Net Banking,5,16,50,Yes
+C1721,22,Male,Basic,491,3,4,UPI,5,14,50,Yes
+C1722,47,Male,Basic,464,24,4,Net Banking,7,17,15,No
+C1723,18,Male,Basic,421,12,2,Debit Card,8,19,10,No
+C1724,40,Male,Basic,378,12,5,Debit Card,5,10,60,Yes
+C1725,27,Female,Basic,462,18,0,UPI,9,24,5,No
+C1726,43,Female,Premium,915,3,6,Debit Card,5,16,55,No
+C1727,46,Male,Premium,928,6,1,Credit Card,9,24,15,No
+C1728,26,Female,Premium,889,24,2,UPI,8,23,5,No
+C1729,26,Female,Enterprise,1726,6,3,Debit Card,7,21,25,Yes
+C1730,24,Female,Basic,405,12,0,UPI,9,24,10,No
+C1731,23,Male,Basic,460,48,4,Credit Card,7,17,5,No
+C1732,60,Male,Premium,975,3,0,Net Banking,9,25,15,No
+C1733,56,Male,Premium,1018,24,2,Credit Card,8,23,5,No
+C1734,18,Female,Premium,973,18,3,Net Banking,5,16,25,Yes
+C1735,30,Female,Basic,458,60,2,UPI,8,22,5,No
+C1736,25,Female,Basic,448,24,3,Credit Card,7,16,15,No
+C1737,44,Male,Basic,431,3,1,UPI,7,16,30,No
+C1738,41,Male,Basic,445,24,3,UPI,5,10,40,No
+C1739,45,Male,Basic,406,12,4,UPI,5,16,40,No
+C1740,37,Female,Premium,1082,3,2,Debit Card,9,28,15,No
+C1741,22,Male,Basic,426,3,0,UPI,9,27,20,No
+C1742,39,Male,Basic,472,6,9,Credit Card,1,4,100,Yes
+C1743,34,Male,Basic,477,18,1,UPI,9,29,5,No
+C1744,37,Male,Enterprise,1672,6,4,Debit Card,5,16,40,No
+C1745,28,Male,Basic,446,18,2,Credit Card,9,23,5,No
+C1746,23,Male,Premium,895,6,0,UPI,9,31,15,No
+C1747,50,Female,Premium,926,3,2,Debit Card,8,19,15,Yes
+C1748,20,Female,Basic,446,12,1,UPI,8,20,10,No
+C1749,45,Male,Basic,413,18,2,Credit Card,7,22,10,No
+C1750,25,Male,Premium,1053,6,1,Net Banking,8,19,15,No
+C1751,32,Female,Basic,504,18,3,Credit Card,7,20,15,No
+C1752,37,Female,Basic,424,12,7,UPI,1,4,85,Yes
+C1753,40,Male,Basic,458,3,1,Debit Card,9,22,20,No
+C1754,35,Female,Basic,490,6,0,Credit Card,9,26,20,No
+C1755,27,Female,Premium,1010,6,0,Debit Card,10,27,15,No
+C1756,37,Male,Premium,943,12,2,Debit Card,9,32,5,No
+C1757,33,Female,Enterprise,1603,36,0,UPI,10,30,5,No
+C1758,36,Male,Basic,513,12,0,Debit Card,10,28,10,No
+C1759,38,Male,Premium,801,18,4,Credit Card,6,18,10,No
+C1760,23,Female,Basic,397,6,2,Net Banking,7,17,30,No
+C1761,30,Female,Basic,383,36,7,Net Banking,2,2,75,Yes
+C1762,47,Female,Premium,1026,36,0,Credit Card,9,28,5,No
+C1763,31,Female,Basic,441,24,0,Credit Card,10,27,5,No
+C1764,39,Female,Enterprise,1709,6,1,UPI,8,25,10,No
+C1765,32,Female,Basic,546,36,0,Debit Card,10,26,5,No
+C1766,18,Male,Basic,434,12,0,Debit Card,10,25,10,No
+C1767,52,Male,Premium,1076,24,4,UPI,7,22,10,No
+C1768,18,Male,Enterprise,1755,36,2,Debit Card,9,32,5,No
+C1769,44,Male,Basic,468,12,1,Net Banking,9,28,10,No
+C1770,30,Female,Premium,868,6,1,Credit Card,9,31,15,No
+C1771,37,Female,Premium,892,18,1,Credit Card,7,18,5,No
+C1772,27,Male,Basic,422,6,2,UPI,7,19,30,No
+C1773,26,Male,Premium,947,6,1,UPI,8,23,15,No
+C1774,18,Male,Basic,423,12,1,Credit Card,9,28,10,No
+C1775,34,Female,Basic,476,3,0,Credit Card,10,30,20,No
+C1776,50,Male,Premium,940,6,2,Credit Card,9,30,15,No
+C1777,30,Male,Basic,452,3,3,Credit Card,7,17,35,No
+C1778,21,Male,Basic,467,6,7,UPI,1,2,95,Yes
+C1779,18,Male,Premium,915,3,3,Net Banking,6,13,30,No
+C1780,18,Female,Basic,420,12,2,UPI,7,19,20,No
+C1781,51,Female,Basic,498,3,7,UPI,2,2,95,Yes
+C1782,27,Female,Premium,1031,3,4,UPI,7,24,30,No
+C1783,38,Female,Basic,399,12,0,Credit Card,9,24,10,No
+C1784,41,Female,Basic,433,3,1,UPI,8,18,20,No
+C1785,41,Male,Basic,449,6,0,UPI,9,25,20,No
+C1786,30,Female,Premium,943,3,6,Credit Card,5,17,55,No
+C1787,26,Male,Basic,455,6,3,Debit Card,7,21,35,No
+C1788,32,Male,Basic,467,6,5,UPI,4,7,70,Yes
+C1789,51,Female,Basic,463,36,3,Debit Card,6,16,15,No
+C1790,42,Female,Premium,959,12,2,Net Banking,7,22,15,No
+C1791,29,Female,Basic,387,3,0,UPI,9,23,20,No
+C1792,52,Female,Basic,483,3,4,Net Banking,7,20,35,No
+C1793,32,Male,Enterprise,1927,3,0,Net Banking,9,33,10,No
+C1794,32,Male,Enterprise,1637,6,2,Debit Card,9,29,10,No
+C1795,18,Female,Premium,960,24,5,Debit Card,5,17,35,Yes
+C1796,36,Female,Basic,431,18,0,UPI,9,27,5,No
+C1797,45,Female,Enterprise,1773,6,6,Net Banking,3,14,65,No
+C1798,39,Female,Basic,427,18,2,Credit Card,9,28,5,No
+C1799,27,Male,Basic,401,36,1,Credit Card,7,19,10,No
+C1800,42,Male,Basic,467,24,0,Credit Card,10,30,5,No
+C1801,29,Female,Basic,485,6,0,Debit Card,10,26,20,No
+C1802,33,Male,Premium,911,24,0,Debit Card,10,25,5,No
+C1803,21,Female,Basic,469,6,5,Debit Card,5,10,70,Yes
+C1804,28,Male,Premium,902,3,5,Debit Card,4,8,65,Yes
+C1805,46,Female,Enterprise,1571,18,4,UPI,5,20,20,No
+C1806,38,Male,Basic,475,18,2,Net Banking,9,22,5,No
+C1807,37,Female,Premium,924,36,1,UPI,9,31,5,No
+C1808,22,Female,Basic,357,48,0,Credit Card,9,23,5,No
+C1809,24,Female,Basic,491,3,10,Debit Card,3,5,100,Yes
+C1810,40,Female,Basic,465,6,2,UPI,8,21,20,No
+C1811,34,Male,Basic,431,18,6,Debit Card,5,11,40,Yes
+C1812,20,Female,Basic,468,6,0,Debit Card,10,22,20,No
+C1813,33,Female,Premium,954,60,1,Net Banking,8,20,5,No
+C1814,24,Female,Basic,455,6,2,Credit Card,8,17,20,No
+C1815,21,Female,Basic,425,48,5,Debit Card,4,9,40,Yes
+C1816,42,Male,Enterprise,1685,24,1,UPI,8,22,5,No
+C1817,18,Female,Basic,473,24,2,Debit Card,7,16,10,No
+C1818,26,Female,Basic,407,3,0,Debit Card,9,25,20,No
+C1819,26,Female,Premium,971,48,1,UPI,7,19,5,No
+C1820,49,Male,Premium,965,6,0,UPI,9,27,15,No
+C1821,42,Male,Basic,441,36,1,UPI,9,24,5,No
+C1822,42,Male,Basic,480,3,0,UPI,10,27,20,No
+C1823,49,Male,Premium,883,24,2,Net Banking,8,20,5,No
+C1824,34,Male,Basic,437,6,3,UPI,6,10,45,Yes
+C1825,28,Male,Basic,371,3,2,Credit Card,7,18,30,No
+C1826,34,Female,Basic,402,12,4,UPI,7,21,25,No
+C1827,39,Female,Premium,955,3,3,Net Banking,5,16,45,No
+C1828,28,Male,Enterprise,1663,36,4,Credit Card,7,21,5,No
+C1829,44,Male,Enterprise,1612,48,3,UPI,5,15,10,No
+C1830,37,Male,Basic,440,18,5,UPI,5,10,50,No
+C1831,29,Male,Basic,514,3,2,UPI,8,17,20,No
+C1832,32,Female,Basic,491,18,0,Credit Card,9,27,5,No
+C1833,28,Male,Basic,458,48,2,Net Banking,7,17,5,No
+C1834,37,Female,Basic,383,3,8,Credit Card,3,7,95,Yes
+C1835,51,Male,Basic,417,18,2,Credit Card,9,27,5,No
+C1836,22,Female,Basic,443,12,1,Debit Card,8,16,10,No
+C1837,43,Male,Premium,961,3,2,UPI,8,24,15,No
+C1838,46,Female,Premium,1019,18,2,Debit Card,9,32,5,No
+C1839,18,Female,Basic,492,6,1,Credit Card,9,22,20,No
+C1840,23,Female,Basic,444,18,0,Credit Card,10,28,5,No
+C1841,41,Female,Basic,501,12,5,UPI,5,14,50,Yes
+C1842,38,Male,Enterprise,1589,18,2,Credit Card,9,30,5,No
+C1843,31,Female,Basic,450,6,3,Debit Card,6,15,35,No
+C1844,45,Female,Premium,867,24,0,Debit Card,10,26,5,No
+C1845,30,Female,Premium,956,36,3,Debit Card,7,19,10,No
+C1846,30,Female,Basic,509,6,1,UPI,8,22,20,No
+C1847,45,Male,Basic,476,18,4,Credit Card,5,13,30,Yes
+C1848,38,Female,Basic,455,12,0,UPI,9,22,10,No
+C1849,36,Male,Basic,452,18,1,UPI,7,19,10,No
+C1850,37,Male,Enterprise,1766,6,0,UPI,9,29,10,No
+C1851,38,Female,Basic,437,18,4,Debit Card,6,12,15,No
+C1852,18,Female,Basic,530,3,6,Credit Card,5,16,60,No
+C1853,38,Female,Premium,929,24,7,Credit Card,1,3,70,Yes
+C1854,37,Male,Basic,417,12,3,Net Banking,7,16,25,Yes
+C1855,47,Female,Basic,449,36,0,UPI,9,26,5,No
+C1856,53,Female,Basic,388,6,6,Net Banking,4,6,70,Yes
+C1857,41,Female,Premium,884,6,1,UPI,9,26,15,No
+C1858,32,Male,Premium,1017,36,6,Credit Card,5,17,35,No
+C1859,20,Female,Basic,429,6,2,Debit Card,9,25,20,No
+C1860,33,Female,Basic,435,48,1,Debit Card,9,27,5,No
+C1861,44,Male,Basic,456,3,0,Credit Card,10,27,20,No
+C1862,30,Male,Basic,420,36,1,Net Banking,8,16,5,No
+C1863,23,Male,Basic,413,12,2,Debit Card,8,16,10,No
+C1864,45,Male,Basic,438,24,1,Credit Card,8,19,5,No
+C1865,44,Female,Basic,405,48,3,UPI,5,13,20,No
+C1866,30,Male,Basic,450,12,2,Debit Card,8,22,10,No
+C1867,18,Female,Basic,444,3,0,UPI,9,27,20,No
+C1868,49,Male,Premium,970,6,0,Debit Card,9,29,15,No
+C1869,30,Male,Basic,519,3,8,UPI,2,1,100,Yes
+C1870,29,Male,Basic,501,6,1,Credit Card,8,20,20,No
+C1871,38,Female,Basic,424,18,0,Debit Card,9,25,5,No
+C1872,38,Male,Enterprise,1757,18,2,UPI,7,25,5,Yes
+C1873,47,Female,Basic,422,36,1,Credit Card,9,26,5,No
+C1874,64,Female,Basic,453,18,0,Debit Card,10,25,5,No
+C1875,28,Male,Premium,915,12,0,Credit Card,10,31,5,No
+C1876,43,Female,Basic,445,6,1,UPI,7,16,30,No
+C1877,38,Female,Basic,383,12,0,Credit Card,9,27,10,No
+C1878,20,Male,Basic,481,6,1,Net Banking,8,22,20,No
+C1879,31,Female,Basic,490,24,1,UPI,8,17,5,No
+C1880,30,Male,Basic,426,6,0,Debit Card,9,29,20,No
+C1881,40,Female,Basic,406,6,0,Debit Card,9,30,20,No
+C1882,39,Female,Premium,889,3,2,UPI,7,18,25,No
+C1883,41,Male,Basic,431,24,2,Debit Card,8,22,5,No
+C1884,42,Male,Enterprise,1731,18,6,Credit Card,4,15,30,Yes
+C1885,35,Male,Basic,421,3,0,Debit Card,9,26,20,No
+C1886,38,Female,Enterprise,1601,12,0,Debit Card,10,29,5,No
+C1887,41,Female,Basic,513,24,4,UPI,7,16,15,No
+C1888,32,Female,Premium,903,12,0,UPI,9,28,5,No
+C1889,34,Male,Premium,864,12,4,Credit Card,6,14,20,No
+C1890,39,Female,Basic,493,6,0,Credit Card,10,24,20,No
+C1891,42,Male,Premium,990,12,3,UPI,5,18,35,No
+C1892,30,Male,Basic,433,24,0,Credit Card,10,23,5,No
+C1893,30,Female,Basic,417,12,0,Credit Card,9,22,10,No
+C1894,45,Male,Basic,451,36,1,UPI,9,24,5,No
+C1895,35,Female,Basic,493,12,1,UPI,8,19,10,No
+C1896,18,Male,Premium,1025,36,3,Credit Card,6,14,10,No
+C1897,31,Female,Basic,426,12,0,Credit Card,9,29,10,No
+C1898,21,Female,Premium,866,12,4,Credit Card,6,16,20,No
+C1899,40,Female,Premium,911,12,6,UPI,5,18,45,No
+C1900,20,Female,Premium,927,3,3,UPI,6,13,30,No
+C1901,41,Female,Basic,420,24,1,UPI,9,25,5,No
+C1902,35,Male,Basic,460,36,0,UPI,10,24,5,No
+C1903,35,Male,Basic,453,6,4,Debit Card,6,15,35,No
+C1904,39,Female,Basic,491,6,4,Credit Card,5,15,50,Yes
+C1905,23,Male,Basic,493,3,1,UPI,9,28,20,No
+C1906,46,Female,Basic,492,60,0,UPI,9,28,5,No
+C1907,38,Male,Basic,398,24,2,Debit Card,9,25,5,No
+C1908,52,Male,Basic,441,6,0,Debit Card,9,26,20,No
+C1909,23,Male,Enterprise,1646,24,3,Credit Card,5,17,20,No
+C1910,40,Female,Premium,991,18,1,Credit Card,9,30,5,No
+C1911,18,Male,Basic,516,36,4,Credit Card,7,22,15,No
+C1912,46,Female,Premium,985,18,3,Net Banking,7,24,10,No
+C1913,38,Female,Premium,949,36,3,UPI,5,18,25,No
+C1914,26,Female,Enterprise,1719,3,1,Debit Card,9,28,10,No
+C1915,38,Male,Basic,415,6,5,Credit Card,5,14,60,No
+C1916,30,Female,Premium,954,3,3,UPI,5,16,45,Yes
+C1917,51,Female,Basic,443,12,0,Net Banking,9,27,10,No
+C1918,35,Female,Basic,523,24,5,UPI,5,14,40,Yes
+C1919,35,Male,Basic,442,18,0,UPI,10,29,5,No
+C1920,31,Female,Premium,880,12,0,Credit Card,9,31,5,No
+C1921,31,Female,Enterprise,1844,24,3,UPI,5,19,20,Yes
+C1922,34,Female,Premium,985,24,3,UPI,5,17,25,No
+C1923,29,Male,Basic,399,6,0,Net Banking,9,23,20,No
+C1924,25,Female,Premium,918,3,1,UPI,8,18,15,No
+C1925,32,Female,Basic,485,36,6,Debit Card,5,12,40,No
+C1926,51,Male,Basic,491,48,3,Credit Card,6,11,5,No
+C1927,28,Male,Basic,416,6,4,UPI,7,20,35,No
+C1928,36,Female,Premium,938,3,0,UPI,9,26,15,No
+C1929,32,Male,Premium,976,6,0,Credit Card,9,26,15,No
+C1930,40,Male,Premium,950,12,1,Credit Card,8,19,5,No
+C1931,31,Female,Basic,456,12,0,Net Banking,9,28,10,No
+C1932,33,Male,Premium,950,3,0,Debit Card,9,26,15,No
+C1933,46,Female,Basic,490,18,0,UPI,9,29,5,No
+C1934,38,Male,Basic,495,18,4,Net Banking,5,14,30,Yes
+C1935,24,Female,Basic,510,36,0,UPI,10,25,5,No
+C1936,54,Female,Premium,1009,24,1,Credit Card,9,29,5,No
+C1937,35,Male,Premium,928,12,0,UPI,9,30,5,No
+C1938,40,Female,Basic,523,3,3,Credit Card,5,11,50,Yes
+C1939,25,Female,Basic,508,6,3,UPI,6,13,35,No
+C1940,32,Male,Basic,438,3,4,Credit Card,5,13,50,Yes
+C1941,36,Male,Enterprise,1671,6,1,Credit Card,8,22,10,No
+C1942,26,Male,Premium,959,24,2,UPI,9,26,5,No
+C1943,18,Female,Basic,528,6,0,Credit Card,10,27,20,No
+C1944,37,Male,Basic,458,18,2,UPI,8,17,5,No
+C1945,25,Male,Premium,1040,60,0,UPI,9,30,5,No
+C1946,34,Male,Basic,437,3,1,UPI,7,22,30,No
+C1947,22,Female,Basic,495,3,2,UPI,7,21,30,Yes
+C1948,22,Female,Premium,755,36,10,Credit Card,1,3,80,Yes
+C1949,33,Female,Premium,872,6,1,UPI,9,27,15,No
+C1950,31,Female,Premium,910,24,1,UPI,7,21,5,No
+C1951,45,Male,Basic,362,48,7,Credit Card,2,4,65,Yes
+C1952,43,Male,Enterprise,1869,18,0,Debit Card,9,31,5,No
+C1953,20,Female,Premium,906,12,0,Debit Card,9,32,5,No
+C1954,32,Male,Basic,480,6,7,Debit Card,1,4,95,Yes
+C1955,42,Male,Basic,490,12,1,UPI,7,17,20,No
+C1956,18,Male,Basic,448,3,6,Credit Card,4,6,70,Yes
+C1957,46,Female,Enterprise,1610,6,9,UPI,3,14,75,Yes
+C1958,45,Male,Basic,411,18,1,Credit Card,7,20,10,No
+C1959,30,Male,Basic,462,36,0,UPI,10,29,5,No
+C1960,28,Male,Basic,449,36,0,Credit Card,9,24,5,No
+C1961,37,Female,Premium,978,18,2,Net Banking,7,22,5,No
+C1962,35,Female,Basic,485,18,0,Credit Card,9,28,5,No
+C1963,38,Female,Premium,933,3,8,UPI,3,10,90,Yes
+C1964,28,Female,Basic,410,24,0,UPI,9,27,5,No
+C1965,33,Male,Premium,942,3,6,Net Banking,5,16,55,Yes
+C1966,44,Female,Basic,449,12,0,UPI,9,30,10,No
+C1967,32,Male,Basic,436,18,3,UPI,5,14,30,No
+C1968,38,Female,Premium,1058,3,1,Debit Card,9,26,15,No
+C1969,18,Male,Basic,493,12,4,UPI,5,11,40,No
+C1970,33,Female,Enterprise,1875,24,0,Debit Card,9,34,5,No
+C1971,43,Male,Basic,403,6,6,Net Banking,5,16,60,No
+C1972,21,Female,Basic,485,48,2,UPI,9,27,5,No
+C1973,37,Female,Basic,510,36,0,UPI,9,24,5,No
+C1974,35,Male,Basic,472,48,1,Credit Card,7,17,5,No
+C1975,36,Female,Basic,442,18,1,UPI,9,27,5,No
+C1976,39,Female,Premium,904,60,0,Credit Card,9,27,5,No
+C1977,32,Female,Basic,361,60,2,UPI,8,18,5,No
+C1978,28,Male,Basic,411,24,2,UPI,8,19,5,No
+C1979,32,Male,Basic,521,3,5,Debit Card,3,6,85,Yes
+C1980,52,Female,Basic,434,3,8,Credit Card,2,3,100,Yes
+C1981,25,Female,Premium,1045,18,2,UPI,9,26,5,No
+C1982,25,Male,Basic,444,3,2,Credit Card,8,20,20,No
+C1983,21,Female,Basic,341,24,1,UPI,7,21,10,No
+C1984,39,Male,Premium,956,6,0,Net Banking,10,29,15,No
+C1985,39,Male,Basic,499,12,2,UPI,8,18,10,No
+C1986,18,Male,Premium,748,18,1,Net Banking,7,20,5,No
+C1987,45,Female,Premium,1002,12,0,Debit Card,9,32,5,No
+C1988,38,Female,Basic,410,36,0,Debit Card,10,23,5,No
+C1989,24,Female,Basic,490,6,3,Credit Card,5,12,50,Yes
+C1990,31,Male,Enterprise,1677,6,5,Net Banking,5,18,50,Yes
+C1991,21,Male,Enterprise,1855,3,1,Credit Card,7,22,20,No
+C1992,40,Female,Basic,461,48,0,Credit Card,10,27,5,Yes
+C1993,43,Female,Enterprise,1538,48,2,UPI,9,34,5,No
+C1994,39,Female,Premium,1096,24,0,UPI,9,25,5,No
+C1995,38,Male,Basic,472,12,4,Credit Card,5,12,40,No
+C1996,51,Male,Premium,937,6,2,UPI,7,18,25,No
+C1997,43,Female,Premium,899,6,5,Credit Card,3,10,80,Yes
+C1998,26,Female,Basic,460,6,0,UPI,10,23,20,No
+C1999,28,Male,Basic,374,3,1,Net Banking,9,25,20,No
+C2000,38,Female,Basic,416,18,2,Credit Card,7,22,10,No
+C2001,26,Male,Enterprise,1705,36,2,UPI,7,23,5,No
+C2002,45,Male,Basic,468,6,1,Debit Card,7,17,30,No
+C2003,41,Female,Premium,952,24,1,UPI,8,20,5,No
+C2004,24,Female,Premium,1000,3,4,Debit Card,6,14,30,No
+C2005,42,Male,Premium,1015,6,2,Credit Card,8,20,15,No
+C2006,30,Female,Basic,456,24,0,Credit Card,10,24,5,No
+C2007,35,Male,Basic,457,18,4,UPI,6,14,15,No
+C2008,35,Male,Basic,513,3,4,Credit Card,6,14,35,No
+C2009,52,Female,Enterprise,1784,3,5,UPI,3,13,65,Yes
+C2010,29,Male,Basic,476,3,1,Debit Card,7,21,30,No
+C2011,18,Female,Premium,929,12,1,Debit Card,7,20,15,No
+C2012,42,Female,Premium,895,6,3,Debit Card,6,14,30,No
+C2013,40,Male,Basic,537,3,0,Credit Card,10,30,20,No
+C2014,27,Female,Premium,881,18,0,UPI,9,27,5,No
+C2015,39,Male,Basic,509,6,0,Net Banking,9,24,20,No
+C2016,31,Male,Basic,489,24,2,Net Banking,8,17,5,No
+C2017,61,Female,Basic,456,18,2,UPI,9,27,5,No
+C2018,36,Female,Basic,464,6,7,UPI,2,2,95,Yes
+C2019,42,Female,Premium,971,18,0,UPI,10,25,5,No
+C2020,19,Male,Basic,521,36,0,Credit Card,10,29,5,No
+C2021,40,Male,Basic,457,3,4,UPI,6,14,35,No
+C2022,35,Female,Basic,507,6,0,Debit Card,10,27,20,No
+C2023,38,Male,Basic,449,48,0,Credit Card,9,22,5,No
+C2024,53,Male,Basic,385,48,0,Credit Card,9,25,5,No
+C2025,31,Female,Enterprise,1736,24,6,UPI,5,17,30,Yes
+C2026,46,Female,Basic,464,60,0,Credit Card,10,25,5,No
+C2027,55,Female,Basic,448,24,0,UPI,10,24,5,No
+C2028,18,Male,Basic,469,36,1,Credit Card,7,21,10,No
+C2029,18,Male,Basic,502,3,1,UPI,7,18,30,Yes
+C2030,44,Male,Basic,374,6,3,Debit Card,5,11,50,No
+C2031,47,Female,Basic,435,24,5,UPI,5,15,40,No
+C2032,38,Male,Basic,444,12,1,Net Banking,7,21,20,No
+C2033,39,Female,Basic,454,24,0,Net Banking,10,22,5,No
+C2034,34,Male,Enterprise,1537,36,1,Credit Card,9,29,5,No
+C2035,40,Male,Basic,441,6,0,Net Banking,9,30,20,No
+C2036,29,Female,Premium,946,3,1,UPI,9,27,15,No
+C2037,24,Male,Premium,896,12,3,Debit Card,5,16,35,No
+C2038,44,Male,Basic,466,3,3,Debit Card,7,16,35,No
+C2039,30,Male,Enterprise,1944,6,5,Debit Card,3,10,75,Yes
+C2040,38,Female,Basic,453,60,9,Debit Card,2,2,75,Yes
+C2041,40,Male,Basic,455,12,0,UPI,10,28,10,No
+C2042,18,Male,Premium,905,3,1,Credit Card,8,23,15,No
+C2043,33,Male,Basic,406,6,0,UPI,10,26,20,No
+C2044,24,Female,Basic,439,48,1,Net Banking,8,21,5,No
+C2045,47,Female,Basic,423,18,0,Credit Card,9,29,5,No
+C2046,33,Male,Premium,919,12,5,Net Banking,4,12,45,Yes
+C2047,24,Male,Basic,405,48,1,UPI,7,20,5,No
+C2048,20,Male,Basic,462,18,0,UPI,10,25,5,No
+C2049,27,Female,Basic,466,18,3,UPI,7,17,15,No
+C2050,35,Female,Basic,399,6,0,UPI,9,26,20,No
+C2051,28,Female,Premium,891,36,1,UPI,9,32,5,No
+C2052,37,Female,Basic,495,48,2,Net Banking,9,24,5,No
+C2053,27,Male,Basic,501,12,4,Credit Card,6,15,25,No
+C2054,52,Male,Premium,958,3,4,UPI,7,21,30,No
+C2055,44,Male,Basic,424,12,1,Credit Card,7,17,20,No
+C2056,34,Male,Basic,483,6,2,UPI,9,27,20,No
+C2057,34,Male,Basic,421,48,6,Credit Card,3,5,65,Yes
+C2058,39,Male,Enterprise,1676,36,0,UPI,10,31,5,No
+C2059,28,Male,Basic,460,36,0,Credit Card,10,24,5,No
+C2060,31,Male,Premium,1051,3,1,UPI,9,31,15,No
+C2061,36,Female,Basic,429,48,8,Debit Card,3,5,75,No
+C2062,37,Male,Basic,384,48,2,Net Banking,7,18,5,No
+C2063,39,Male,Basic,418,3,1,Net Banking,9,26,20,No
+C2064,63,Female,Basic,493,12,2,Credit Card,9,29,10,No
+C2065,18,Female,Premium,889,6,0,UPI,9,28,15,No
+C2066,33,Male,Basic,483,12,0,UPI,10,27,10,No
+C2067,44,Female,Premium,983,12,0,Net Banking,9,30,5,No
+C2068,38,Female,Premium,1039,12,0,Debit Card,10,28,5,No
+C2069,36,Female,Enterprise,1760,36,1,Credit Card,7,21,5,No
+C2070,35,Female,Basic,420,24,8,UPI,2,3,85,Yes
+C2071,31,Male,Basic,442,60,0,Credit Card,10,24,5,No
+C2072,55,Female,Premium,1055,18,0,UPI,10,28,5,No
+C2073,26,Male,Premium,1079,6,2,Debit Card,7,18,25,No
+C2074,47,Male,Premium,921,24,0,Debit Card,9,29,5,No
+C2075,25,Female,Basic,462,3,1,UPI,7,17,30,No
+C2076,31,Male,Premium,923,6,0,Credit Card,9,31,15,No
+C2077,28,Female,Basic,405,12,7,Credit Card,2,2,85,Yes
+C2078,50,Male,Basic,461,6,0,UPI,9,25,20,No
+C2079,36,Male,Enterprise,1792,3,3,UPI,5,18,40,No
+C2080,32,Female,Premium,896,36,0,UPI,10,24,5,No
+C2081,38,Male,Premium,1004,36,0,UPI,10,27,5,No
+C2082,37,Male,Premium,987,12,3,Debit Card,6,15,20,No
+C2083,30,Male,Basic,500,36,0,Net Banking,10,27,5,Yes
+C2084,29,Male,Enterprise,1505,48,0,Credit Card,9,28,5,No
+C2085,37,Female,Enterprise,1802,18,0,Debit Card,9,33,5,No
+C2086,48,Female,Basic,481,24,1,UPI,9,24,5,No
+C2087,33,Female,Basic,385,48,4,UPI,5,15,20,No
+C2088,46,Female,Basic,392,36,3,Credit Card,6,10,25,No
+C2089,50,Female,Premium,958,18,1,Credit Card,9,24,5,No
+C2090,34,Female,Basic,521,36,1,Net Banking,8,20,5,No
+C2091,61,Male,Basic,370,24,0,UPI,10,24,5,No
+C2092,57,Female,Basic,528,18,3,UPI,6,12,15,No
+C2093,37,Female,Basic,500,36,0,Credit Card,9,25,5,No
+C2094,38,Male,Premium,1005,24,0,UPI,9,30,5,No
+C2095,43,Female,Basic,353,3,0,Debit Card,9,30,20,No
+C2096,41,Female,Premium,950,3,5,UPI,3,9,80,Yes
+C2097,54,Male,Basic,481,48,7,UPI,1,4,65,Yes
+C2098,31,Male,Premium,942,12,2,UPI,8,20,5,No
+C2099,21,Female,Enterprise,1504,24,0,Credit Card,9,35,5,No
+C2100,43,Female,Premium,903,3,0,UPI,9,24,15,No
+C2101,40,Female,Basic,458,3,1,Credit Card,7,18,30,No
+C2102,38,Male,Premium,835,6,4,Net Banking,7,18,30,No
+C2103,33,Female,Premium,846,3,2,UPI,9,32,15,No
+C2104,37,Female,Premium,1014,6,1,UPI,9,29,15,No
+C2105,65,Female,Basic,504,3,0,Credit Card,9,27,20,No
+C2106,23,Female,Premium,943,3,0,Credit Card,10,32,15,No
+C2107,29,Female,Basic,427,6,1,Debit Card,7,17,30,Yes
+C2108,30,Male,Premium,1024,24,7,UPI,2,6,60,Yes
+C2109,26,Female,Basic,454,48,3,Net Banking,6,16,5,No
+C2110,37,Male,Premium,1024,36,0,Debit Card,9,30,5,No
+C2111,40,Female,Basic,485,18,2,UPI,9,28,5,No
+C2112,33,Female,Basic,460,24,2,UPI,9,24,5,No
+C2113,18,Female,Basic,451,3,3,Credit Card,5,12,50,Yes
+C2114,45,Female,Premium,935,24,2,Credit Card,8,23,5,Yes
+C2115,28,Male,Basic,522,18,0,Credit Card,9,30,5,No
+C2116,25,Male,Basic,433,6,1,UPI,9,30,20,No
+C2117,49,Female,Basic,469,12,1,Credit Card,9,26,10,No
+C2118,31,Male,Enterprise,1690,3,0,Credit Card,9,33,10,No
+C2119,25,Male,Basic,423,24,2,UPI,9,25,5,No
+C2120,33,Male,Basic,434,12,1,UPI,8,18,10,No
+C2121,31,Male,Basic,431,12,4,UPI,5,13,40,Yes
+C2122,18,Female,Premium,995,24,3,UPI,6,17,10,No
+C2123,35,Female,Basic,464,24,0,UPI,10,26,5,No
+C2124,44,Male,Basic,461,24,5,Debit Card,4,7,50,Yes
+C2125,36,Male,Enterprise,1713,6,2,Debit Card,7,23,20,No
+C2126,25,Male,Premium,967,6,0,UPI,9,32,15,Yes
+C2127,39,Female,Basic,440,6,2,UPI,8,22,20,No
+C2128,33,Male,Basic,423,12,0,UPI,10,24,10,No
+C2129,33,Male,Premium,946,6,1,UPI,7,20,25,No
+C2130,38,Male,Basic,473,18,3,UPI,7,22,15,No
+C2131,25,Male,Basic,417,24,4,Net Banking,5,14,30,No
+C2132,40,Male,Premium,941,3,0,Debit Card,10,30,15,No
+C2133,43,Female,Basic,392,48,1,Credit Card,8,20,5,No
+C2134,30,Female,Premium,979,3,3,Credit Card,5,18,45,Yes
+C2135,28,Female,Premium,1031,6,6,Debit Card,3,10,80,No
+C2136,34,Female,Basic,471,3,4,Credit Card,7,19,35,No
+C2137,22,Female,Basic,423,60,7,UPI,1,5,65,Yes
+C2138,26,Male,Basic,463,24,4,UPI,6,16,15,No
+C2139,18,Male,Basic,423,18,1,Credit Card,8,18,5,No
+C2140,19,Female,Basic,495,36,1,Credit Card,8,16,5,No
+C2141,31,Female,Premium,908,60,0,Debit Card,10,28,5,No
+C2142,24,Male,Basic,360,3,3,Debit Card,5,11,50,Yes
+C2143,50,Male,Premium,848,18,0,UPI,10,31,5,No
+C2144,42,Female,Basic,502,48,1,UPI,8,22,5,No
+C2145,30,Female,Premium,1034,6,6,UPI,3,10,80,Yes
+C2146,25,Male,Premium,951,6,1,Credit Card,7,20,25,No
+C2147,22,Female,Premium,969,3,0,Credit Card,9,25,15,No
+C2148,24,Male,Basic,422,24,0,UPI,10,27,5,No
+C2149,26,Male,Basic,406,12,0,UPI,10,23,10,No
+C2150,46,Male,Basic,507,18,3,UPI,6,16,15,No
+C2151,30,Female,Basic,438,24,0,Debit Card,10,29,5,No
+C2152,54,Male,Basic,490,18,1,UPI,7,18,10,No
+C2153,28,Female,Basic,510,18,0,Credit Card,9,24,5,No
+C2154,45,Male,Basic,396,24,9,Credit Card,3,6,75,Yes
+C2155,34,Male,Enterprise,1732,24,1,UPI,7,21,5,No
+C2156,38,Male,Basic,448,60,0,Credit Card,9,27,5,No
+C2157,23,Male,Basic,444,6,4,Net Banking,5,10,60,No
+C2158,58,Male,Basic,423,24,7,Credit Card,3,5,75,Yes
+C2159,24,Male,Premium,1012,24,0,Credit Card,9,30,5,No
+C2160,37,Male,Basic,486,48,3,UPI,7,17,5,Yes
+C2161,30,Female,Basic,421,3,1,UPI,7,19,30,No
+C2162,31,Female,Basic,448,60,5,UPI,5,16,30,No
+C2163,40,Male,Basic,482,36,0,UPI,9,26,5,No
+C2164,21,Female,Premium,951,36,3,UPI,6,13,10,No
+C2165,33,Male,Enterprise,1814,12,1,Net Banking,8,25,5,No
+C2166,44,Male,Premium,893,12,5,Credit Card,3,9,70,Yes
+C2167,42,Female,Basic,416,18,2,Credit Card,9,25,5,No
+C2168,31,Male,Enterprise,1614,3,2,Credit Card,7,25,20,No
+C2169,44,Male,Basic,432,3,0,Credit Card,10,22,20,No
+C2170,18,Male,Basic,391,12,0,UPI,10,28,10,No
+C2171,25,Male,Basic,454,18,3,UPI,7,19,15,No
+C2172,56,Female,Premium,1065,6,0,Debit Card,9,30,15,No
+C2173,31,Female,Basic,538,36,3,Debit Card,5,15,30,Yes
+C2174,41,Female,Basic,484,48,1,Credit Card,7,21,5,No
+C2175,18,Male,Premium,923,36,1,Credit Card,7,24,5,No
+C2176,32,Male,Basic,429,6,1,UPI,8,17,20,No
+C2177,45,Male,Premium,994,18,3,UPI,6,18,10,Yes
+C2178,28,Male,Basic,390,24,1,Credit Card,8,19,5,No
+C2179,37,Male,Basic,480,12,0,UPI,9,30,10,No
+C2180,40,Female,Basic,491,48,0,Debit Card,9,23,5,No
+C2181,27,Male,Premium,993,24,0,UPI,10,27,5,No
+C2182,45,Female,Premium,1009,3,7,UPI,2,3,90,Yes
+C2183,36,Male,Basic,525,3,5,Debit Card,5,12,60,No
+C2184,18,Female,Premium,877,3,4,UPI,5,12,45,Yes
+C2185,25,Female,Basic,397,18,5,Credit Card,3,6,65,No
+C2186,47,Female,Basic,461,6,6,Debit Card,3,5,95,Yes
+C2187,24,Female,Basic,496,3,0,UPI,10,22,20,No
+C2188,31,Male,Basic,447,18,1,Debit Card,9,28,5,No
+C2189,42,Male,Premium,940,12,3,UPI,5,18,35,No
+C2190,18,Female,Premium,870,6,3,UPI,6,12,30,No
+C2191,53,Male,Basic,436,24,0,UPI,10,25,5,No
+C2192,29,Male,Premium,985,3,0,Credit Card,9,31,15,No
+C2193,49,Female,Premium,1035,24,0,UPI,9,32,5,No
+C2194,46,Male,Basic,502,36,2,Debit Card,9,22,5,No
+C2195,28,Male,Basic,393,18,2,Net Banking,9,22,5,No
+C2196,42,Female,Basic,391,12,1,Credit Card,7,16,20,No
+C2197,42,Male,Enterprise,1600,48,0,UPI,10,35,5,No
+C2198,34,Male,Basic,468,6,9,Credit Card,2,4,100,Yes
+C2199,40,Female,Enterprise,1773,60,2,UPI,8,27,5,No
+C2200,49,Female,Basic,461,3,0,UPI,9,22,20,No
+C2201,59,Male,Basic,477,18,3,Credit Card,5,10,40,No
+C2202,44,Male,Enterprise,1774,36,8,UPI,1,10,65,Yes
+C2203,35,Male,Enterprise,1626,12,0,UPI,9,35,5,No
+C2204,44,Female,Basic,481,6,9,Credit Card,3,8,95,Yes
+C2205,38,Female,Premium,941,12,2,Net Banking,9,31,5,No
+C2206,32,Male,Premium,892,3,1,Credit Card,9,26,15,No
+C2207,39,Female,Premium,848,3,1,Debit Card,9,29,15,No
+C2208,31,Male,Premium,1026,18,4,UPI,6,12,10,No
+C2209,47,Female,Basic,437,6,0,Debit Card,9,23,20,No
+C2210,27,Male,Premium,896,36,0,Credit Card,9,27,5,No
+C2211,42,Male,Premium,1090,24,2,Debit Card,8,23,5,No
+C2212,40,Female,Premium,795,36,2,UPI,8,18,5,No
+C2213,41,Male,Basic,435,6,1,Credit Card,7,18,30,No
+C2214,49,Female,Basic,417,18,0,Credit Card,10,26,5,No
+C2215,36,Male,Basic,504,6,5,UPI,4,5,80,Yes
+C2216,35,Female,Basic,393,3,0,Debit Card,10,25,20,No
+C2217,18,Female,Basic,457,48,5,Debit Card,5,10,40,No
+C2218,25,Male,Basic,413,3,4,UPI,5,12,50,No
+C2219,24,Male,Premium,855,36,0,Debit Card,10,25,5,No
+C2220,23,Male,Premium,965,36,1,Credit Card,7,19,5,No
+C2221,49,Female,Enterprise,1843,3,4,Net Banking,6,20,25,No
+C2222,51,Female,Basic,436,18,0,Credit Card,10,24,5,No
+C2223,37,Male,Basic,326,18,2,Net Banking,9,22,5,No
+C2224,33,Male,Basic,532,6,0,Debit Card,10,29,20,No
+C2225,38,Male,Basic,445,36,1,Credit Card,8,17,5,No
+C2226,26,Male,Enterprise,1817,24,2,Debit Card,7,27,5,No
+C2227,46,Female,Premium,945,12,0,Debit Card,9,28,5,No
+C2228,36,Female,Basic,428,24,0,Credit Card,10,30,5,No
+C2229,22,Male,Premium,938,12,10,Credit Card,2,4,90,Yes
+C2230,36,Female,Premium,964,48,2,Credit Card,7,23,5,No
+C2231,52,Female,Basic,426,3,0,Credit Card,10,29,20,No
+C2232,25,Female,Basic,438,12,5,Debit Card,4,9,60,Yes
+C2233,36,Female,Basic,443,18,0,Credit Card,10,23,5,No
+C2234,41,Female,Basic,429,36,1,UPI,9,28,5,No
+C2235,43,Female,Basic,399,3,1,Net Banking,7,17,30,No
+C2236,25,Male,Enterprise,1635,24,4,Credit Card,5,17,20,No
+C2237,40,Male,Premium,944,3,0,Credit Card,9,25,15,No
+C2238,56,Male,Basic,425,6,0,Debit Card,10,29,20,No
+C2239,37,Female,Premium,904,3,4,Credit Card,5,18,45,No
+C2240,41,Female,Basic,435,12,4,UPI,7,20,25,Yes
+C2241,26,Male,Enterprise,1567,12,0,Credit Card,9,31,5,No
+C2242,35,Female,Basic,421,3,1,Credit Card,8,22,20,No
+C2243,49,Male,Enterprise,1717,3,4,UPI,7,24,25,No
+C2244,41,Female,Premium,994,18,2,Debit Card,9,32,5,No
+C2245,25,Male,Basic,445,12,0,UPI,9,24,10,No
+C2246,22,Male,Basic,498,24,4,UPI,7,21,15,No
+C2247,36,Male,Basic,443,18,0,Debit Card,10,28,5,No
+C2248,41,Female,Basic,423,18,1,UPI,7,19,10,No
+C2249,39,Female,Basic,458,3,0,UPI,9,29,20,No
+C2250,40,Male,Premium,923,3,1,UPI,7,23,25,No
+C2251,34,Female,Basic,433,60,0,Debit Card,9,22,5,No
+C2252,21,Male,Premium,982,12,0,Credit Card,9,25,5,No
+C2253,49,Female,Basic,411,3,0,Credit Card,9,26,20,No
+C2254,18,Female,Basic,510,12,1,Credit Card,9,23,10,No
+C2255,52,Male,Basic,498,12,3,Net Banking,7,21,25,No
+C2256,44,Male,Basic,411,60,3,Credit Card,7,19,5,No
+C2257,21,Male,Basic,453,3,0,Debit Card,10,27,20,No
+C2258,25,Female,Premium,910,12,0,UPI,10,25,5,No
+C2259,26,Male,Basic,461,3,0,UPI,9,27,20,No
+C2260,29,Female,Basic,471,12,5,UPI,3,10,75,No
+C2261,26,Male,Enterprise,1709,3,0,UPI,9,35,10,No
+C2262,18,Female,Premium,1027,6,1,UPI,9,30,15,No
+C2263,39,Female,Basic,369,3,4,UPI,7,17,35,No
+C2264,43,Male,Basic,422,6,2,Credit Card,9,22,20,No
+C2265,23,Male,Basic,415,6,3,UPI,6,13,35,No
+C2266,28,Male,Basic,471,12,0,Debit Card,9,26,10,No
+C2267,18,Female,Basic,400,24,3,Debit Card,6,12,15,Yes
+C2268,29,Male,Basic,399,18,0,Debit Card,10,26,5,No
+C2269,38,Male,Basic,437,3,0,UPI,9,29,20,No
+C2270,66,Female,Basic,454,12,1,Debit Card,9,28,10,No
+C2271,46,Female,Basic,440,36,5,Debit Card,3,6,65,Yes
+C2272,54,Male,Basic,567,36,4,UPI,6,14,15,No
+C2273,25,Female,Enterprise,1707,6,4,Credit Card,5,20,40,No
+C2274,28,Female,Premium,1107,24,1,Net Banking,8,21,5,No
+C2275,47,Male,Premium,907,36,3,Credit Card,6,12,10,No
+C2276,51,Male,Premium,912,36,2,Credit Card,8,19,5,No
+C2277,33,Female,Premium,964,24,0,Net Banking,10,27,5,No
+C2278,26,Male,Enterprise,1610,18,3,Debit Card,6,15,5,No
+C2279,40,Male,Enterprise,1747,18,0,Credit Card,9,31,5,No
+C2280,18,Female,Basic,442,3,2,Debit Card,8,17,20,No
+C2281,33,Female,Basic,422,24,4,Credit Card,7,19,15,No
+C2282,33,Male,Basic,414,3,0,UPI,10,27,20,No
+C2283,19,Female,Basic,493,36,2,UPI,9,26,5,No
+C2284,24,Male,Premium,926,6,3,UPI,7,19,30,No
+C2285,54,Female,Basic,443,12,0,UPI,9,25,10,No
+C2286,49,Male,Basic,465,3,0,Credit Card,9,25,20,No
+C2287,35,Male,Premium,836,48,5,UPI,4,7,35,No
+C2288,23,Male,Basic,475,18,0,UPI,9,28,5,No
+C2289,18,Female,Enterprise,1556,36,9,UPI,1,9,65,Yes
+C2290,47,Female,Basic,503,3,5,Credit Card,4,9,70,No
+C2291,30,Female,Basic,425,24,5,UPI,5,16,40,No
+C2292,33,Female,Basic,495,12,0,UPI,9,22,10,No
+C2293,35,Female,Premium,1008,36,1,UPI,7,18,5,No
+C2294,48,Female,Basic,418,18,0,UPI,9,27,5,No
+C2295,30,Male,Basic,461,24,0,UPI,10,24,5,No
+C2296,18,Female,Basic,504,3,0,Debit Card,10,26,20,No
+C2297,29,Female,Basic,427,6,2,Credit Card,7,22,30,Yes
+C2298,36,Male,Basic,445,36,0,UPI,10,28,5,No
+C2299,19,Male,Premium,887,3,2,UPI,7,24,25,No
+C2300,28,Female,Basic,447,3,2,UPI,9,30,20,No
+C2301,18,Male,Basic,501,48,2,Debit Card,7,19,5,No
+C2302,42,Male,Premium,958,12,0,Debit Card,10,29,5,No
+C2303,18,Male,Basic,495,60,2,UPI,9,27,5,No
+C2304,21,Male,Enterprise,1822,48,2,UPI,7,23,5,No
+C2305,18,Male,Basic,479,3,1,UPI,9,28,20,No
+C2306,23,Female,Basic,477,3,0,Credit Card,9,25,20,No
+C2307,37,Female,Premium,942,24,7,Debit Card,1,6,60,Yes
+C2308,41,Female,Enterprise,1470,48,2,UPI,7,26,5,No
+C2309,32,Female,Enterprise,1911,6,3,Debit Card,6,18,25,No
+C2310,40,Male,Basic,399,48,2,Credit Card,9,23,5,No
+C2311,36,Male,Basic,486,3,0,Credit Card,9,25,20,No
+C2312,31,Male,Basic,473,18,0,Credit Card,9,28,5,No
+C2313,50,Female,Premium,928,6,2,UPI,7,18,25,No
+C2314,34,Female,Enterprise,1973,18,0,UPI,10,30,5,Yes
+C2315,32,Female,Basic,501,12,4,Debit Card,7,22,25,No
+C2316,33,Female,Premium,1013,60,3,UPI,6,16,5,No
+C2317,19,Male,Enterprise,1898,12,4,Debit Card,6,20,15,No
+C2318,29,Male,Basic,401,18,4,Net Banking,5,14,30,No
+C2319,19,Male,Basic,446,6,0,UPI,9,30,20,No
+C2320,49,Female,Basic,440,24,1,Debit Card,8,21,5,No
+C2321,31,Female,Basic,391,24,1,UPI,7,20,10,No
+C2322,43,Male,Premium,903,18,1,UPI,8,22,5,No
+C2323,32,Male,Premium,1111,12,1,Net Banking,9,29,5,Yes
+C2324,34,Female,Basic,487,24,0,Debit Card,9,29,5,No
+C2325,19,Female,Basic,491,18,1,Debit Card,7,17,10,No
+C2326,36,Male,Basic,467,24,0,Debit Card,9,23,5,No
+C2327,35,Male,Basic,456,3,1,UPI,9,28,20,No
+C2328,45,Male,Premium,910,3,0,Credit Card,9,32,15,No
+C2329,22,Female,Basic,472,3,9,UPI,3,10,95,Yes
+C2330,30,Female,Enterprise,1700,6,0,Debit Card,10,34,10,No
+C2331,40,Female,Basic,429,6,3,Credit Card,5,11,50,No
+C2332,22,Female,Premium,1014,3,0,UPI,10,30,15,No
+C2333,26,Male,Basic,379,6,0,UPI,10,29,20,No
+C2334,44,Female,Basic,386,3,4,UPI,6,16,35,Yes
+C2335,37,Female,Basic,472,24,1,Credit Card,9,29,5,No
+C2336,32,Male,Basic,333,12,10,Credit Card,1,5,95,Yes
+C2337,18,Female,Basic,433,36,0,Debit Card,10,29,5,No
+C2338,45,Female,Premium,885,24,6,Debit Card,5,14,35,Yes
+C2339,30,Male,Premium,925,24,5,Debit Card,3,10,60,No
+C2340,41,Female,Basic,463,24,0,Debit Card,9,23,5,No
+C2341,31,Male,Basic,495,60,4,UPI,5,13,20,No
+C2342,44,Male,Basic,457,3,3,UPI,6,13,35,No
+C2343,35,Female,Basic,456,24,3,Credit Card,5,15,30,Yes
+C2344,36,Male,Basic,473,3,0,Debit Card,10,26,20,No
+C2345,29,Male,Premium,950,12,5,Credit Card,4,7,55,No
+C2346,34,Male,Premium,816,6,0,UPI,10,32,15,No
+C2347,42,Female,Basic,392,24,0,UPI,9,28,5,No
+C2348,45,Female,Enterprise,1731,3,1,UPI,7,24,20,No
+C2349,31,Male,Basic,447,12,7,UPI,3,6,75,No
+C2350,25,Female,Premium,828,18,0,UPI,10,30,5,No
+C2351,36,Female,Basic,457,36,0,Credit Card,10,27,5,No
+C2352,35,Female,Premium,957,3,1,UPI,9,32,15,No
+C2353,34,Male,Basic,456,6,2,Credit Card,7,20,30,No
+C2354,28,Female,Basic,438,12,0,UPI,10,23,10,No
+C2355,51,Female,Enterprise,1830,12,8,UPI,2,6,75,No
+C2356,18,Female,Basic,408,36,0,UPI,9,26,5,No
+C2357,30,Male,Basic,510,18,1,Credit Card,8,20,5,No
+C2358,26,Female,Premium,828,12,0,Net Banking,10,29,5,No
+C2359,45,Male,Basic,462,36,1,Credit Card,8,16,5,No
+C2360,33,Female,Premium,943,6,0,Credit Card,10,32,15,Yes
+C2361,26,Male,Premium,801,12,2,Credit Card,7,20,15,No
+C2362,33,Male,Basic,481,12,3,UPI,7,22,25,No
+C2363,40,Female,Basic,412,6,0,Credit Card,9,24,20,No
+C2364,31,Male,Basic,354,3,1,UPI,8,20,20,No
+C2365,29,Male,Basic,492,6,3,UPI,5,12,50,No
+C2366,34,Male,Basic,431,12,1,UPI,7,18,20,No
+C2367,40,Male,Basic,453,24,9,UPI,3,9,75,Yes
+C2368,29,Female,Enterprise,1958,24,5,Credit Card,4,15,30,No
+C2369,30,Male,Basic,480,24,10,Credit Card,1,3,85,Yes
+C2370,26,Male,Premium,945,3,4,Credit Card,5,16,45,Yes
+C2371,24,Female,Enterprise,1841,24,2,UPI,8,21,5,No
+C2372,25,Male,Basic,385,3,4,Credit Card,7,20,35,Yes
+C2373,28,Male,Basic,499,36,0,UPI,9,25,5,No
+C2374,20,Female,Basic,473,24,0,Net Banking,10,30,5,No
+C2375,20,Female,Basic,478,24,7,UPI,1,2,75,Yes
+C2376,48,Male,Premium,908,48,7,UPI,3,11,40,No
+C2377,40,Female,Basic,483,18,5,Net Banking,4,8,50,No
+C2378,41,Female,Premium,900,12,2,Debit Card,8,22,5,No
+C2379,22,Female,Basic,400,36,0,Credit Card,9,26,5,No
+C2380,39,Male,Basic,469,3,8,UPI,3,5,100,Yes
+C2381,26,Female,Premium,906,3,3,UPI,5,17,45,No
+C2382,40,Female,Basic,431,18,0,Net Banking,10,25,5,No
+C2383,42,Female,Premium,899,60,2,Credit Card,9,24,5,No
+C2384,31,Female,Premium,816,3,0,Net Banking,10,32,15,No
+C2385,25,Female,Basic,448,24,2,UPI,7,16,10,No
+C2386,58,Female,Enterprise,1884,12,1,Credit Card,8,23,5,No
+C2387,31,Female,Basic,348,3,3,Credit Card,6,12,35,No
+C2388,33,Female,Basic,466,6,0,UPI,10,23,20,No
+C2389,42,Female,Basic,432,36,7,UPI,3,7,65,Yes
+C2390,32,Male,Basic,392,3,0,UPI,10,24,20,No
+C2391,18,Male,Basic,436,3,1,Debit Card,8,21,20,No
+C2392,45,Female,Premium,817,12,0,Net Banking,9,27,5,No
+C2393,39,Female,Basic,459,18,2,Credit Card,7,20,10,No
+C2394,40,Female,Basic,496,36,2,Debit Card,7,17,10,No
+C2395,20,Male,Basic,448,12,0,UPI,9,27,10,No
+C2396,53,Female,Basic,476,3,0,Credit Card,10,27,20,No
+C2397,36,Male,Basic,482,3,0,UPI,10,24,20,No
+C2398,47,Female,Basic,467,48,0,UPI,9,27,5,No
+C2399,37,Male,Basic,343,36,1,UPI,9,25,5,No
+C2400,56,Male,Basic,511,36,10,Credit Card,1,2,85,Yes
+C2401,26,Male,Basic,430,36,8,UPI,2,5,85,Yes
+C2402,45,Female,Basic,415,36,4,Credit Card,6,11,15,No
+C2403,24,Female,Premium,975,24,5,Debit Card,5,17,35,No
+C2404,51,Male,Enterprise,1737,36,2,Net Banking,8,26,5,No
+C2405,30,Male,Basic,448,3,3,UPI,6,11,35,No
+C2406,32,Female,Premium,920,12,1,Net Banking,8,21,5,No
+C2407,54,Female,Enterprise,1826,12,2,Credit Card,8,27,5,No
+C2408,36,Female,Premium,1018,3,2,Credit Card,9,31,15,No
+C2409,39,Male,Basic,487,6,2,Net Banking,9,25,20,No
+C2410,31,Male,Basic,412,6,1,Debit Card,8,19,20,No
+C2411,18,Female,Premium,941,24,1,Credit Card,8,23,5,No
+C2412,35,Female,Basic,434,12,0,UPI,9,22,10,No
+C2413,28,Male,Basic,428,6,0,UPI,9,22,20,No
+C2414,36,Female,Enterprise,1663,18,0,UPI,9,32,5,No
+C2415,41,Male,Basic,411,12,2,UPI,9,30,10,No
+C2416,29,Female,Basic,417,18,4,Credit Card,7,18,15,No
+C2417,39,Female,Basic,460,3,0,UPI,9,29,20,No
+C2418,38,Male,Basic,444,3,0,Credit Card,10,27,20,No
+C2419,29,Male,Basic,422,36,0,Credit Card,9,28,5,No
+C2420,30,Male,Basic,437,24,4,UPI,7,16,15,No
+C2421,43,Male,Basic,371,60,0,Credit Card,10,25,5,No
+C2422,43,Male,Premium,790,48,1,Credit Card,8,21,5,No
+C2423,21,Female,Premium,1031,60,3,Credit Card,6,18,5,No
+C2424,20,Female,Basic,420,3,3,UPI,7,18,35,No
+C2425,41,Female,Basic,480,6,0,Debit Card,9,27,20,No
+C2426,28,Female,Basic,481,18,1,Credit Card,7,22,10,No
+C2427,18,Female,Premium,1005,18,1,UPI,7,20,5,No
+C2428,37,Male,Basic,413,3,0,UPI,9,22,20,No
+C2429,38,Male,Basic,458,60,3,UPI,5,11,20,No
+C2430,41,Male,Premium,996,6,3,Net Banking,7,18,30,Yes
+C2431,40,Male,Basic,554,3,2,Debit Card,9,26,20,No
+C2432,34,Male,Premium,967,6,0,Credit Card,9,30,15,No
+C2433,30,Male,Basic,486,36,2,UPI,7,21,10,No
+C2434,32,Male,Basic,510,18,6,Debit Card,3,9,65,Yes
+C2435,59,Female,Premium,907,6,3,UPI,6,17,30,No
+C2436,49,Female,Premium,961,48,8,Debit Card,2,7,60,No
+C2437,39,Female,Basic,449,12,4,Debit Card,6,16,25,No
+C2438,22,Male,Basic,483,6,5,UPI,4,6,70,Yes
+C2439,52,Male,Premium,915,60,3,UPI,6,18,5,No
+C2440,31,Male,Premium,918,18,3,Credit Card,7,21,10,No
+C2441,42,Female,Premium,871,24,0,Debit Card,9,24,5,No
+C2442,26,Male,Premium,925,24,2,Credit Card,9,24,5,No
+C2443,28,Female,Premium,955,24,0,UPI,10,30,5,No
+C2444,60,Male,Enterprise,1766,24,1,Credit Card,9,34,5,No
+C2445,28,Female,Basic,458,24,3,Net Banking,7,16,15,No
+C2446,29,Male,Basic,502,3,1,Credit Card,9,28,20,No
+C2447,45,Female,Basic,488,24,0,UPI,9,30,5,No
+C2448,18,Female,Basic,469,24,0,Credit Card,10,28,5,No
+C2449,30,Male,Basic,465,48,2,Net Banking,9,25,5,No
+C2450,39,Female,Basic,461,36,4,UPI,6,12,15,No
+C2451,36,Female,Basic,446,6,0,Debit Card,10,27,20,No
+C2452,20,Male,Basic,431,36,1,Credit Card,8,21,5,No
+C2453,58,Female,Basic,379,3,2,Credit Card,9,29,20,No
+C2454,39,Male,Basic,467,6,0,Debit Card,10,30,20,No
+C2455,34,Female,Premium,908,24,0,UPI,9,26,5,No
+C2456,58,Female,Premium,994,12,1,UPI,8,22,5,No
+C2457,27,Male,Premium,896,18,1,UPI,9,24,5,No
+C2458,33,Male,Premium,915,6,2,UPI,7,20,25,No
+C2459,25,Female,Basic,530,24,1,UPI,7,22,10,No
+C2460,53,Male,Premium,971,6,10,Debit Card,1,5,100,Yes
+C2461,24,Male,Basic,309,18,2,UPI,9,26,5,No
+C2462,19,Male,Basic,474,12,2,UPI,9,29,10,No
+C2463,33,Female,Enterprise,1595,12,0,Credit Card,9,32,5,No
+C2464,30,Female,Basic,482,24,4,UPI,5,16,30,Yes
+C2465,43,Male,Enterprise,1521,18,0,Credit Card,10,29,5,No
+C2466,24,Male,Basic,358,3,0,UPI,10,26,20,No
+C2467,47,Male,Basic,454,12,0,Credit Card,10,24,10,Yes
+C2468,41,Female,Enterprise,1703,12,0,Credit Card,9,29,5,No
+C2469,40,Male,Basic,413,6,2,Credit Card,8,22,20,No
+C2470,27,Male,Basic,379,3,6,Credit Card,4,7,70,Yes
+C2471,27,Male,Premium,842,6,1,UPI,9,24,15,No
+C2472,48,Male,Basic,459,6,0,Debit Card,10,29,20,No
+C2473,33,Male,Premium,897,12,0,UPI,10,28,5,No
+C2474,37,Female,Basic,444,60,2,UPI,8,17,5,No
+C2475,18,Female,Basic,508,6,0,UPI,9,25,20,No
+C2476,30,Female,Basic,431,18,2,Credit Card,9,23,5,No
+C2477,30,Female,Basic,426,24,0,Net Banking,10,24,5,No
+C2478,28,Female,Premium,907,6,2,Debit Card,9,27,15,No
+C2479,18,Male,Premium,900,12,3,Credit Card,6,14,20,No
+C2480,42,Male,Basic,476,18,0,Credit Card,9,26,5,No
+C2481,41,Male,Basic,452,18,2,UPI,7,16,10,No
+C2482,33,Male,Premium,933,24,1,Credit Card,7,22,5,No
+C2483,32,Female,Basic,415,3,3,UPI,7,18,35,No
+C2484,19,Female,Basic,441,3,0,Credit Card,9,29,20,No
+C2485,30,Female,Basic,434,24,4,Credit Card,5,12,30,No
+C2486,44,Female,Basic,457,3,7,UPI,3,10,85,Yes
+C2487,41,Male,Premium,886,3,0,Credit Card,10,26,15,No
+C2488,29,Male,Basic,440,48,4,Debit Card,5,12,20,No
+C2489,27,Male,Basic,433,24,4,UPI,6,15,15,No
+C2490,21,Male,Basic,391,60,3,Net Banking,5,10,30,No
+C2491,44,Female,Basic,386,36,0,UPI,9,27,5,No
+C2492,24,Female,Basic,406,6,4,UPI,5,11,50,No
+C2493,42,Female,Premium,907,3,1,Debit Card,7,24,25,No
+C2494,31,Female,Basic,457,24,4,Credit Card,5,12,30,No
+C2495,38,Male,Premium,955,48,1,UPI,8,23,5,No
+C2496,21,Female,Basic,443,12,3,Credit Card,7,19,25,No
+C2497,38,Male,Basic,437,3,0,Debit Card,10,27,20,No
+C2498,46,Male,Basic,429,48,4,UPI,6,14,5,No
+C2499,22,Female,Basic,436,6,1,Debit Card,9,25,20,No
+C2500,33,Male,Basic,494,24,3,Credit Card,7,19,15,No
+C2501,39,Female,Premium,907,36,1,UPI,7,24,5,No
+C2502,36,Female,Premium,1037,6,0,Net Banking,9,32,15,No
+C2503,27,Male,Premium,986,18,0,UPI,9,25,5,No
+C2504,40,Male,Basic,447,12,3,Debit Card,6,12,25,Yes
+C2505,28,Female,Basic,509,12,1,UPI,9,24,10,No
+C2506,36,Female,Basic,477,48,0,Debit Card,9,29,5,No
+C2507,30,Female,Basic,446,24,1,UPI,9,25,5,No
+C2508,35,Male,Enterprise,1746,3,0,Debit Card,9,28,10,No
+C2509,35,Male,Premium,869,3,4,UPI,5,14,45,No
+C2510,30,Male,Basic,483,24,0,Net Banking,9,25,5,No
+C2511,48,Female,Premium,896,6,1,UPI,8,21,15,No
+C2512,35,Male,Basic,441,3,0,Net Banking,9,27,20,No
+C2513,39,Female,Basic,467,12,2,UPI,7,16,20,No
+C2514,41,Female,Basic,467,12,0,UPI,10,24,10,No
+C2515,45,Female,Premium,948,18,0,UPI,10,24,5,No
+C2516,33,Male,Basic,442,6,3,Debit Card,6,15,35,Yes
+C2517,32,Male,Premium,984,6,4,Net Banking,7,20,30,No
+C2518,22,Female,Basic,442,36,0,Net Banking,10,22,5,No
+C2519,18,Male,Basic,450,6,1,UPI,9,23,20,No
+C2520,30,Female,Premium,978,36,4,Debit Card,7,22,10,No
+C2521,18,Male,Basic,448,18,5,Credit Card,4,9,50,Yes
+C2522,28,Male,Premium,953,3,0,Credit Card,10,25,15,No
+C2523,29,Female,Premium,1005,12,0,Credit Card,10,29,5,No
+C2524,39,Male,Premium,1030,3,1,Debit Card,9,25,15,No
+C2525,27,Female,Premium,877,24,1,UPI,7,24,5,No
+C2526,24,Female,Enterprise,1565,6,0,Credit Card,10,35,10,No
+C2527,42,Female,Premium,871,6,0,Net Banking,10,31,15,No
+C2528,26,Male,Basic,524,12,0,UPI,9,26,10,No
+C2529,41,Male,Basic,434,3,0,Debit Card,10,23,20,No
+C2530,20,Male,Basic,459,48,4,Credit Card,7,22,5,No
+C2531,31,Female,Premium,962,24,2,UPI,9,25,5,No
+C2532,41,Female,Basic,472,6,2,Net Banking,7,22,30,No
+C2533,23,Male,Basic,495,3,2,UPI,9,22,20,No
+C2534,33,Male,Basic,400,36,2,UPI,7,19,10,No
+C2535,18,Female,Basic,514,36,1,Debit Card,8,18,5,No
+C2536,18,Male,Enterprise,1646,6,2,UPI,7,24,20,No
+C2537,26,Female,Basic,448,18,1,Credit Card,9,27,5,No
+C2538,32,Male,Basic,495,18,0,Debit Card,10,23,5,No
+C2539,40,Male,Basic,493,3,6,UPI,5,13,60,Yes
+C2540,46,Female,Enterprise,1695,48,3,UPI,5,15,10,No
+C2541,39,Female,Basic,426,6,0,Net Banking,10,26,20,No
+C2542,38,Female,Premium,992,18,4,UPI,5,14,25,No
+C2543,36,Male,Basic,494,48,7,Net Banking,2,2,65,Yes
+C2544,31,Female,Premium,910,3,0,Net Banking,10,24,15,No
+C2545,44,Male,Basic,510,6,3,Net Banking,7,21,35,No
+C2546,34,Female,Premium,1011,36,0,Credit Card,9,26,5,No
+C2547,30,Male,Basic,411,48,0,UPI,9,30,5,No
+C2548,35,Female,Basic,426,18,1,Debit Card,9,29,5,No
+C2549,50,Male,Basic,516,6,0,UPI,10,28,20,No
+C2550,29,Female,Basic,382,3,0,UPI,9,26,20,No
+C2551,49,Female,Premium,929,3,10,UPI,1,7,90,Yes
+C2552,28,Female,Premium,902,48,5,UPI,3,9,50,No
+C2553,51,Male,Enterprise,1798,6,2,UPI,7,27,20,No
+C2554,19,Male,Basic,439,48,2,Net Banking,7,16,5,No
+C2555,45,Male,Basic,477,6,5,UPI,5,13,60,Yes
+C2556,31,Male,Basic,528,3,3,Debit Card,7,18,35,No
+C2557,43,Male,Enterprise,1541,6,0,UPI,10,28,10,No
+C2558,50,Male,Premium,955,12,6,Credit Card,5,16,45,Yes
+C2559,24,Female,Basic,460,6,0,UPI,9,28,20,No
+C2560,33,Male,Basic,458,12,4,UPI,5,13,40,No
+C2561,28,Male,Premium,999,24,2,Debit Card,9,28,5,No
+C2562,34,Male,Basic,462,24,0,UPI,9,24,5,No
+C2563,51,Male,Premium,1029,6,2,Net Banking,8,24,15,Yes
+C2564,26,Male,Premium,1059,24,1,UPI,8,22,5,No
+C2565,45,Female,Basic,434,24,0,UPI,9,23,5,No
+C2566,28,Male,Basic,455,18,1,UPI,9,24,5,Yes
+C2567,31,Male,Basic,459,6,0,UPI,10,27,20,No
+C2568,29,Female,Premium,914,3,3,Credit Card,7,19,30,Yes
+C2569,30,Male,Premium,939,18,0,Debit Card,10,31,5,No
+C2570,40,Male,Basic,429,3,4,Net Banking,6,12,35,Yes
+C2571,35,Female,Basic,438,6,5,Credit Card,4,6,70,No
+C2572,21,Male,Premium,916,3,2,UPI,9,29,15,No
+C2573,32,Female,Premium,1012,18,5,Credit Card,5,15,35,No
+C2574,18,Male,Basic,413,6,1,Credit Card,9,26,20,No
+C2575,25,Male,Basic,473,36,10,Net Banking,3,9,75,Yes
+C2576,33,Male,Premium,960,18,5,UPI,3,8,60,No
+C2577,21,Male,Basic,427,6,2,UPI,7,16,30,No
+C2578,55,Female,Basic,401,3,1,Debit Card,9,28,20,No
+C2579,28,Male,Basic,401,3,0,Debit Card,10,27,20,No
+C2580,38,Male,Basic,499,6,1,Debit Card,8,21,20,No
+C2581,24,Male,Basic,417,18,0,Credit Card,10,26,5,Yes
+C2582,39,Female,Basic,434,12,0,UPI,9,26,10,No
+C2583,48,Female,Enterprise,1477,24,3,Credit Card,7,24,5,No
+C2584,38,Male,Premium,961,12,1,UPI,9,28,5,No
+C2585,29,Female,Basic,446,24,5,Credit Card,4,8,50,No
+C2586,31,Male,Premium,1038,3,1,Debit Card,8,23,15,No
+C2587,31,Female,Basic,441,6,2,Debit Card,8,16,20,No
+C2588,20,Male,Basic,371,6,10,UPI,2,4,100,Yes
+C2589,46,Female,Basic,467,18,3,Debit Card,6,10,25,No
+C2590,42,Female,Basic,481,6,0,UPI,9,23,20,No
+C2591,56,Female,Basic,469,6,0,Credit Card,9,23,20,No
+C2592,26,Male,Premium,1038,24,1,Debit Card,8,20,5,No
+C2593,42,Female,Basic,540,36,9,UPI,3,10,75,Yes
+C2594,28,Male,Premium,1109,18,7,UPI,3,11,50,Yes
+C2595,46,Female,Basic,359,12,0,Debit Card,10,29,10,No
+C2596,44,Female,Basic,444,6,0,Credit Card,9,23,20,No
+C2597,49,Female,Premium,1015,12,1,Debit Card,9,25,5,No
+C2598,44,Male,Basic,460,18,0,Credit Card,10,29,5,No
+C2599,23,Female,Basic,395,18,0,Debit Card,9,30,5,No
+C2600,37,Male,Basic,431,48,2,Debit Card,7,19,5,No
+C2601,33,Female,Basic,487,24,1,Net Banking,9,30,5,No
+C2602,38,Female,Basic,415,3,1,Credit Card,8,21,20,No
+C2603,37,Female,Basic,451,12,0,Credit Card,10,22,10,No
+C2604,18,Female,Basic,406,18,9,Debit Card,1,5,85,Yes
+C2605,21,Female,Premium,911,3,4,UPI,5,12,45,No
+C2606,41,Male,Basic,541,6,3,UPI,5,15,50,No
+C2607,26,Male,Basic,475,6,1,UPI,7,16,30,No
+C2608,21,Female,Premium,880,6,4,Credit Card,5,13,45,Yes
+C2609,18,Male,Basic,453,3,3,UPI,6,12,35,No
+C2610,51,Male,Basic,451,6,1,UPI,8,19,20,No
+C2611,31,Female,Premium,917,24,0,Credit Card,10,32,5,No
+C2612,35,Female,Basic,480,3,0,Net Banking,10,26,20,No
+C2613,36,Female,Premium,843,48,5,UPI,5,12,25,No
+C2614,20,Female,Basic,451,3,7,Net Banking,3,7,85,Yes
+C2615,32,Male,Enterprise,1749,36,6,UPI,3,13,45,Yes
+C2616,22,Female,Basic,403,24,4,Debit Card,5,10,40,No
+C2617,45,Female,Premium,946,12,0,Debit Card,9,29,5,No
+C2618,31,Female,Basic,401,24,0,Credit Card,10,25,5,No
+C2619,37,Male,Basic,484,6,0,UPI,9,29,20,No
+C2620,32,Male,Basic,461,6,0,Net Banking,9,26,20,No
+C2621,41,Female,Basic,429,3,3,Debit Card,5,10,60,Yes
+C2622,26,Female,Basic,426,6,0,UPI,9,27,20,No
+C2623,20,Male,Basic,488,6,0,UPI,10,22,20,No
+C2624,32,Female,Basic,454,3,2,Debit Card,8,22,20,No
+C2625,37,Female,Premium,1077,12,1,UPI,8,19,5,No
+C2626,61,Male,Basic,482,48,9,UPI,1,5,75,Yes
+C2627,25,Male,Basic,420,6,2,UPI,8,17,20,No
+C2628,31,Female,Basic,461,36,0,UPI,10,25,5,No
+C2629,33,Male,Premium,986,6,0,UPI,10,29,15,No
+C2630,19,Male,Premium,889,36,5,Credit Card,3,11,50,Yes
+C2631,39,Female,Premium,899,6,0,Net Banking,9,26,15,No
+C2632,36,Male,Basic,449,6,2,Credit Card,9,27,20,Yes
+C2633,20,Male,Enterprise,1744,18,0,Credit Card,9,28,5,No
+C2634,27,Female,Premium,908,12,1,UPI,9,30,5,No
+C2635,37,Female,Basic,505,18,0,Credit Card,10,25,5,No
+C2636,40,Male,Premium,923,6,2,Credit Card,8,19,15,No
+C2637,18,Male,Basic,448,24,0,Debit Card,9,24,5,No
+C2638,35,Male,Basic,485,36,2,Credit Card,8,20,5,No
+C2639,44,Male,Basic,405,48,2,Credit Card,9,24,5,No
+C2640,35,Female,Premium,935,24,0,UPI,9,30,5,No
+C2641,34,Female,Basic,428,60,10,UPI,2,4,75,Yes
+C2642,41,Male,Premium,821,12,0,UPI,9,25,5,No
+C2643,24,Male,Basic,437,18,0,Credit Card,9,26,5,No
+C2644,20,Male,Premium,944,24,4,Net Banking,7,20,10,No
+C2645,30,Male,Basic,473,48,0,Debit Card,9,29,5,No
+C2646,34,Male,Basic,432,24,1,Credit Card,7,16,10,No
+C2647,37,Female,Enterprise,1699,3,1,UPI,9,30,10,No
+C2648,18,Female,Basic,449,12,0,Credit Card,10,25,10,No
+C2649,37,Female,Premium,976,36,0,Debit Card,10,24,5,No
+C2650,26,Male,Basic,444,12,2,Credit Card,9,23,10,No
+C2651,28,Female,Premium,930,12,3,UPI,5,13,35,Yes
+C2652,18,Male,Basic,438,18,0,Credit Card,9,23,5,No
+C2653,48,Male,Basic,528,6,4,Credit Card,6,12,35,No
+C2654,30,Female,Basic,442,3,0,Debit Card,10,30,20,No
+C2655,20,Male,Basic,548,24,0,Debit Card,9,28,5,No
+C2656,18,Female,Basic,504,6,2,Debit Card,7,20,30,Yes
+C2657,18,Male,Basic,425,36,2,UPI,7,19,10,No
+C2658,27,Female,Basic,405,6,1,UPI,8,22,20,No
+C2659,25,Female,Basic,422,24,0,Debit Card,10,25,5,No
+C2660,35,Male,Basic,477,60,0,Credit Card,9,30,5,No
+C2661,43,Female,Basic,407,18,1,UPI,7,16,10,No
+C2662,31,Female,Basic,477,6,3,UPI,7,17,35,No
+C2663,45,Female,Basic,465,6,0,Debit Card,10,28,20,No
+C2664,28,Male,Basic,423,6,1,Credit Card,7,21,30,No
+C2665,31,Female,Enterprise,1674,3,0,Debit Card,10,29,10,No
+C2666,34,Male,Basic,406,18,5,UPI,3,5,75,Yes
+C2667,29,Female,Premium,807,6,7,Credit Card,1,6,80,Yes
+C2668,35,Male,Premium,844,12,3,Debit Card,5,12,35,No
+C2669,38,Male,Enterprise,1696,12,9,Net Banking,1,10,75,Yes
+C2670,57,Male,Basic,458,18,2,Debit Card,7,20,10,No
+C2671,39,Male,Basic,482,6,1,UPI,8,21,20,No
+C2672,40,Female,Basic,424,3,1,Debit Card,8,19,20,No
+C2673,48,Female,Premium,874,18,2,Credit Card,8,24,5,No
+C2674,47,Male,Basic,329,24,1,Credit Card,9,24,5,No
+C2675,31,Female,Basic,418,36,0,UPI,10,29,5,No
+C2676,31,Female,Basic,402,6,0,UPI,10,22,20,No
+C2677,27,Male,Basic,471,48,4,Net Banking,6,14,5,No
+C2678,18,Female,Basic,378,3,2,Credit Card,9,29,20,No
+C2679,39,Male,Basic,424,3,2,UPI,9,23,20,No
+C2680,21,Female,Basic,416,6,0,UPI,9,24,20,No
+C2681,27,Male,Basic,427,3,0,UPI,9,24,20,No
+C2682,30,Female,Basic,435,6,0,Credit Card,9,28,20,No
+C2683,46,Male,Enterprise,1698,6,1,UPI,9,28,10,No
+C2684,19,Male,Basic,480,6,2,Credit Card,8,18,20,No
+C2685,43,Female,Basic,449,12,0,Credit Card,10,29,10,No
+C2686,32,Male,Basic,379,3,1,UPI,9,22,20,No
+C2687,29,Female,Basic,419,24,3,UPI,7,16,15,No
+C2688,32,Female,Premium,977,6,0,Credit Card,10,27,15,Yes
+C2689,30,Male,Basic,460,24,2,Debit Card,9,26,5,No
+C2690,28,Male,Enterprise,1625,24,0,Credit Card,9,27,5,No
+C2691,47,Female,Basic,462,18,1,UPI,9,23,5,No
+C2692,38,Female,Basic,476,48,2,UPI,7,20,5,No
+C2693,28,Male,Basic,550,18,3,UPI,5,11,30,No
+C2694,39,Female,Premium,1016,18,1,Credit Card,9,29,5,No
+C2695,25,Male,Premium,1018,24,0,UPI,9,29,5,No
+C2696,27,Female,Basic,364,48,2,Credit Card,9,22,5,No
+C2697,56,Male,Basic,381,12,0,Debit Card,10,24,10,No
+C2698,22,Male,Basic,446,18,0,Net Banking,9,26,5,No
+C2699,37,Female,Basic,442,48,1,UPI,8,16,5,No
+C2700,18,Female,Basic,425,60,2,Credit Card,7,18,5,No
+C2701,39,Male,Enterprise,1748,12,0,Debit Card,9,31,5,No
+C2702,28,Male,Basic,486,24,7,Credit Card,2,1,75,No
+C2703,41,Male,Basic,465,3,2,Debit Card,7,16,30,No
+C2704,38,Female,Basic,400,3,2,Credit Card,7,17,30,No
+C2705,29,Male,Premium,1020,18,0,UPI,10,24,5,No
+C2706,34,Female,Basic,443,24,1,Credit Card,7,17,10,No
+C2707,37,Female,Basic,399,3,1,Net Banking,7,22,30,No
+C2708,45,Male,Basic,458,24,0,UPI,9,27,5,No
+C2709,32,Female,Basic,431,24,3,UPI,5,16,30,Yes
+C2710,38,Female,Basic,440,24,0,Credit Card,10,24,5,No
+C2711,38,Male,Premium,980,3,0,UPI,10,31,15,No
+C2712,31,Female,Basic,448,36,0,Credit Card,10,26,5,No
+C2713,21,Male,Basic,494,36,6,UPI,3,5,75,No
+C2714,18,Male,Premium,897,36,2,Credit Card,9,26,5,No
+C2715,26,Female,Basic,404,24,2,Credit Card,9,27,5,No
+C2716,41,Male,Basic,411,12,2,Credit Card,8,18,10,No
+C2717,40,Male,Enterprise,1788,3,0,Debit Card,9,30,10,No
+C2718,28,Male,Premium,976,3,1,Net Banking,7,23,25,No
+C2719,43,Male,Enterprise,1525,24,6,Debit Card,3,14,45,Yes
+C2720,44,Female,Enterprise,1573,6,0,Credit Card,10,30,10,No
+C2721,28,Male,Premium,968,36,0,Debit Card,10,27,5,No
+C2722,54,Female,Basic,381,18,0,Credit Card,10,26,5,No
+C2723,31,Female,Basic,421,6,2,UPI,7,22,30,No
+C2724,44,Female,Enterprise,1699,6,1,UPI,8,27,10,No
+C2725,53,Female,Basic,524,36,0,Credit Card,10,25,5,No
+C2726,29,Female,Premium,850,36,0,Credit Card,10,27,5,No
+C2727,21,Male,Premium,920,6,1,Credit Card,7,22,25,No
+C2728,40,Female,Basic,459,18,3,Credit Card,7,16,15,No
+C2729,32,Female,Basic,432,18,0,Credit Card,9,26,5,No
+C2730,33,Female,Enterprise,1837,6,2,Credit Card,8,22,10,No
+C2731,20,Female,Basic,324,36,1,Net Banking,7,22,10,No
+C2732,52,Male,Basic,495,3,1,Credit Card,7,20,30,No
+C2733,34,Male,Premium,1010,36,0,UPI,10,31,5,No
+C2734,25,Female,Basic,475,24,0,Debit Card,10,25,5,No
+C2735,39,Female,Basic,444,36,1,Net Banking,9,25,5,No
+C2736,34,Male,Basic,412,18,0,UPI,9,23,5,No
+C2737,38,Female,Premium,882,12,0,Credit Card,9,25,5,No
+C2738,25,Female,Basic,447,24,0,Credit Card,10,22,5,No
+C2739,42,Male,Basic,478,12,6,UPI,3,6,75,Yes
+C2740,30,Male,Premium,931,3,0,Credit Card,10,29,15,No
+C2741,18,Female,Premium,1131,18,3,UPI,7,19,10,No
+C2742,21,Female,Premium,921,18,9,Credit Card,1,7,70,Yes
+C2743,44,Female,Basic,397,3,0,Credit Card,9,22,20,No
+C2744,21,Male,Basic,452,36,1,Credit Card,7,16,10,No
+C2745,22,Male,Premium,884,3,2,Debit Card,8,20,15,No
+C2746,43,Male,Basic,412,3,0,UPI,9,27,20,No
+C2747,27,Female,Basic,467,36,1,Credit Card,7,21,10,No
+C2748,38,Female,Enterprise,1629,18,4,UPI,7,23,5,No
+C2749,33,Female,Basic,468,36,5,Credit Card,5,13,40,No
+C2750,44,Female,Basic,400,18,0,Credit Card,9,27,5,No
+C2751,33,Female,Basic,459,6,3,Debit Card,6,11,35,No
+C2752,50,Female,Basic,453,12,0,UPI,10,27,10,No
+C2753,41,Female,Basic,410,6,0,Debit Card,9,26,20,No
+C2754,18,Female,Basic,418,6,4,UPI,6,11,35,No
+C2755,32,Female,Premium,849,60,2,UPI,9,24,5,No
+C2756,38,Male,Basic,452,6,0,Debit Card,10,22,20,No
+C2757,18,Female,Enterprise,1761,6,0,UPI,9,34,10,No
+C2758,44,Male,Premium,977,6,4,Net Banking,5,16,45,No
+C2759,38,Female,Basic,441,3,4,Credit Card,6,12,35,No
+C2760,39,Male,Basic,443,60,3,Credit Card,7,17,5,No
+C2761,22,Male,Premium,843,12,3,Credit Card,5,15,35,No
+C2762,34,Male,Enterprise,1639,36,0,UPI,9,33,5,No
+C2763,22,Male,Enterprise,1620,12,0,Credit Card,9,30,5,No
+C2764,37,Male,Premium,982,6,10,Credit Card,1,7,90,Yes
+C2765,30,Female,Basic,435,3,2,Credit Card,8,16,20,No
+C2766,44,Female,Premium,1028,3,3,Credit Card,7,24,30,No
+C2767,22,Male,Basic,459,60,1,Net Banking,7,16,5,No
+C2768,40,Male,Basic,431,24,0,Credit Card,10,24,5,No
+C2769,18,Male,Premium,909,18,3,Debit Card,6,12,10,No
+C2770,53,Male,Premium,968,12,6,Debit Card,3,12,60,No
+C2771,27,Female,Basic,459,24,0,UPI,10,30,5,No
+C2772,35,Female,Basic,481,36,2,UPI,8,21,5,No
+C2773,18,Male,Basic,494,6,6,Credit Card,5,14,60,Yes
+C2774,28,Male,Basic,440,12,1,Credit Card,7,18,20,No
+C2775,40,Male,Basic,475,24,0,UPI,10,24,5,No
+C2776,31,Male,Premium,1006,18,0,UPI,10,24,5,No
+C2777,24,Female,Premium,902,60,4,UPI,7,18,5,No
+C2778,33,Female,Basic,454,6,0,Credit Card,10,25,20,No
+C2779,37,Male,Premium,946,12,2,Credit Card,9,25,5,No
+C2780,52,Female,Premium,1041,36,1,Credit Card,8,19,5,No
+C2781,38,Female,Premium,895,12,10,UPI,3,11,70,Yes
+C2782,31,Female,Basic,484,36,1,UPI,7,22,10,No
+C2783,48,Male,Basic,378,60,1,UPI,8,16,5,No
+C2784,24,Female,Basic,464,6,2,Credit Card,9,29,20,No
+C2785,38,Male,Basic,454,24,0,UPI,9,30,5,No
+C2786,36,Female,Premium,899,6,1,Credit Card,9,31,15,No
+C2787,28,Male,Basic,461,12,2,Credit Card,7,16,20,No
+C2788,47,Female,Premium,904,12,0,UPI,10,28,5,No
+C2789,28,Male,Enterprise,1646,18,1,UPI,7,21,5,No
+C2790,43,Female,Basic,372,24,2,UPI,7,21,10,No
+C2791,45,Male,Enterprise,1659,6,1,UPI,8,22,10,No
+C2792,27,Male,Basic,382,12,0,UPI,10,24,10,No
+C2793,52,Female,Premium,1087,12,0,Net Banking,10,29,5,No
+C2794,45,Female,Basic,437,18,0,Credit Card,9,25,5,No
+C2795,39,Female,Basic,469,6,0,UPI,9,22,20,No
+C2796,30,Female,Basic,440,3,0,Net Banking,9,23,20,No
+C2797,39,Female,Basic,406,3,1,UPI,7,21,30,No
+C2798,49,Male,Premium,947,3,1,UPI,9,29,15,No
+C2799,43,Male,Premium,973,6,4,UPI,5,18,45,Yes
+C2800,28,Female,Premium,906,12,1,Debit Card,8,18,5,No
+C2801,52,Male,Premium,912,48,1,Debit Card,7,22,5,No
+C2802,34,Male,Basic,452,6,3,UPI,5,11,50,No
+C2803,36,Male,Basic,458,18,1,Credit Card,7,18,10,No
+C2804,45,Male,Basic,426,12,0,UPI,9,23,10,No
+C2805,32,Female,Basic,459,3,4,Credit Card,6,15,35,No
+C2806,37,Female,Basic,442,18,5,Credit Card,4,6,50,Yes
+C2807,39,Female,Enterprise,1746,24,8,Credit Card,3,11,55,No
+C2808,48,Female,Basic,473,18,0,UPI,9,27,5,No
+C2809,34,Female,Premium,864,24,1,UPI,8,19,5,No
+C2810,42,Female,Basic,446,3,0,UPI,9,24,20,No
+C2811,37,Female,Basic,445,18,0,UPI,10,28,5,No
+C2812,43,Female,Basic,352,12,2,Credit Card,8,18,10,No
+C2813,36,Female,Enterprise,1750,3,1,UPI,7,27,20,No
+C2814,31,Male,Enterprise,1730,6,4,UPI,5,15,40,No
+C2815,40,Male,Basic,406,12,10,Credit Card,2,3,95,Yes
+C2816,28,Female,Premium,924,24,1,UPI,7,19,5,No
+C2817,37,Male,Basic,441,3,9,Debit Card,1,1,100,Yes
+C2818,41,Female,Enterprise,1465,3,3,UPI,6,20,25,No
+C2819,35,Male,Premium,977,6,1,Credit Card,8,20,15,No
+C2820,34,Female,Premium,939,12,1,UPI,7,24,15,No
+C2821,32,Female,Basic,472,48,5,Credit Card,4,10,40,No
+C2822,29,Male,Basic,445,12,0,Debit Card,10,24,10,No
+C2823,33,Female,Basic,432,24,2,Debit Card,9,23,5,No
+C2824,26,Male,Premium,789,18,2,Credit Card,8,21,5,No
+C2825,22,Female,Premium,1005,24,2,UPI,9,32,5,No
+C2826,30,Female,Enterprise,1442,60,0,Credit Card,9,31,5,No
+C2827,26,Male,Premium,866,12,0,UPI,10,24,5,No
+C2828,39,Male,Basic,513,12,0,Debit Card,10,23,10,No
+C2829,41,Female,Basic,472,3,2,UPI,8,16,20,No
+C2830,43,Female,Premium,1005,24,7,Credit Card,3,8,60,No
+C2831,37,Male,Basic,434,3,3,Net Banking,6,11,35,Yes
+C2832,20,Male,Enterprise,1807,3,4,UPI,7,27,25,No
+C2833,47,Female,Basic,476,3,0,UPI,10,24,20,No
+C2834,32,Male,Enterprise,1818,36,0,UPI,9,31,5,No
+C2835,47,Male,Basic,466,3,2,UPI,8,21,20,No
+C2836,31,Female,Basic,454,3,0,Credit Card,9,28,20,No
+C2837,28,Male,Basic,426,6,1,UPI,9,23,20,No
+C2838,38,Female,Premium,936,12,7,Debit Card,1,4,80,Yes
+C2839,40,Male,Enterprise,1635,12,0,Net Banking,9,32,5,No
+C2840,50,Female,Premium,865,12,3,UPI,7,21,20,Yes
+C2841,37,Male,Basic,467,3,1,Net Banking,9,26,20,No
+C2842,33,Female,Basic,411,24,3,UPI,7,20,15,No
+C2843,28,Female,Basic,459,36,2,UPI,8,21,5,No
+C2844,29,Male,Basic,430,12,0,Credit Card,10,27,10,No
+C2845,31,Male,Premium,903,6,4,UPI,7,23,30,No
+C2846,34,Female,Basic,379,36,3,UPI,6,13,15,No
+C2847,46,Female,Premium,880,24,5,UPI,5,17,35,No
+C2848,31,Male,Premium,1010,3,5,UPI,4,8,65,Yes
+C2849,28,Male,Enterprise,1747,60,1,UPI,8,22,5,No
+C2850,31,Male,Basic,413,12,6,Debit Card,3,5,85,Yes
+C2851,31,Female,Premium,910,36,2,Net Banking,8,20,5,No
+C2852,34,Female,Basic,509,6,1,UPI,9,28,20,No
+C2853,27,Female,Basic,478,18,0,UPI,10,26,5,No
+C2854,31,Male,Basic,506,24,4,Credit Card,5,15,30,No
+C2855,29,Male,Basic,458,3,4,Net Banking,6,10,45,Yes
+C2856,53,Female,Basic,432,3,6,UPI,5,15,60,No
+C2857,34,Male,Premium,1048,6,3,Net Banking,5,18,45,No
+C2858,40,Male,Basic,518,12,0,Credit Card,9,29,10,No
+C2859,38,Male,Premium,953,3,1,UPI,8,23,15,No
+C2860,35,Female,Premium,1016,18,0,Credit Card,10,27,5,No
+C2861,43,Male,Premium,865,12,3,UPI,7,20,20,No
+C2862,18,Male,Basic,468,36,2,Net Banking,9,24,5,No
+C2863,33,Male,Basic,457,18,0,UPI,9,28,5,No
+C2864,40,Female,Basic,423,36,0,Credit Card,9,29,5,No
+C2865,41,Female,Basic,471,18,4,Credit Card,7,22,15,No
+C2866,31,Female,Basic,459,3,2,Debit Card,9,27,20,No
+C2867,35,Female,Basic,507,24,8,Debit Card,2,1,85,Yes
+C2868,27,Female,Basic,463,6,0,UPI,10,22,20,No
+C2869,23,Female,Basic,426,3,3,Credit Card,5,12,50,No
+C2870,31,Male,Basic,441,48,3,UPI,5,14,20,No
+C2871,45,Male,Basic,491,24,4,UPI,6,11,15,No
+C2872,29,Male,Basic,529,6,0,Credit Card,9,28,20,No
+C2873,39,Male,Basic,419,36,4,Debit Card,7,16,15,No
+C2874,27,Female,Premium,1021,36,5,UPI,5,13,35,Yes
+C2875,33,Female,Basic,421,3,2,Credit Card,9,24,20,No
+C2876,45,Male,Basic,449,60,4,Credit Card,7,17,5,No
+C2877,20,Male,Basic,471,12,2,Credit Card,8,21,10,No
+C2878,31,Male,Basic,386,3,6,Credit Card,5,14,60,No
+C2879,24,Female,Basic,470,3,2,UPI,8,20,20,No
+C2880,44,Male,Basic,419,12,4,Debit Card,5,16,40,Yes
+C2881,37,Female,Basic,500,60,0,Credit Card,10,25,5,No
+C2882,30,Female,Basic,407,24,4,UPI,6,15,15,No
+C2883,27,Female,Premium,951,6,0,Net Banking,10,30,15,No
+C2884,34,Female,Premium,949,6,0,UPI,9,26,15,No
+C2885,49,Female,Basic,488,24,2,UPI,7,19,10,No
+C2886,23,Female,Basic,445,48,2,UPI,7,18,5,No
+C2887,43,Female,Premium,901,24,0,Debit Card,10,25,5,No
+C2888,37,Male,Premium,816,24,6,UPI,3,10,60,No
+C2889,20,Female,Basic,450,12,0,Credit Card,10,25,10,No
+C2890,21,Male,Basic,412,24,1,UPI,9,22,5,No
+C2891,18,Female,Premium,910,6,1,UPI,9,29,15,No
+C2892,42,Female,Premium,914,24,4,Net Banking,5,17,25,Yes
+C2893,18,Male,Basic,508,18,3,UPI,7,20,15,No
+C2894,33,Male,Basic,502,12,5,UPI,4,6,60,Yes
+C2895,32,Male,Premium,1093,36,1,UPI,8,24,5,No
+C2896,31,Male,Basic,439,3,4,UPI,7,16,35,No
+C2897,18,Male,Premium,985,60,0,Net Banking,10,28,5,No
+C2898,25,Male,Basic,463,24,0,UPI,9,27,5,No
+C2899,21,Female,Basic,466,6,2,UPI,8,16,20,No
+C2900,42,Male,Premium,909,12,4,Net Banking,7,19,20,No
+C2901,54,Female,Basic,473,6,0,Debit Card,9,24,20,No
+C2902,29,Male,Basic,467,3,0,UPI,10,30,20,No
+C2903,18,Male,Premium,875,12,1,Net Banking,8,24,5,No
+C2904,43,Male,Premium,887,36,10,Credit Card,1,3,80,No
+C2905,31,Male,Basic,403,12,0,Credit Card,10,22,10,No
+C2906,33,Female,Basic,413,12,3,UPI,7,20,25,No
+C2907,42,Female,Basic,472,12,0,Credit Card,10,27,10,No
+C2908,19,Female,Premium,917,24,4,UPI,6,17,10,No
+C2909,23,Female,Basic,376,3,0,Debit Card,10,29,20,No
+C2910,35,Male,Premium,851,3,4,UPI,6,15,30,No
+C2911,37,Male,Basic,443,24,2,Credit Card,7,19,10,No
+C2912,49,Male,Premium,799,24,2,Credit Card,8,19,5,No
+C2913,21,Female,Basic,355,12,0,Credit Card,10,27,10,No
+C2914,22,Female,Enterprise,1791,24,10,UPI,1,7,65,Yes
+C2915,27,Male,Premium,960,6,1,Credit Card,9,29,15,No
+C2916,43,Female,Basic,448,12,1,Debit Card,8,19,10,No
+C2917,43,Female,Premium,838,18,0,Credit Card,9,32,5,No
+C2918,36,Male,Premium,1005,3,1,Net Banking,9,28,15,No
+C2919,40,Female,Premium,868,12,3,Credit Card,7,21,20,No
+C2920,23,Female,Basic,434,60,2,Debit Card,7,19,5,No
+C2921,34,Male,Premium,1009,48,0,UPI,10,29,5,No
+C2922,30,Female,Premium,1049,12,0,UPI,10,29,5,No
+C2923,31,Female,Premium,927,3,0,UPI,10,30,15,No
+C2924,46,Female,Enterprise,1676,18,0,Credit Card,9,27,5,No
+C2925,45,Female,Basic,352,48,0,UPI,10,30,5,No
+C2926,32,Male,Basic,526,48,0,Debit Card,9,30,5,No
+C2927,18,Male,Basic,467,6,2,UPI,7,18,30,Yes
+C2928,36,Male,Basic,428,48,7,Debit Card,1,5,65,Yes
+C2929,34,Male,Basic,421,24,0,UPI,10,25,5,No
+C2930,32,Female,Premium,1085,24,1,Credit Card,9,28,5,No
+C2931,35,Female,Enterprise,1851,24,0,UPI,9,34,5,No
+C2932,35,Male,Basic,354,6,2,Debit Card,9,22,20,No
+C2933,29,Female,Premium,937,12,0,Debit Card,10,29,5,No
+C2934,28,Male,Premium,981,36,4,UPI,5,16,25,Yes
+C2935,18,Female,Basic,485,12,0,Net Banking,10,24,10,No
+C2936,52,Female,Basic,460,6,1,UPI,8,21,20,No
+C2937,38,Female,Basic,485,24,3,Credit Card,6,15,15,No
+C2938,39,Female,Basic,451,48,0,UPI,10,25,5,No
+C2939,22,Male,Enterprise,1536,36,1,Debit Card,9,32,5,No
+C2940,37,Female,Basic,461,36,0,Credit Card,9,29,5,Yes
+C2941,20,Female,Basic,406,48,7,Credit Card,2,4,65,Yes
+C2942,52,Female,Enterprise,1521,12,1,Debit Card,9,31,5,No
+C2943,22,Male,Basic,386,12,0,Debit Card,10,29,10,No
+C2944,50,Female,Premium,923,6,3,UPI,7,24,30,No
+C2945,22,Male,Premium,872,12,1,Credit Card,9,31,5,No
+C2946,26,Female,Basic,432,12,0,Credit Card,10,28,10,No
+C2947,44,Male,Basic,521,3,1,UPI,7,18,30,Yes
+C2948,32,Female,Premium,877,18,0,UPI,10,27,5,No
+C2949,36,Male,Enterprise,1608,3,3,Net Banking,5,18,40,No
+C2950,25,Male,Basic,417,36,0,UPI,10,22,5,No
+C2951,44,Male,Basic,394,24,5,Debit Card,3,8,65,Yes
+C2952,37,Female,Basic,386,12,0,UPI,10,30,10,No
+C2953,47,Female,Basic,469,24,0,Credit Card,9,25,5,No
+C2954,18,Male,Basic,463,3,0,UPI,9,25,20,No
+C2955,39,Female,Basic,547,48,1,Credit Card,8,20,5,Yes
+C2956,32,Female,Premium,1006,6,0,Debit Card,10,28,15,No
+C2957,36,Female,Basic,444,3,2,UPI,7,22,30,No
+C2958,42,Male,Basic,508,36,0,Debit Card,10,23,5,No
+C2959,29,Female,Enterprise,1704,48,0,Credit Card,9,28,5,No
+C2960,21,Female,Basic,498,18,2,Debit Card,8,19,5,No
+C2961,31,Female,Enterprise,1659,3,0,Credit Card,9,27,10,No
+C2962,43,Male,Basic,473,6,0,Credit Card,10,25,20,No
+C2963,34,Female,Premium,1040,6,1,Debit Card,9,28,15,No
+C2964,37,Female,Basic,468,24,1,Credit Card,8,19,5,No
+C2965,49,Male,Premium,969,6,2,UPI,8,18,15,No
+C2966,42,Male,Basic,438,12,4,Debit Card,6,14,25,No
+C2967,41,Female,Basic,420,36,1,UPI,8,22,5,No
+C2968,38,Male,Basic,472,3,2,Credit Card,9,29,20,No
+C2969,36,Female,Premium,1089,3,0,Net Banking,10,31,15,No
+C2970,46,Male,Basic,486,60,6,Credit Card,4,8,40,No
+C2971,18,Male,Premium,922,24,0,UPI,10,30,5,No
+C2972,40,Male,Basic,478,12,0,UPI,9,27,10,No
+C2973,33,Female,Basic,395,24,1,UPI,7,16,10,No
+C2974,51,Male,Basic,495,12,0,Net Banking,9,24,10,No
+C2975,25,Male,Basic,561,18,5,UPI,5,12,40,No
+C2976,30,Male,Basic,456,12,0,Net Banking,10,22,10,No
+C2977,37,Male,Premium,847,18,1,UPI,7,23,5,No
+C2978,33,Female,Basic,467,18,1,Net Banking,9,24,5,No
+C2979,18,Male,Basic,496,48,4,Credit Card,5,12,20,No
+C2980,19,Male,Premium,1021,24,1,Credit Card,9,27,5,No
+C2981,39,Female,Basic,435,12,1,Credit Card,8,22,10,No
+C2982,27,Female,Enterprise,1895,60,1,Credit Card,7,22,5,No
+C2983,33,Male,Basic,407,12,2,UPI,7,16,20,No
+C2984,31,Female,Premium,987,12,2,UPI,7,21,15,No
+C2985,30,Male,Premium,936,48,2,Net Banking,7,21,5,No
+C2986,40,Male,Premium,860,18,0,UPI,9,29,5,No
+C2987,38,Female,Premium,952,12,0,Credit Card,9,27,5,No
+C2988,37,Female,Basic,474,6,3,UPI,7,21,35,Yes
+C2989,25,Male,Basic,408,36,0,Debit Card,9,24,5,No
+C2990,31,Male,Basic,346,24,2,Debit Card,8,22,5,No
+C2991,18,Male,Basic,438,12,2,Credit Card,8,21,10,No
+C2992,32,Male,Basic,404,48,3,Net Banking,6,11,5,No
+C2993,47,Male,Premium,926,6,0,UPI,10,27,15,No
+C2994,29,Female,Basic,361,3,3,UPI,7,21,35,No
+C2995,63,Female,Basic,444,12,10,Credit Card,2,2,95,Yes
+C2996,48,Female,Enterprise,1626,12,6,UPI,5,17,40,No
+C2997,40,Male,Premium,920,12,0,Debit Card,10,26,5,No
+C2998,42,Male,Basic,454,3,5,UPI,4,9,70,Yes
+C2999,18,Male,Basic,478,48,2,Credit Card,9,24,5,No
+C3000,46,Male,Basic,450,6,2,Debit Card,9,28,20,No
